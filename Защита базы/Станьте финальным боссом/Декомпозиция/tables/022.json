@@ -1,0 +1,123 @@
+[
+ {
+  "shop": "Оружейник",
+  "item": "Широкий стальной меч",
+  "price": "10",
+  "currency": "монеты",
+  "extra_cost": "",
+  "condition": "+45",
+  "frame": "F000350000",
+  "status": "observed",
+  "evidence": "E019"
+ },
+ {
+  "shop": "Оружейник",
+  "item": "Обсидиановый канабо",
+  "price": "2000",
+  "currency": "монеты",
+  "extra_cost": "",
+  "condition": "+120",
+  "frame": "F000670000",
+  "status": "observed",
+  "evidence": "E083"
+ },
+ {
+  "shop": "Оружейник",
+  "item": "Колоссальная утренняя звезда",
+  "price": "15000",
+  "currency": "монеты",
+  "extra_cost": "",
+  "condition": "+210",
+  "frame": "F001220000",
+  "status": "observed",
+  "evidence": "E092"
+ },
+ {
+  "shop": "Кузница",
+  "item": "Золотой бастион",
+  "price": "120",
+  "currency": "камни",
+  "extra_cost": "",
+  "condition": "Показано 7 камней",
+  "frame": "F001140000",
+  "status": "observed",
+  "evidence": "E093"
+ },
+ {
+  "shop": "Алтарь",
+  "item": "Бомбардировщик",
+  "price": "10",
+  "currency": "души",
+  "extra_cost": "",
+  "condition": "Редкий",
+  "frame": "F000504000",
+  "status": "observed",
+  "evidence": "E022"
+ },
+ {
+  "shop": "Алтарь",
+  "item": "Варвар",
+  "price": "3000",
+  "currency": "души",
+  "extra_cost": "",
+  "condition": "Легендарный",
+  "frame": "F000585000",
+  "status": "observed",
+  "evidence": "E095"
+ },
+ {
+  "shop": "Алтарь",
+  "item": "Замок смерти",
+  "price": "30000",
+  "currency": "души",
+  "extra_cost": "",
+  "condition": "Мифический",
+  "frame": "F001170000",
+  "status": "observed",
+  "evidence": "E094"
+ },
+ {
+  "shop": "Алтарь",
+  "item": "Могущественный орк",
+  "price": "30000",
+  "currency": "души",
+  "extra_cost": "",
+  "condition": "Парное предложение",
+  "frame": "F001345000",
+  "status": "observed",
+  "evidence": "E071"
+ },
+ {
+  "shop": "Дерево",
+  "item": "Второй слот",
+  "price": "5000",
+  "currency": "монеты",
+  "extra_cost": "",
+  "condition": "Подветка алтаря",
+  "frame": "F001310000",
+  "status": "observed",
+  "evidence": "E049"
+ },
+ {
+  "shop": "Дерево",
+  "item": "Население IV",
+  "price": "50000",
+  "currency": "монеты",
+  "extra_cost": "",
+  "condition": "До 15",
+  "frame": "F000790000",
+  "status": "observed",
+  "evidence": "E082"
+ },
+ {
+  "shop": "Дерево",
+  "item": "Здоровье босса II",
+  "price": "5000",
+  "currency": "монеты",
+  "extra_cost": "",
+  "condition": "15% HP строя",
+  "frame": "F001795000",
+  "status": "observed",
+  "evidence": "E067"
+ }
+]

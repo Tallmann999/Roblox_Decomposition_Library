@@ -1,0 +1,101 @@
+[
+ {
+  "role": "Небо",
+  "hex": "#A4DBEE",
+  "frame": "F000730000",
+  "x": "363",
+  "y": "44",
+  "radius": "3",
+  "lighting": "Экран, дневная сцена",
+  "status": "observed",
+  "evidence": "E031"
+ },
+ {
+  "role": "Плита двора",
+  "hex": "#727E93",
+  "frame": "F000865000",
+  "x": "353",
+  "y": "506",
+  "radius": "3",
+  "lighting": "Экран, дневная сцена",
+  "status": "observed",
+  "evidence": "E037"
+ },
+ {
+  "role": "Красная цепь",
+  "hex": "#DB99B4",
+  "frame": "F000730000",
+  "x": "586",
+  "y": "263",
+  "radius": "3",
+  "lighting": "Экран, дневная сцена",
+  "status": "observed",
+  "evidence": "E031"
+ },
+ {
+  "role": "Океан",
+  "hex": "#26A0FB",
+  "frame": "F000504000",
+  "x": "952",
+  "y": "96",
+  "radius": "3",
+  "lighting": "Экран, дневная сцена",
+  "status": "observed",
+  "evidence": "E022"
+ },
+ {
+  "role": "Жизнь",
+  "hex": "#F93B3B",
+  "frame": "F000090000",
+  "x": "514",
+  "y": "672",
+  "radius": "3",
+  "lighting": "Экран, дневная сцена",
+  "status": "observed",
+  "evidence": "E006"
+ },
+ {
+  "role": "Удар",
+  "hex": "#FFFFFF",
+  "frame": "F000090000",
+  "x": "626",
+  "y": "240",
+  "radius": "3",
+  "lighting": "Экран, дневная сцена",
+  "status": "observed",
+  "evidence": "E006"
+ },
+ {
+  "role": "Старт",
+  "hex": "#1AD20A",
+  "frame": "F000865000",
+  "x": "624",
+  "y": "26",
+  "radius": "3",
+  "lighting": "Экран, дневная сцена",
+  "status": "observed",
+  "evidence": "E037"
+ },
+ {
+  "role": "Шкала звезды",
+  "hex": "#FDD143",
+  "frame": "F000770000",
+  "x": "461",
+  "y": "437",
+  "radius": "3",
+  "lighting": "Экран, дневная сцена",
+  "status": "observed",
+  "evidence": "E033"
+ },
+ {
+  "role": "Фон карточки",
+  "hex": "#45F862",
+  "frame": "F000770000",
+  "x": "818",
+  "y": "226",
+  "radius": "3",
+  "lighting": "Экран, дневная сцена",
+  "status": "observed",
+  "evidence": "E033"
+ }
+]

@@ -1,0 +1,68 @@
+[
+ {
+  "offer": "Удача сервера",
+  "price": "99",
+  "currency": "R$",
+  "benefit": "+100%",
+  "duration": "15 мин",
+  "note": "Только предложение",
+  "frame": "F000115000",
+  "status": "observed",
+  "evidence": "E097"
+ },
+ {
+  "offer": "Темп 2×",
+  "price": "199",
+  "currency": "R$",
+  "benefit": "Альтернатива победе на волне 100",
+  "duration": "",
+  "note": "Только предложение",
+  "frame": "F000215000",
+  "status": "observed",
+  "evidence": "E081"
+ },
+ {
+  "offer": "Набор монет",
+  "price": "395",
+  "currency": "R$",
+  "benefit": "300 000 монет",
+  "duration": "",
+  "note": "Только предложение",
+  "frame": "F000120000",
+  "status": "observed",
+  "evidence": "E010"
+ },
+ {
+  "offer": "Большой набор",
+  "price": "795",
+  "currency": "R$",
+  "benefit": "3 000 000 монет",
+  "duration": "",
+  "note": "Только предложение",
+  "frame": "F000120000",
+  "status": "observed",
+  "evidence": "E010"
+ },
+ {
+  "offer": "Стартовый набор",
+  "price": "49",
+  "currency": "R$",
+  "benefit": "Состав не открыт",
+  "duration": "",
+  "note": "Только предложение",
+  "frame": "F000005000",
+  "status": "observed",
+  "evidence": "E080"
+ },
+ {
+  "offer": "Быстрый вызов",
+  "price": "9",
+  "currency": "R$",
+  "benefit": "Содержимое не проверено",
+  "duration": "",
+  "note": "Только предложение",
+  "frame": "F000005000",
+  "status": "observed",
+  "evidence": "E080"
+ }
+]

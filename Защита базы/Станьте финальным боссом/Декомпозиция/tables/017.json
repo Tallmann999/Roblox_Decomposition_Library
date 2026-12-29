@@ -1,0 +1,119 @@
+[
+ {
+  "item": "Широкий стальной меч",
+  "acquisition": "Оружейник",
+  "effect": "+45",
+  "limits": "10 монеты",
+  "frame": "F000350000",
+  "status": "observed",
+  "evidence": "E019"
+ },
+ {
+  "item": "Обсидиановый канабо",
+  "acquisition": "Оружейник",
+  "effect": "+120",
+  "limits": "2000 монеты",
+  "frame": "F000670000",
+  "status": "observed",
+  "evidence": "E083"
+ },
+ {
+  "item": "Колоссальная утренняя звезда",
+  "acquisition": "Оружейник",
+  "effect": "+210",
+  "limits": "15000 монеты",
+  "frame": "F001220000",
+  "status": "observed",
+  "evidence": "E092"
+ },
+ {
+  "item": "Золотой бастион",
+  "acquisition": "Кузница",
+  "effect": "Показано 7 камней",
+  "limits": "120 камни",
+  "frame": "F001140000",
+  "status": "observed",
+  "evidence": "E093"
+ },
+ {
+  "item": "Бомбардировщик",
+  "acquisition": "Алтарь",
+  "effect": "Редкий",
+  "limits": "10 души",
+  "frame": "F000504000",
+  "status": "observed",
+  "evidence": "E022"
+ },
+ {
+  "item": "Варвар",
+  "acquisition": "Алтарь",
+  "effect": "Легендарный",
+  "limits": "3000 души",
+  "frame": "F000585000",
+  "status": "observed",
+  "evidence": "E095"
+ },
+ {
+  "item": "Замок смерти",
+  "acquisition": "Алтарь",
+  "effect": "Мифический",
+  "limits": "30000 души",
+  "frame": "F001170000",
+  "status": "observed",
+  "evidence": "E094"
+ },
+ {
+  "item": "Могущественный орк",
+  "acquisition": "Алтарь",
+  "effect": "Парное предложение",
+  "limits": "30000 души",
+  "frame": "F001345000",
+  "status": "observed",
+  "evidence": "E071"
+ },
+ {
+  "item": "Второй слот",
+  "acquisition": "Дерево",
+  "effect": "Подветка алтаря",
+  "limits": "5000 монеты",
+  "frame": "F001310000",
+  "status": "observed",
+  "evidence": "E049"
+ },
+ {
+  "item": "Население IV",
+  "acquisition": "Дерево",
+  "effect": "До 15",
+  "limits": "50000 монеты",
+  "frame": "F000790000",
+  "status": "observed",
+  "evidence": "E082"
+ },
+ {
+  "item": "Здоровье босса II",
+  "acquisition": "Дерево",
+  "effect": "15% HP строя",
+  "limits": "5000 монеты",
+  "frame": "F001795000",
+  "status": "observed",
+  "evidence": "E067"
+ },
+ {
+  "item": "Необычный осколок",
+  "acquisition": "Пропуск",
+  "effect": "Обмен 5 к 1",
+  "limits": "Только этот рецепт",
+  "frame": "F001713000",
+  "status": "observed",
+  "evidence": "E035 E070"
+ },
+ {
+  "item": "Эпический осколок",
+  "acquisition": "Колесо",
+  "effect": "Звезда скелета",
+  "limits": "Цвет материала зависит от бойца",
+  "frame": "F001721000",
+  "status": "observed",
+  "evidence": "E036 E063"
+ }
+]
