@@ -1,0 +1,56 @@
+[
+ {
+  "location": "Амони",
+  "connects_to": "Прилавок",
+  "landmark": "Лестница и ткани",
+  "access": "Осмотр",
+  "object_role": "Обучение, инструменты",
+  "status": "observed",
+  "evidence": "E001"
+ },
+ {
+  "location": "Прилавок",
+  "connects_to": "Верстак",
+  "landmark": "Рама, тряпочка и звонок",
+  "access": "Поворот",
+  "object_role": "Показ и расчёт",
+  "status": "observed",
+  "evidence": "E042"
+ },
+ {
+  "location": "Верстак",
+  "connects_to": "Спальный уголок",
+  "landmark": "Доски, мешок, коврик",
+  "access": "Поворот",
+  "object_role": "Три вида обработки",
+  "status": "observed",
+  "evidence": "E001"
+ },
+ {
+  "location": "Спальный уголок",
+  "connects_to": "Амони",
+  "landmark": "Круглый проём, заплаты",
+  "access": "Осмотр",
+  "object_role": "Закрытие дня",
+  "status": "observed",
+  "evidence": "E043"
+ },
+ {
+  "location": "Книга",
+  "connects_to": "Прилавок",
+  "landmark": "Синяя руна",
+  "access": "Выбрать предмет",
+  "object_role": "Между видами",
+  "status": "observed",
+  "evidence": "E007"
+ },
+ {
+  "location": "Режим расширения",
+  "connects_to": "Верстак",
+  "landmark": "Золотая рамка",
+  "access": "Кнопка справа",
+  "object_role": "Осмотр мест покупки",
+  "status": "observed",
+  "evidence": "E033"
+ }
+]

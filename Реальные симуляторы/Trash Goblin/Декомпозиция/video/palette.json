@@ -1,0 +1,127 @@
+{
+  "kind": "palette",
+  "title": "Цвет лавки и сигналы награды",
+  "note": "Медианы RGB в квадратах 7 × 7 на кадрах 640 × 360. Цвет включает свет, интерфейс и сжатие видео. Координаты — в palette.csv.",
+  "swatches": [
+    {
+      "label": "Кирпич",
+      "frame_file": "frames/F000160000.png",
+      "x": 559,
+      "y": 130,
+      "radius": 3,
+      "evidence": "E044"
+    },
+    {
+      "label": "Ткань на столе",
+      "frame_file": "frames/F000160000.png",
+      "x": 345,
+      "y": 215,
+      "radius": 3,
+      "evidence": "E044"
+    },
+    {
+      "label": "Дерево лестницы",
+      "frame_file": "frames/F000160000.png",
+      "x": 160,
+      "y": 169,
+      "radius": 3,
+      "evidence": "E044"
+    },
+    {
+      "label": "Доска у края",
+      "frame_file": "frames/F000875000.png",
+      "x": 393,
+      "y": 296,
+      "radius": 3,
+      "evidence": "E013"
+    },
+    {
+      "label": "Рабочая ткань",
+      "frame_file": "frames/F000875000.png",
+      "x": 358,
+      "y": 248,
+      "radius": 3,
+      "evidence": "E013"
+    },
+    {
+      "label": "Боковая стена",
+      "frame_file": "frames/F000875000.png",
+      "x": 570,
+      "y": 152,
+      "radius": 3,
+      "evidence": "E013"
+    },
+    {
+      "label": "Мешок",
+      "frame_file": "frames/F001100000.png",
+      "x": 236,
+      "y": 122,
+      "radius": 3,
+      "evidence": "E056"
+    },
+    {
+      "label": "Тень предмета",
+      "frame_file": "frames/F000275000.png",
+      "x": 359,
+      "y": 237,
+      "radius": 3,
+      "evidence": "E004"
+    },
+    {
+      "label": "Гамак",
+      "frame_file": "frames/F000775000.png",
+      "x": 290,
+      "y": 252,
+      "radius": 3,
+      "evidence": "E018"
+    },
+    {
+      "label": "Синяя заплата",
+      "frame_file": "frames/F000775000.png",
+      "x": 201,
+      "y": 269,
+      "radius": 3,
+      "evidence": "E018"
+    },
+    {
+      "label": "Бумага чека",
+      "frame_file": "frames/F000420000.png",
+      "x": 188,
+      "y": 115,
+      "radius": 3,
+      "evidence": "E009"
+    },
+    {
+      "label": "Монета",
+      "frame_file": "frames/F000425000.png",
+      "x": 174,
+      "y": 261,
+      "radius": 3,
+      "evidence": "E010"
+    },
+    {
+      "label": "Сердце",
+      "frame_file": "frames/F002440000.png",
+      "x": 279,
+      "y": 84,
+      "radius": 3,
+      "evidence": "E061"
+    },
+    {
+      "label": "Шляпа гриба",
+      "frame_file": "frames/F002440000.png",
+      "x": 209,
+      "y": 116,
+      "radius": 3,
+      "evidence": "E061"
+    },
+    {
+      "label": "Ящер",
+      "frame_file": "frames/F003225000.png",
+      "x": 273,
+      "y": 215,
+      "radius": 3,
+      "evidence": "E027"
+    }
+  ]
+}

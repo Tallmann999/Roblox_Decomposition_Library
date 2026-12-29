@@ -1,0 +1,167 @@
+[
+ {
+  "role": "Кирпич",
+  "hex": "#53455C",
+  "frame": "F000160000",
+  "x": "559",
+  "y": "130",
+  "radius": "3",
+  "lighting": "Тень",
+  "status": "observed",
+  "evidence": "E044"
+ },
+ {
+  "role": "Ткань на столе",
+  "hex": "#D1A2C0",
+  "frame": "F000160000",
+  "x": "345",
+  "y": "215",
+  "radius": "3",
+  "lighting": "Блик",
+  "status": "observed",
+  "evidence": "E044"
+ },
+ {
+  "role": "Дерево лестницы",
+  "hex": "#411F39",
+  "frame": "F000160000",
+  "x": "160",
+  "y": "169",
+  "radius": "3",
+  "lighting": "Тень",
+  "status": "observed",
+  "evidence": "E044"
+ },
+ {
+  "role": "Доска у края",
+  "hex": "#957C8E",
+  "frame": "F000875000",
+  "x": "393",
+  "y": "296",
+  "radius": "3",
+  "lighting": "Стол",
+  "status": "observed",
+  "evidence": "E013"
+ },
+ {
+  "role": "Рабочая ткань",
+  "hex": "#F6C5B1",
+  "frame": "F000875000",
+  "x": "358",
+  "y": "248",
+  "radius": "3",
+  "lighting": "Центр",
+  "status": "observed",
+  "evidence": "E013"
+ },
+ {
+  "role": "Боковая стена",
+  "hex": "#574249",
+  "frame": "F000875000",
+  "x": "570",
+  "y": "152",
+  "radius": "3",
+  "lighting": "Тень",
+  "status": "observed",
+  "evidence": "E013"
+ },
+ {
+  "role": "Мешок",
+  "hex": "#DCC8AA",
+  "frame": "F001100000",
+  "x": "236",
+  "y": "122",
+  "radius": "3",
+  "lighting": "Вечер",
+  "status": "observed",
+  "evidence": "E056"
+ },
+ {
+  "role": "Тень предмета",
+  "hex": "#686487",
+  "frame": "F000275000",
+  "x": "359",
+  "y": "237",
+  "radius": "3",
+  "lighting": "Стол",
+  "status": "observed",
+  "evidence": "E004"
+ },
+ {
+  "role": "Гамак",
+  "hex": "#5B7C65",
+  "frame": "F000775000",
+  "x": "290",
+  "y": "252",
+  "radius": "3",
+  "lighting": "Утро",
+  "status": "observed",
+  "evidence": "E018"
+ },
+ {
+  "role": "Синяя заплата",
+  "hex": "#417CBE",
+  "frame": "F000775000",
+  "x": "201",
+  "y": "269",
+  "radius": "3",
+  "lighting": "Утро",
+  "status": "observed",
+  "evidence": "E018"
+ },
+ {
+  "role": "Бумага чека",
+  "hex": "#BBAC9B",
+  "frame": "F000420000",
+  "x": "188",
+  "y": "115",
+  "radius": "3",
+  "lighting": "Вечер",
+  "status": "observed",
+  "evidence": "E009"
+ },
+ {
+  "role": "Монета",
+  "hex": "#D9B327",
+  "frame": "F000425000",
+  "x": "174",
+  "y": "261",
+  "radius": "3",
+  "lighting": "Анимация",
+  "status": "observed",
+  "evidence": "E010"
+ },
+ {
+  "role": "Сердце",
+  "hex": "#F7716F",
+  "frame": "F002440000",
+  "x": "279",
+  "y": "84",
+  "radius": "3",
+  "lighting": "День",
+  "status": "observed",
+  "evidence": "E061"
+ },
+ {
+  "role": "Шляпа гриба",
+  "hex": "#88434A",
+  "frame": "F002440000",
+  "x": "209",
+  "y": "116",
+  "radius": "3",
+  "lighting": "День",
+  "status": "observed",
+  "evidence": "E061"
+ },
+ {
+  "role": "Ящер",
+  "hex": "#033B87",
+  "frame": "F003225000",
+  "x": "273",
+  "y": "215",
+  "radius": "3",
+  "lighting": "Вечер",
+  "status": "observed",
+  "evidence": "E027"
+ }
+]

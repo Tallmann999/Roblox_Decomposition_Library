@@ -1,0 +1,102 @@
+[
+ {
+  "shop": "Амони",
+  "item": "Долото",
+  "price": "80",
+  "currency": "зольдо",
+  "extra_cost": "",
+  "condition": "104 → 24, появление инструмента",
+  "status": "observed",
+  "evidence": "E011"
+ },
+ {
+  "shop": "Верстак",
+  "item": "Базовый чан",
+  "price": "500",
+  "currency": "зольдо",
+  "extra_cost": "5 за вещь",
+  "condition": "1341 → 841, ночная работа по описанию",
+  "status": "observed",
+  "evidence": "E033"
+ },
+ {
+  "shop": "Стойка",
+  "item": "Свеча",
+  "price": "100",
+  "currency": "зольдо",
+  "extra_cost": "",
+  "condition": "841 → 741, виден огонь",
+  "status": "observed",
+  "evidence": "E034"
+ },
+ {
+  "shop": "Стойка",
+  "item": "Коробка «плати сколько хочешь»",
+  "price": "500",
+  "currency": "зольдо",
+  "extra_cost": "",
+  "condition": "741 → 241, оставлять на ночь",
+  "status": "observed",
+  "evidence": "E035"
+ },
+ {
+  "shop": "Лестница",
+  "item": "Найденный фонарь",
+  "price": "100",
+  "currency": "зольдо",
+  "extra_cost": "",
+  "condition": "241 → 141",
+  "status": "observed",
+  "evidence": "E036"
+ },
+ {
+  "shop": "Лестница",
+  "item": "Ремонт фонаря",
+  "price": "200",
+  "currency": "зольдо",
+  "extra_cost": "",
+  "condition": "Предложение после первой ступени",
+  "status": "observed",
+  "evidence": "E036"
+ },
+ {
+  "shop": "Лестница",
+  "item": "Свисающее растение",
+  "price": "200",
+  "currency": "зольдо",
+  "extra_cost": "",
+  "condition": "Предложение",
+  "status": "observed",
+  "evidence": "E071"
+ },
+ {
+  "shop": "Стойка",
+  "item": "Вывеска",
+  "price": "400",
+  "currency": "зольдо",
+  "extra_cost": "",
+  "condition": "Предложение",
+  "status": "observed",
+  "evidence": "E072"
+ },
+ {
+  "shop": "Стойка",
+  "item": "Полка у прилавка",
+  "price": "500",
+  "currency": "зольдо",
+  "extra_cost": "",
+  "condition": "Две дополнительные ячейки, предложение",
+  "status": "observed",
+  "evidence": "E073"
+ },
+ {
+  "shop": "Верстак",
+  "item": "Стандартная полка",
+  "price": "150",
+  "currency": "зольдо",
+  "extra_cost": "",
+  "condition": "Предложение",
+  "status": "observed",
+  "evidence": "E033"
+ }
+]

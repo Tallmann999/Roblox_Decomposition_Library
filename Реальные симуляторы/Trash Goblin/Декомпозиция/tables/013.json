@@ -1,0 +1,155 @@
+[
+ {
+  "metric": "База",
+  "value": "52",
+  "unit": "зольдо",
+  "condition": "Рог",
+  "note": "Чек",
+  "status": "observed",
+  "evidence": "E009"
+ },
+ {
+  "metric": "Чистка",
+  "value": "52",
+  "unit": "зольдо",
+  "condition": "Рог",
+  "note": "Чек",
+  "status": "observed",
+  "evidence": "E009"
+ },
+ {
+  "metric": "Итого",
+  "value": "104",
+  "unit": "зольдо",
+  "condition": "Рог",
+  "note": "Чек",
+  "status": "observed",
+  "evidence": "E009"
+ },
+ {
+  "metric": "База",
+  "value": "63",
+  "unit": "зольдо",
+  "condition": "Стеклянный глаз",
+  "note": "Чек",
+  "status": "observed",
+  "evidence": "E055"
+ },
+ {
+  "metric": "Чистка",
+  "value": "43",
+  "unit": "зольдо",
+  "condition": "Стеклянный глаз",
+  "note": "Чек",
+  "status": "observed",
+  "evidence": "E055"
+ },
+ {
+  "metric": "Итого",
+  "value": "106",
+  "unit": "зольдо",
+  "condition": "Стеклянный глаз",
+  "note": "Чек",
+  "status": "observed",
+  "evidence": "E055"
+ },
+ {
+  "metric": "База",
+  "value": "38",
+  "unit": "зольдо",
+  "condition": "Судно",
+  "note": "Чек",
+  "status": "observed",
+  "evidence": "E064"
+ },
+ {
+  "metric": "Чистка",
+  "value": "16",
+  "unit": "зольдо",
+  "condition": "Судно",
+  "note": "Чек",
+  "status": "observed",
+  "evidence": "E064"
+ },
+ {
+  "metric": "Итого",
+  "value": "54",
+  "unit": "зольдо",
+  "condition": "Судно",
+  "note": "Чек",
+  "status": "observed",
+  "evidence": "E064"
+ },
+ {
+  "metric": "База",
+  "value": "22",
+  "unit": "зольдо",
+  "condition": "Сборка с ручкой",
+  "note": "В чеке есть добавление",
+  "status": "observed",
+  "evidence": "E058"
+ },
+ {
+  "metric": "Чистка",
+  "value": "11",
+  "unit": "зольдо",
+  "condition": "Сборка с ручкой",
+  "note": "В чеке есть добавление",
+  "status": "observed",
+  "evidence": "E058"
+ },
+ {
+  "metric": "Итого",
+  "value": "78",
+  "unit": "зольдо",
+  "condition": "Сборка с ручкой",
+  "note": "В чеке есть добавление",
+  "status": "observed",
+  "evidence": "E058"
+ },
+ {
+  "metric": "Остаток",
+  "value": "60",
+  "unit": "зольдо",
+  "condition": "День 1",
+  "note": "140 − 80",
+  "status": "derived",
+  "evidence": "E079"
+ },
+ {
+  "metric": "Расход",
+  "value": "1200",
+  "unit": "зольдо",
+  "condition": "День 11",
+  "note": "Четыре покупки",
+  "status": "derived",
+  "evidence": "E080"
+ },
+ {
+  "metric": "Дневной расход",
+  "value": "1",
+  "unit": "часть суток",
+  "condition": "Работа на верстаке",
+  "note": "По обучению",
+  "status": "observed",
+  "evidence": "E051"
+ },
+ {
+  "metric": "Лира",
+  "value": "286",
+  "unit": "зольдо",
+  "condition": "Между 53:45 и 54:40",
+  "note": "Разница 1088 − 802. Состав не установлен.",
+  "status": "derived",
+  "evidence": "E027 E069"
+ },
+ {
+  "metric": "Предложение",
+  "value": "253",
+  "unit": "зольдо",
+  "condition": "Лупа",
+  "note": "Затем 1341",
+  "status": "observed",
+  "evidence": "E070 E071"
+ }
+]

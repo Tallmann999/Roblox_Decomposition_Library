@@ -1,0 +1,696 @@
+{
+ "schema": 1,
+ "title": "Trash Goblin",
+ "sources": [
+  {
+   "name": "video",
+   "kind": "videokonverter",
+   "frames": 848
+  },
+  {
+   "name": "Каталог 42",
+   "kind": "Медиа",
+   "files": 84
+  }
+ ],
+ "notes": [],
+ "story": [],
+ "frames": [],
+ "assets": [
+  {
+   "kind": "Звуки",
+   "name": "01 Осмотр лавки.mp3",
+   "source": "01 Осмотр лавки.mp3",
+   "file": "media/2615d7754c54e4ae894dc690.mp3",
+   "bytes": 253118,
+   "sha": "2615d7754c54e4ae894dc6900d48ca5fda4d6a432fcf35b4f20c4cc99b8d05ab"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "01 Осмотр лавки.png",
+   "source": "01 Осмотр лавки.png",
+   "file": "media/320e5e932276a7c2a34c0b42.png",
+   "bytes": 260095,
+   "sha": "320e5e932276a7c2a34c0b42fa4f24fe1af85b5396f0edf11621647198d45952"
+  },
+  {
+   "kind": "Звуки",
+   "name": "02 Получение губки.mp3",
+   "source": "02 Получение губки.mp3",
+   "file": "media/8d4b2e899eae1dfb3589fa77.mp3",
+   "bytes": 182901,
+   "sha": "8d4b2e899eae1dfb3589fa77a45e390f35b1ad8b8b6f0586fbe15aff0eaf7ceb"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "02 Получение губки.png",
+   "source": "02 Получение губки.png",
+   "file": "media/d0ff6d27f3d7018ec47d7295.png",
+   "bytes": 277432,
+   "sha": "d0ff6d27f3d7018ec47d72955943ce8da498abb52f4d3b76adce35b7dd534570"
+  },
+  {
+   "kind": "Звуки",
+   "name": "03 Мытьё поверхности.mp3",
+   "source": "03 Мытьё поверхности.mp3",
+   "file": "media/b4ef96448ffe34afac31e20e.mp3",
+   "bytes": 182901,
+   "sha": "b4ef96448ffe34afac31e20e098fd11ab1b386bc3ecb9cafdfcf15b1711c975b"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "03 Мытьё поверхности.png",
+   "source": "03 Мытьё поверхности.png",
+   "file": "media/154e98d8c754d3da58131277.png",
+   "bytes": 260026,
+   "sha": "154e98d8c754d3da581312779c3847c78f5b9d2c7ede073a8de8cdea13062430"
+  },
+  {
+   "kind": "Звуки",
+   "name": "04 Поворот и поиск остатка.mp3",
+   "source": "04 Поворот и поиск остатка.mp3",
+   "file": "media/d4e788f36fd62c5fe76e812c.mp3",
+   "bytes": 211061,
+   "sha": "d4e788f36fd62c5fe76e812cc868ed89a84d23c3dc2d16cd675dcbe5a2b2a6a9"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "04 Поворот и поиск остатка.png",
+   "source": "04 Поворот и поиск остатка.png",
+   "file": "media/f10901230c8630ff14945d3f.png",
+   "bytes": 281415,
+   "sha": "f10901230c8630ff14945d3f7bdfd997bfd07d71ac1f0c4ec77e4037343eeaea"
+  },
+  {
+   "kind": "Звуки",
+   "name": "05 Режим работы инструмента.mp3",
+   "source": "05 Режим работы инструмента.mp3",
+   "file": "media/4e72e16becbdbea68846d5d8.mp3",
+   "bytes": 169004,
+   "sha": "4e72e16becbdbea68846d5d83f5310c142e727969350173bee85a93742d69d87"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "05 Режим работы инструмента.png",
+   "source": "05 Режим работы инструмента.png",
+   "file": "media/9bd08a866795b885762c4e89.png",
+   "bytes": 300968,
+   "sha": "9bd08a866795b885762c4e89d5283fb6aa0f83e538dee8af38f51976b9cbb546"
+  },
+  {
+   "kind": "Звуки",
+   "name": "06 Уборка в хранилище.mp3",
+   "source": "06 Уборка в хранилище.mp3",
+   "file": "media/0dfcbbd900fd1bc3b39bee81.mp3",
+   "bytes": 182901,
+   "sha": "0dfcbbd900fd1bc3b39bee81506304d3f3ccc137bbd1997d9782bf9b504bd7cd"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "06 Уборка в хранилище.png",
+   "source": "06 Уборка в хранилище.png",
+   "file": "media/e64a92d027ab3f08aeee9e06.png",
+   "bytes": 256320,
+   "sha": "e64a92d027ab3f08aeee9e0659eb627d181dd9a96153279fd71a370ba20c176f"
+  },
+  {
+   "kind": "Звуки",
+   "name": "07 Выкладка у окна.mp3",
+   "source": "07 Выкладка у окна.mp3",
+   "file": "media/668f10a7a70b9742e07138a2.mp3",
+   "bytes": 211061,
+   "sha": "668f10a7a70b9742e07138a28e71ff6db1647968c090f4aaef42d6cb594acd5e"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "07 Выкладка у окна.png",
+   "source": "07 Выкладка у окна.png",
+   "file": "media/fd82230e53b341ab088dcdd9.png",
+   "bytes": 247109,
+   "sha": "fd82230e53b341ab088dcdd946e6d3bcfa0c651cc5f46b1bedbf30a0f48c041f"
+  },
+  {
+   "kind": "Звуки",
+   "name": "08 Проверка заказа.mp3",
+   "source": "08 Проверка заказа.mp3",
+   "file": "media/c56247322c50a741dd1bdeaf.mp3",
+   "bytes": 140844,
+   "sha": "c56247322c50a741dd1bdeaf9639f08c32a8a33aa9a9ec80a3748bd60ae0e6e5"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "08 Проверка заказа.png",
+   "source": "08 Проверка заказа.png",
+   "file": "media/754313440f40ccd88206c1c6.png",
+   "bytes": 249301,
+   "sha": "754313440f40ccd88206c1c6619ded29fa36becbda16aff3befc2ca084b7ba6b"
+  },
+  {
+   "kind": "Звуки",
+   "name": "09 Чек с надбавкой.mp3",
+   "source": "09 Чек с надбавкой.mp3",
+   "file": "media/90221adfbcd0ec41ebc8fa12.mp3",
+   "bytes": 113050,
+   "sha": "90221adfbcd0ec41ebc8fa12ab2ca7f8bac65e7e41e296d50ca3841c258706d6"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "09 Чек с надбавкой.png",
+   "source": "09 Чек с надбавкой.png",
+   "file": "media/5769a27d2d9857114e5376b3.png",
+   "bytes": 256394,
+   "sha": "5769a27d2d9857114e5376b3159d4af21c813da9900ab5045b15e927ec5cf47e"
+  },
+  {
+   "kind": "Звуки",
+   "name": "10 Получение денег.mp3",
+   "source": "10 Получение денег.mp3",
+   "file": "media/bcf4d1b2535f5c3c5c7a8496.mp3",
+   "bytes": 70993,
+   "sha": "bcf4d1b2535f5c3c5c7a8496766e5971b8b77930d8de3e2c73ff07869c5916ec"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "10 Получение денег.png",
+   "source": "10 Получение денег.png",
+   "file": "media/c9f63a1a92f6b56fd668000c.png",
+   "bytes": 241172,
+   "sha": "c9f63a1a92f6b56fd668000ce5391fe8a2b6cfe06f231ba33b9b8515755e374c"
+  },
+  {
+   "kind": "Звуки",
+   "name": "11 Покупка долота.mp3",
+   "source": "11 Покупка долота.mp3",
+   "file": "media/e03ab6ca6fc6ed4ad2f8746e.mp3",
+   "bytes": 211061,
+   "sha": "e03ab6ca6fc6ed4ad2f8746e7148ab368a82965a638188cf3cd09236b934b91e"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "11 Покупка долота.png",
+   "source": "11 Покупка долота.png",
+   "file": "media/e876b5e09a067b7c88fcb172.png",
+   "bytes": 284252,
+   "sha": "e876b5e09a067b7c88fcb172100ab2bb84e97a3eb2408b2e282af1fcaee09ff2"
+  },
+  {
+   "kind": "Звуки",
+   "name": "12 Мешок на коврике.mp3",
+   "source": "12 Мешок на коврике.mp3",
+   "file": "media/586f10dbd830fda4e32d0c35.mp3",
+   "bytes": 196798,
+   "sha": "586f10dbd830fda4e32d0c354b5ab9e64cf9bd72e0c67ea8cb974f4a2b72d92e"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "12 Мешок на коврике.png",
+   "source": "12 Мешок на коврике.png",
+   "file": "media/599a6ce5ab52215fe33b66db.png",
+   "bytes": 245675,
+   "sha": "599a6ce5ab52215fe33b66dbbd1fd4f268338ce8fccee03dbb54c880a979c34c"
+  },
+  {
+   "kind": "Звуки",
+   "name": "13 Скалывание слоёв.mp3",
+   "source": "13 Скалывание слоёв.mp3",
+   "file": "media/a3190f0246e76017b4cec0e7.mp3",
+   "bytes": 224958,
+   "sha": "a3190f0246e76017b4cec0e7a4be71a98a5631597618f7975343f718d0f7837e"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "13 Скалывание слоёв.png",
+   "source": "13 Скалывание слоёв.png",
+   "file": "media/a869157cc40bd7f4d4cefe01.png",
+   "bytes": 306661,
+   "sha": "a869157cc40bd7f4d4cefe0152531225cd3fb8a6c42b65c731b6e89c824dd5f9"
+  },
+  {
+   "kind": "Звуки",
+   "name": "14 Раскрытие находки.mp3",
+   "source": "14 Раскрытие находки.mp3",
+   "file": "media/2a45b5be9ff6a6d83888b22a.mp3",
+   "bytes": 113050,
+   "sha": "2a45b5be9ff6a6d83888b22a1cb0079d163659ba3c8d53ff235af3550140d0ef"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "14 Раскрытие находки.png",
+   "source": "14 Раскрытие находки.png",
+   "file": "media/570a135fd48bff32368196c4.png",
+   "bytes": 272137,
+   "sha": "570a135fd48bff32368196c42c48de6f6693becb03edab6a84aeaa97fbf88c01"
+  },
+  {
+   "kind": "Звуки",
+   "name": "15 Лимит работы.mp3",
+   "source": "15 Лимит работы.mp3",
+   "file": "media/75f60c5ea340047c749d0feb.mp3",
+   "bytes": 155107,
+   "sha": "75f60c5ea340047c749d0feba39b894115c082fd6b5c6ec2f45dfbecef2beba7"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "15 Лимит работы.png",
+   "source": "15 Лимит работы.png",
+   "file": "media/0bb15bc5ba3d60046adf4ebd.png",
+   "bytes": 284936,
+   "sha": "0bb15bc5ba3d60046adf4ebd68d549375599be5bce8f79e070180b43c77e2084"
+  },
+  {
+   "kind": "Звуки",
+   "name": "16 Перенос без книги.mp3",
+   "source": "16 Перенос без книги.mp3",
+   "file": "media/eb88624c08a990a81dba6541.mp3",
+   "bytes": 238855,
+   "sha": "eb88624c08a990a81dba654176d4a97ae8393ccd43c32c712185619665225c8c"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "16 Перенос без книги.png",
+   "source": "16 Перенос без книги.png",
+   "file": "media/48e85acfe6adc9c57d6c0b1c.png",
+   "bytes": 246123,
+   "sha": "48e85acfe6adc9c57d6c0b1c7f3100e34f2a711763e0f5ce798b35e0c8b5744d"
+  },
+  {
+   "kind": "Звуки",
+   "name": "17 Сон и смена дня.mp3",
+   "source": "17 Сон и смена дня.mp3",
+   "file": "media/7cd0e6f6bdeef68285738489.mp3",
+   "bytes": 224958,
+   "sha": "7cd0e6f6bdeef6828573848966a4a0b156a8a22b8d3749bec1493ed7bb8c816a"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "17 Сон и смена дня.png",
+   "source": "17 Сон и смена дня.png",
+   "file": "media/e6a7040f3c50ae6b105c7f34.png",
+   "bytes": 247038,
+   "sha": "e6a7040f3c50ae6b105c7f34d3d9e141f0e03845ddede1bc9f91eed0943b83fa"
+  },
+  {
+   "kind": "Звуки",
+   "name": "18 Сводка дня.mp3",
+   "source": "18 Сводка дня.mp3",
+   "file": "media/aaa9219e2c92be3a42590253.mp3",
+   "bytes": 267015,
+   "sha": "aaa9219e2c92be3a42590253a34c31bbe77e88c31116ad9775bf1294f4227b61"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "18 Сводка дня.png",
+   "source": "18 Сводка дня.png",
+   "file": "media/45987eb9f619a5936e77fa17.png",
+   "bytes": 271548,
+   "sha": "45987eb9f619a5936e77fa17dcf4d39a23834de798c27aa34fefa3dcada96ca4"
+  },
+  {
+   "kind": "Звуки",
+   "name": "19 Запрос на конкретную вещь.mp3",
+   "source": "19 Запрос на конкретную вещь.mp3",
+   "file": "media/53ac65ee4ca68082160845d1.mp3",
+   "bytes": 196798,
+   "sha": "53ac65ee4ca68082160845d17b67258ef99beb19d399b90f4c64897a95ce0519"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "19 Запрос на конкретную вещь.png",
+   "source": "19 Запрос на конкретную вещь.png",
+   "file": "media/d7409c01ed23f64350e0d67b.png",
+   "bytes": 234394,
+   "sha": "d7409c01ed23f64350e0d67b520e67f0b65bb32ce232bd3ea03b7f572f016019"
+  },
+  {
+   "kind": "Звуки",
+   "name": "20 Принять цену или отложить.mp3",
+   "source": "20 Принять цену или отложить.mp3",
+   "file": "media/f6ffe6614c70d9447ea3c4d3.mp3",
+   "bytes": 169004,
+   "sha": "f6ffe6614c70d9447ea3c4d39b1c958cc639f247fa9dfc0a923f7f4f1bab7965"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "20 Принять цену или отложить.png",
+   "source": "20 Принять цену или отложить.png",
+   "file": "media/634d157143989d7dfc84cc34.png",
+   "bytes": 263732,
+   "sha": "634d157143989d7dfc84cc34c662a866a65585050823c78df64c43808b28a2bd"
+  },
+  {
+   "kind": "Звуки",
+   "name": "21 Каталог находок.mp3",
+   "source": "21 Каталог находок.mp3",
+   "file": "media/66c26e161f4f9dc54130c751.mp3",
+   "bytes": 182901,
+   "sha": "66c26e161f4f9dc54130c751deaac881853a07f499bcb0b02e7fc07d172cf06a"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "21 Каталог находок.png",
+   "source": "21 Каталог находок.png",
+   "file": "media/ad307798244fe8cd34ee5919.png",
+   "bytes": 260854,
+   "sha": "ad307798244fe8cd34ee5919c49bdfe3eac79ab03065fb2c8dda54709cff8591"
+  },
+  {
+   "kind": "Звуки",
+   "name": "22 Подготовка деталей.mp3",
+   "source": "22 Подготовка деталей.mp3",
+   "file": "media/106f6f0da08cd336fe949950.mp3",
+   "bytes": 196798,
+   "sha": "106f6f0da08cd336fe9499506e04c8c24ac41b538e6d1e7e0f715145f75376ca"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "22 Подготовка деталей.png",
+   "source": "22 Подготовка деталей.png",
+   "file": "media/e517cc14265db93c188e9909.png",
+   "bytes": 250746,
+   "sha": "e517cc14265db93c188e990960ac29ac73fe7dd2a9852ee465995354c1b77ede"
+  },
+  {
+   "kind": "Звуки",
+   "name": "23 Поиск точки соединения.mp3",
+   "source": "23 Поиск точки соединения.mp3",
+   "file": "media/2aef2b8b7074e93c67db49ce.mp3",
+   "bytes": 140844,
+   "sha": "2aef2b8b7074e93c67db49ceb8577919546b7c0c862dbf7797c0c917cebee2d7"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "23 Поиск точки соединения.png",
+   "source": "23 Поиск точки соединения.png",
+   "file": "media/15ef6b5c53bbbf398650211c.png",
+   "bytes": 308060,
+   "sha": "15ef6b5c53bbbf398650211cd2c35a05640a55f4faed863506e353350ab0a3cb"
+  },
+  {
+   "kind": "Звуки",
+   "name": "24 Фиксация сборки.mp3",
+   "source": "24 Фиксация сборки.mp3",
+   "file": "media/bdca716dbd0212d8337d3e9b.mp3",
+   "bytes": 84890,
+   "sha": "bdca716dbd0212d8337d3e9bfe702b2345b798c65001a971d107badcc380e8f0"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "24 Фиксация сборки.png",
+   "source": "24 Фиксация сборки.png",
+   "file": "media/7b9ee7f9730349aa53cf1724.png",
+   "bytes": 305404,
+   "sha": "7b9ee7f9730349aa53cf172409df16def3a97d7167f29d2f2e15c8c640df75ae"
+  },
+  {
+   "kind": "Звуки",
+   "name": "25 Возврат неподходящей лиры.mp3",
+   "source": "25 Возврат неподходящей лиры.mp3",
+   "file": "media/303e700aa6801a85308ba9ac.mp3",
+   "bytes": 196798,
+   "sha": "303e700aa6801a85308ba9ac31c46fcd1f0dea6bcd7247822e9f397648858c3d"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "25 Возврат неподходящей лиры.png",
+   "source": "25 Возврат неподходящей лиры.png",
+   "file": "media/6578203fae09b4ab7ca09a24.png",
+   "bytes": 272307,
+   "sha": "6578203fae09b4ab7ca09a248d5b5789f5c5b9479f20a0665d53909d343515d0"
+  },
+  {
+   "kind": "Звуки",
+   "name": "26 Доработка лиры.mp3",
+   "source": "26 Доработка лиры.mp3",
+   "file": "media/905250c32529caa737a605a9.mp3",
+   "bytes": 126947,
+   "sha": "905250c32529caa737a605a96d1a77ad9d7dc0fa1c43d8871cf8a5bcde10625d"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "26 Доработка лиры.png",
+   "source": "26 Доработка лиры.png",
+   "file": "media/1de77354af4f4b6177874588.png",
+   "bytes": 272074,
+   "sha": "1de77354af4f4b6177874588556a3c51a0875d3366f19c02c0786a7b74092ffc"
+  },
+  {
+   "kind": "Звуки",
+   "name": "27 Радость покупателя.mp3",
+   "source": "27 Радость покупателя.mp3",
+   "file": "media/b06e113f6990881e529ff5f9.mp3",
+   "bytes": 126947,
+   "sha": "b06e113f6990881e529ff5f9c5e0ef1c210244667754657a4920f08975e33583"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "27 Радость покупателя.png",
+   "source": "27 Радость покупателя.png",
+   "file": "media/ee5922af4255d876a535a181.png",
+   "bytes": 227659,
+   "sha": "ee5922af4255d876a535a18164baee7de96e33326a2591c13f59dca6b32a3c41"
+  },
+  {
+   "kind": "Звуки",
+   "name": "28 Репутация народов.mp3",
+   "source": "28 Репутация народов.mp3",
+   "file": "media/e4f165b3586c3e57c8058050.mp3",
+   "bytes": 126947,
+   "sha": "e4f165b3586c3e57c8058050aaf296e7adaf85dc9eb62ccbfd13fedcd674ed12"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "28 Репутация народов.png",
+   "source": "28 Репутация народов.png",
+   "file": "media/cd4861b5568bc1996db0ec44.png",
+   "bytes": 266572,
+   "sha": "cd4861b5568bc1996db0ec44392254bea1000c60d80eb6741b35c1e1b0b4063c"
+  },
+  {
+   "kind": "Звуки",
+   "name": "29 Скидка и репутация.mp3",
+   "source": "29 Скидка и репутация.mp3",
+   "file": "media/3f95df402f817e9122e24598.mp3",
+   "bytes": 238855,
+   "sha": "3f95df402f817e9122e2459812f9236b1858eadb749bea5aa3208915ddef728c"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "29 Скидка и репутация.png",
+   "source": "29 Скидка и репутация.png",
+   "file": "media/3d385eed29470a00a5ae20d5.png",
+   "bytes": 263689,
+   "sha": "3d385eed29470a00a5ae20d5519bba05cf3ab0814989539512cd24a4c76831a0"
+  },
+  {
+   "kind": "Звуки",
+   "name": "30 Параллельные поручения.mp3",
+   "source": "30 Параллельные поручения.mp3",
+   "file": "media/aa67c537e1456638c13f60b9.mp3",
+   "bytes": 126947,
+   "sha": "aa67c537e1456638c13f60b9e1a1028b043f3b94b3685f767fdc80f90aa4f202"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "30 Параллельные поручения.png",
+   "source": "30 Параллельные поручения.png",
+   "file": "media/694dae18a4f5dc9d590f575e.png",
+   "bytes": 287958,
+   "sha": "694dae18a4f5dc9d590f575ed672eee16630af475aafda3a3bbe59109a325956"
+  },
+  {
+   "kind": "Звуки",
+   "name": "31 Снятие пробной детали.mp3",
+   "source": "31 Снятие пробной детали.mp3",
+   "file": "media/68bd20c24e7dbd816b8c2d8a.mp3",
+   "bytes": 155107,
+   "sha": "68bd20c24e7dbd816b8c2d8a0b2886332d96d284fc307fcad26e98b07f52a533"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "31 Снятие пробной детали.png",
+   "source": "31 Снятие пробной детали.png",
+   "file": "media/9d1a15e36aac56519a2fe302.png",
+   "bytes": 308471,
+   "sha": "9d1a15e36aac56519a2fe302fc713c3ec4f4388e61b7b5cf1fa66ac1f309e080"
+  },
+  {
+   "kind": "Звуки",
+   "name": "32 Переход к расширению.mp3",
+   "source": "32 Переход к расширению.mp3",
+   "file": "media/117f9794046803e099ad7f30.mp3",
+   "bytes": 182901,
+   "sha": "117f9794046803e099ad7f30b9924b87962fc1ae26872538225c6ff5029a60f2"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "32 Переход к расширению.png",
+   "source": "32 Переход к расширению.png",
+   "file": "media/93b5376228964d74db48b9be.png",
+   "bytes": 283549,
+   "sha": "93b5376228964d74db48b9be0508b00d4796f60e8feef807595d5acc2ac9aaf2"
+  },
+  {
+   "kind": "Звуки",
+   "name": "33 Чан для замачивания.mp3",
+   "source": "33 Чан для замачивания.mp3",
+   "file": "media/8cd69f2d73343b60f1fd6e62.mp3",
+   "bytes": 155107,
+   "sha": "8cd69f2d73343b60f1fd6e6276c929a52b9169a9982f85dfc13f2ff03a57f6aa"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "33 Чан для замачивания.png",
+   "source": "33 Чан для замачивания.png",
+   "file": "media/85405d1ef2fc4d0fa3bf2ac5.png",
+   "bytes": 298729,
+   "sha": "85405d1ef2fc4d0fa3bf2ac53c4fed6ffcae6abd1e0fb666d6c49013285c3aa1"
+  },
+  {
+   "kind": "Звуки",
+   "name": "34 Свеча у прилавка.mp3",
+   "source": "34 Свеча у прилавка.mp3",
+   "file": "media/a815a6a3af47563102249110.mp3",
+   "bytes": 84890,
+   "sha": "a815a6a3af47563102249110501ce05aec01e2dcddd00a105d57bce3bbc53574"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "34 Свеча у прилавка.png",
+   "source": "34 Свеча у прилавка.png",
+   "file": "media/14a4cae747c903db46979a2a.png",
+   "bytes": 269489,
+   "sha": "14a4cae747c903db46979a2adf476eaaf7a30e160f816a00ef727252eb01c472"
+  },
+  {
+   "kind": "Звуки",
+   "name": "35 Коробка для остатков.mp3",
+   "source": "35 Коробка для остатков.mp3",
+   "file": "media/52dcc7658bb8956429881ddb.mp3",
+   "bytes": 126947,
+   "sha": "52dcc7658bb8956429881ddbeb730138b5aa0e41d0e3dbbc91d2311b85babf98"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "35 Коробка для остатков.png",
+   "source": "35 Коробка для остатков.png",
+   "file": "media/5dcd4def06008dca3168ed70.png",
+   "bytes": 276238,
+   "sha": "5dcd4def06008dca3168ed70d154507bf843e4934538556616b6ee64dcc1dbde"
+  },
+  {
+   "kind": "Звуки",
+   "name": "36 Цепочка улучшений фонаря.mp3",
+   "source": "36 Цепочка улучшений фонаря.mp3",
+   "file": "media/780f42935274c6c118e48a28.mp3",
+   "bytes": 126947,
+   "sha": "780f42935274c6c118e48a28323a101d15c5e29d11fa6c4b77a4756fca40d9f6"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "36 Цепочка улучшений фонаря.png",
+   "source": "36 Цепочка улучшений фонаря.png",
+   "file": "media/5d63dbd4368ee5a670872aaa.png",
+   "bytes": 311197,
+   "sha": "5d63dbd4368ee5a670872aaaf68be68a05578428cb27021b823b8cf4723f7a36"
+  },
+  {
+   "kind": "Звуки",
+   "name": "37 Возвращение именного клиента.mp3",
+   "source": "37 Возвращение именного клиента.mp3",
+   "file": "media/d8996506bc7ece46f3942c4a.mp3",
+   "bytes": 253118,
+   "sha": "d8996506bc7ece46f3942c4aad793da6b01fb162d1ccb72eb724926245ba96ce"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "37 Возвращение именного клиента.png",
+   "source": "37 Возвращение именного клиента.png",
+   "file": "media/382a1f7e890ddb1aa867cf16.png",
+   "bytes": 268075,
+   "sha": "382a1f7e890ddb1aa867cf160033b0de2f7ef9ddf9b735e752991ac922840fc7"
+  },
+  {
+   "kind": "Звуки",
+   "name": "38 Отказ незнакомцу.mp3",
+   "source": "38 Отказ незнакомцу.mp3",
+   "file": "media/e83d7680a23e6f11503215b8.mp3",
+   "bytes": 169004,
+   "sha": "e83d7680a23e6f11503215b8c089f3e90219043ad2e7373839bed886c311a2fa"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "38 Отказ незнакомцу.png",
+   "source": "38 Отказ незнакомцу.png",
+   "file": "media/ff9a4a8208a1e6de176b8aa3.png",
+   "bytes": 264746,
+   "sha": "ff9a4a8208a1e6de176b8aa34f0524bdcc26ea8db9240844ce68589008ce8c92"
+  },
+  {
+   "kind": "Звуки",
+   "name": "39 Список желаний.mp3",
+   "source": "39 Список желаний.mp3",
+   "file": "media/3d05dc9fdf3ac1d994faedbe.mp3",
+   "bytes": 392821,
+   "sha": "3d05dc9fdf3ac1d994faedbeb0468c17d97d7f9713c6353eace1c8eaefebf24e"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "39 Список желаний.png",
+   "source": "39 Список желаний.png",
+   "file": "media/90321f7c956f8bd9a8da939d.png",
+   "bytes": 284180,
+   "sha": "90321f7c956f8bd9a8da939d0a45747dd7ec246282919674a8343cfaa988c98e"
+  },
+  {
+   "kind": "Звуки",
+   "name": "40 Выбор и возврат губки.mp3",
+   "source": "40 Выбор и возврат губки.mp3",
+   "file": "media/03e21c3b14b7582e4b709798.mp3",
+   "bytes": 211061,
+   "sha": "03e21c3b14b7582e4b709798c9b4aba07163fa24abf5e6702ef5a4ae81dcb2ff"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "40 Выбор и возврат губки.png",
+   "source": "40 Выбор и возврат губки.png",
+   "file": "media/dc4952ff446d27e15dbaee48.png",
+   "bytes": 270368,
+   "sha": "dc4952ff446d27e15dbaee48fcd811139c4f57b75a7a9f6cb80aa253449ffe48"
+  },
+  {
+   "kind": "Звуки",
+   "name": "41 Белые метки на блоках.mp3",
+   "source": "41 Белые метки на блоках.mp3",
+   "file": "media/8ad60313d754e13ac7a86d94.mp3",
+   "bytes": 351130,
+   "sha": "8ad60313d754e13ac7a86d94bfcc13d01cba4518e7c946981f9758fabf247ae3"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "41 Белые метки на блоках.png",
+   "source": "41 Белые метки на блоках.png",
+   "file": "media/8951075c7cb1821ec6b3a692.png",
+   "bytes": 277536,
+   "sha": "8951075c7cb1821ec6b3a692eff9cb9b75d24ba62e314fc0adbed09a874f452e"
+  },
+  {
+   "kind": "Звуки",
+   "name": "42 Лупа с нужной линзой.mp3",
+   "source": "42 Лупа с нужной линзой.mp3",
+   "file": "media/37c0589e61af5d0e15c23df6.mp3",
+   "bytes": 169004,
+   "sha": "37c0589e61af5d0e15c23df6e259f20f3381a81862eed5fa75569983f5e0b8d5"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "42 Лупа с нужной линзой.png",
+   "source": "42 Лупа с нужной линзой.png",
+   "file": "media/1e4d99c239b4c78e891693ef.png",
+   "bytes": 278608,
+   "sha": "1e4d99c239b4c78e891693ef86edcfd0d41abdcc725c2413d477da2b725d50b6"
+  }
+ ],
+ "tables": [],
+ "links": [],
+ "screens": []
+}
