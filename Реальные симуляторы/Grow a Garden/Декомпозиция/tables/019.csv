@@ -1,0 +1,15 @@
+﻿offer,price,currency,benefit,duration,note,status,evidence
+Recall Wrench,59,R$,5 переносов,,Списание не установлено,observed,E007
+Blueberry,49,R$,x0,,Списание не установлено,observed,E008
+Watering Can,39,R$,10 применений,,Списание не установлено,observed,E010
+Pitcher Plant,715,R$,Divine,,Списание не установлено,observed,E019
+Skip Timer,199,R$,Ожидание,,Списание не установлено,observed,E023
+Rafflesia,215,R$,Отказ,,Списание не установлено,observed,E024
+Banana,459,R$,x0,,Списание не установлено,observed,E107
+Grow All Plants,375,R$,Диалог дважды,,Списание не установлено,observed,E041
+Red Tractor,189,R$,x1,,Списание не установлено,observed,E045
+Beach Crate,179,R$,x1,,Списание не установлено,observed,E045
+Burning Bud,915,R$,"Prismatic, диалог",,Списание не установлено,observed,E056
+Skip Open,,R$,Цена не проверена,,Списание не установлено,observed,E032
+Skip Growth,,R$,Затем Ready,,Списание не установлено,observed,E035
+Refresh Cosmetics Shop,,R$,Успех в 16:32,,Подтверждение обновления,observed,E044

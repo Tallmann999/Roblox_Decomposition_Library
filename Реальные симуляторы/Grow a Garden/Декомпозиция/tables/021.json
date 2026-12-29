@@ -1,0 +1,202 @@
+[
+ {
+  "shop": "Gear",
+  "item": "Recall Wrench",
+  "price": "150000",
+  "currency": "¢",
+  "extra_cost": "",
+  "condition": "5 переносов",
+  "status": "observed",
+  "evidence": "E007"
+ },
+ {
+  "shop": "Gear",
+  "item": "Recall Wrench",
+  "price": "59",
+  "currency": "R$",
+  "extra_cost": "",
+  "condition": "5 переносов",
+  "status": "observed",
+  "evidence": "E007"
+ },
+ {
+  "shop": "Seeds",
+  "item": "Blueberry",
+  "price": "49",
+  "currency": "R$",
+  "extra_cost": "",
+  "condition": "x0",
+  "status": "observed",
+  "evidence": "E008"
+ },
+ {
+  "shop": "Gear",
+  "item": "Watering Can",
+  "price": "39",
+  "currency": "R$",
+  "extra_cost": "",
+  "condition": "10 применений",
+  "status": "observed",
+  "evidence": "E010"
+ },
+ {
+  "shop": "Seeds",
+  "item": "Pitcher Plant",
+  "price": "715",
+  "currency": "R$",
+  "extra_cost": "",
+  "condition": "Divine",
+  "status": "observed",
+  "evidence": "E019"
+ },
+ {
+  "shop": "Ограда",
+  "item": "Expand",
+  "price": "250000000",
+  "currency": "¢",
+  "extra_cost": "",
+  "condition": "Участок",
+  "status": "observed",
+  "evidence": "E022"
+ },
+ {
+  "shop": "Ограда",
+  "item": "Skip Timer",
+  "price": "199",
+  "currency": "R$",
+  "extra_cost": "",
+  "condition": "Ожидание",
+  "status": "observed",
+  "evidence": "E023"
+ },
+ {
+  "shop": "Seeds",
+  "item": "Rafflesia",
+  "price": "215",
+  "currency": "R$",
+  "extra_cost": "",
+  "condition": "Отказ",
+  "status": "observed",
+  "evidence": "E024"
+ },
+ {
+  "shop": "Seeds",
+  "item": "Banana",
+  "price": "459",
+  "currency": "R$",
+  "extra_cost": "",
+  "condition": "x0",
+  "status": "observed",
+  "evidence": "E107"
+ },
+ {
+  "shop": "Сад",
+  "item": "Grow All Plants",
+  "price": "375",
+  "currency": "R$",
+  "extra_cost": "",
+  "condition": "Диалог дважды",
+  "status": "observed",
+  "evidence": "E041"
+ },
+ {
+  "shop": "Cosmetics",
+  "item": "Red Tractor",
+  "price": "555500000",
+  "currency": "¢",
+  "extra_cost": "",
+  "condition": "x1",
+  "status": "observed",
+  "evidence": "E045"
+ },
+ {
+  "shop": "Cosmetics",
+  "item": "Red Tractor",
+  "price": "189",
+  "currency": "R$",
+  "extra_cost": "",
+  "condition": "x1",
+  "status": "observed",
+  "evidence": "E045"
+ },
+ {
+  "shop": "Cosmetics",
+  "item": "Medium Wood Flooring",
+  "price": "1000000",
+  "currency": "¢",
+  "extra_cost": "",
+  "condition": "x1",
+  "status": "observed",
+  "evidence": "E045"
+ },
+ {
+  "shop": "Cosmetics",
+  "item": "Beach Crate",
+  "price": "88000000",
+  "currency": "¢",
+  "extra_cost": "",
+  "condition": "x1",
+  "status": "observed",
+  "evidence": "E045"
+ },
+ {
+  "shop": "Cosmetics",
+  "item": "Beach Crate",
+  "price": "179",
+  "currency": "R$",
+  "extra_cost": "",
+  "condition": "x1",
+  "status": "observed",
+  "evidence": "E045"
+ },
+ {
+  "shop": "Seeds",
+  "item": "Sugar Apple",
+  "price": "25000000",
+  "currency": "¢",
+  "extra_cost": "",
+  "condition": "x1 → x0",
+  "status": "observed",
+  "evidence": "E052"
+ },
+ {
+  "shop": "Seeds",
+  "item": "Burning Bud",
+  "price": "915",
+  "currency": "R$",
+  "extra_cost": "",
+  "condition": "Prismatic, диалог",
+  "status": "observed",
+  "evidence": "E056"
+ },
+ {
+  "shop": "Ящик",
+  "item": "Skip Open",
+  "price": "",
+  "currency": "R$",
+  "extra_cost": "",
+  "condition": "Цена не проверена",
+  "status": "observed",
+  "evidence": "E032"
+ },
+ {
+  "shop": "Яйцо",
+  "item": "Skip Growth",
+  "price": "",
+  "currency": "R$",
+  "extra_cost": "",
+  "condition": "Затем Ready",
+  "status": "observed",
+  "evidence": "E035"
+ },
+ {
+  "shop": "Cosmetics",
+  "item": "Refresh Cosmetics Shop",
+  "price": "",
+  "currency": "R$",
+  "extra_cost": "",
+  "condition": "Успех в 16:32",
+  "status": "observed",
+  "evidence": "E044"
+ }
+]

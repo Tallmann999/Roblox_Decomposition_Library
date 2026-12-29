@@ -1,0 +1,21 @@
+﻿shop,item,price,currency,extra_cost,condition,status,evidence
+Gear,Recall Wrench,150000,¢,,5 переносов,observed,E007
+Gear,Recall Wrench,59,R$,,5 переносов,observed,E007
+Seeds,Blueberry,49,R$,,x0,observed,E008
+Gear,Watering Can,39,R$,,10 применений,observed,E010
+Seeds,Pitcher Plant,715,R$,,Divine,observed,E019
+Ограда,Expand,250000000,¢,,Участок,observed,E022
+Ограда,Skip Timer,199,R$,,Ожидание,observed,E023
+Seeds,Rafflesia,215,R$,,Отказ,observed,E024
+Seeds,Banana,459,R$,,x0,observed,E107
+Сад,Grow All Plants,375,R$,,Диалог дважды,observed,E041
+Cosmetics,Red Tractor,555500000,¢,,x1,observed,E045
+Cosmetics,Red Tractor,189,R$,,x1,observed,E045
+Cosmetics,Medium Wood Flooring,1000000,¢,,x1,observed,E045
+Cosmetics,Beach Crate,88000000,¢,,x1,observed,E045
+Cosmetics,Beach Crate,179,R$,,x1,observed,E045
+Seeds,Sugar Apple,25000000,¢,,x1 → x0,observed,E052
+Seeds,Burning Bud,915,R$,,"Prismatic, диалог",observed,E056
+Ящик,Skip Open,,R$,,Цена не проверена,observed,E032
+Яйцо,Skip Growth,,R$,,Затем Ready,observed,E035
+Cosmetics,Refresh Cosmetics Shop,,R$,,Успех в 16:32,observed,E044

@@ -1,0 +1,64 @@
+{
+ "schema": 1,
+ "title": "Grow a Garden",
+ "sources": [
+  {
+   "name": "public",
+   "kind": "videokonverter",
+   "frames": 84
+  },
+  {
+   "name": "Демоматериалы",
+   "kind": "Медиа",
+   "files": 5
+  }
+ ],
+ "notes": [],
+ "story": [],
+ "frames": [],
+ "assets": [
+  {
+   "kind": "Звуки",
+   "name": "Заставка Sound из библиотеки.mp3",
+   "source": "Заставка Sound из библиотеки.mp3",
+   "file": "media/a6330110c180c6c15cd17a5e.mp3",
+   "bytes": 45645,
+   "sha": "a6330110c180c6c15cd17a5ec72d21a19690b684e66e1857c044d70aa5a4d5c8"
+  },
+  {
+   "kind": "UI и UX",
+   "name": "Интерфейс.png",
+   "source": "Интерфейс.png",
+   "file": "media/80913712dea16343a7991cbc.png",
+   "bytes": 779910,
+   "sha": "80913712dea16343a7991cbca5f67365605ee87d09cfd63f58291f9d16d37712"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "Маршрут.png",
+   "source": "Маршрут.png",
+   "file": "media/1be8b2a30e570fb2d893bf20.png",
+   "bytes": 32467,
+   "sha": "1be8b2a30e570fb2d893bf200e40fd5bffbc4803882d65b4b54ad437b1a033ae"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "Палитра.png",
+   "source": "Палитра.png",
+   "file": "media/db0d28347b77f2270da4c531.png",
+   "bytes": 24414,
+   "sha": "db0d28347b77f2270da4c531d710dc96698c5b6c7bcc9be3308006ee8017cf1c"
+  },
+  {
+   "kind": "Звуки",
+   "name": "Сигнал повтора из библиотеки.wav",
+   "source": "Сигнал повтора из библиотеки.wav",
+   "file": "media/4487c01a7bb1178f5dff2265.wav",
+   "bytes": 19244,
+   "sha": "4487c01a7bb1178f5dff2265b862581ca938dc0fc9bfec80ee4b0de06d00cf73"
+  }
+ ],
+ "tables": [],
+ "links": [],
+ "screens": []
+}

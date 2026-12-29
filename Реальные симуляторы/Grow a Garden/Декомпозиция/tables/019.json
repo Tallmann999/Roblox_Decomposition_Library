@@ -1,0 +1,142 @@
+[
+ {
+  "offer": "Recall Wrench",
+  "price": "59",
+  "currency": "R$",
+  "benefit": "5 переносов",
+  "duration": "",
+  "note": "Списание не установлено",
+  "status": "observed",
+  "evidence": "E007"
+ },
+ {
+  "offer": "Blueberry",
+  "price": "49",
+  "currency": "R$",
+  "benefit": "x0",
+  "duration": "",
+  "note": "Списание не установлено",
+  "status": "observed",
+  "evidence": "E008"
+ },
+ {
+  "offer": "Watering Can",
+  "price": "39",
+  "currency": "R$",
+  "benefit": "10 применений",
+  "duration": "",
+  "note": "Списание не установлено",
+  "status": "observed",
+  "evidence": "E010"
+ },
+ {
+  "offer": "Pitcher Plant",
+  "price": "715",
+  "currency": "R$",
+  "benefit": "Divine",
+  "duration": "",
+  "note": "Списание не установлено",
+  "status": "observed",
+  "evidence": "E019"
+ },
+ {
+  "offer": "Skip Timer",
+  "price": "199",
+  "currency": "R$",
+  "benefit": "Ожидание",
+  "duration": "",
+  "note": "Списание не установлено",
+  "status": "observed",
+  "evidence": "E023"
+ },
+ {
+  "offer": "Rafflesia",
+  "price": "215",
+  "currency": "R$",
+  "benefit": "Отказ",
+  "duration": "",
+  "note": "Списание не установлено",
+  "status": "observed",
+  "evidence": "E024"
+ },
+ {
+  "offer": "Banana",
+  "price": "459",
+  "currency": "R$",
+  "benefit": "x0",
+  "duration": "",
+  "note": "Списание не установлено",
+  "status": "observed",
+  "evidence": "E107"
+ },
+ {
+  "offer": "Grow All Plants",
+  "price": "375",
+  "currency": "R$",
+  "benefit": "Диалог дважды",
+  "duration": "",
+  "note": "Списание не установлено",
+  "status": "observed",
+  "evidence": "E041"
+ },
+ {
+  "offer": "Red Tractor",
+  "price": "189",
+  "currency": "R$",
+  "benefit": "x1",
+  "duration": "",
+  "note": "Списание не установлено",
+  "status": "observed",
+  "evidence": "E045"
+ },
+ {
+  "offer": "Beach Crate",
+  "price": "179",
+  "currency": "R$",
+  "benefit": "x1",
+  "duration": "",
+  "note": "Списание не установлено",
+  "status": "observed",
+  "evidence": "E045"
+ },
+ {
+  "offer": "Burning Bud",
+  "price": "915",
+  "currency": "R$",
+  "benefit": "Prismatic, диалог",
+  "duration": "",
+  "note": "Списание не установлено",
+  "status": "observed",
+  "evidence": "E056"
+ },
+ {
+  "offer": "Skip Open",
+  "price": "",
+  "currency": "R$",
+  "benefit": "Цена не проверена",
+  "duration": "",
+  "note": "Списание не установлено",
+  "status": "observed",
+  "evidence": "E032"
+ },
+ {
+  "offer": "Skip Growth",
+  "price": "",
+  "currency": "R$",
+  "benefit": "Затем Ready",
+  "duration": "",
+  "note": "Списание не установлено",
+  "status": "observed",
+  "evidence": "E035"
+ },
+ {
+  "offer": "Refresh Cosmetics Shop",
+  "price": "",
+  "currency": "R$",
+  "benefit": "Успех в 16:32",
+  "duration": "",
+  "note": "Подтверждение обновления",
+  "status": "observed",
+  "evidence": "E044"
+ }
+]

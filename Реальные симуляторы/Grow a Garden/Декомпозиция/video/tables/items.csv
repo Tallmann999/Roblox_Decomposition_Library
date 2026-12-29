@@ -1,0 +1,25 @@
+﻿item,acquisition,effect,limits,status,evidence
+Recall Wrench,Gear,5 переносов,Один снимок,observed,E007
+Blueberry,Seeds,x0,Один снимок,observed,E008
+Watering Can,Gear,10 применений,Один снимок,observed,E010
+Pitcher Plant,Seeds,Divine,Один снимок,observed,E019
+Expand,Ограда,Участок,Один снимок,observed,E022
+Skip Timer,Ограда,Ожидание,Один снимок,observed,E023
+Rafflesia,Seeds,Отказ,Один снимок,observed,E024
+Banana,Seeds,x0,Один снимок,observed,E107
+Grow All Plants,Сад,Диалог дважды,Один снимок,observed,E041
+Red Tractor,Cosmetics,x1,Один снимок,observed,E045
+Medium Wood Flooring,Cosmetics,x1,Один снимок,observed,E045
+Beach Crate,Cosmetics,x1,Один снимок,observed,E045
+Sugar Apple,Seeds,x1 → x0,Один снимок,observed,E052
+Burning Bud,Seeds,"Prismatic, диалог",Один снимок,observed,E056
+Skip Open,Ящик,Цена не проверена,Один снимок,observed,E032
+Skip Growth,Яйцо,Затем Ready,Один снимок,observed,E035
+Refresh Cosmetics Shop,Cosmetics,Успех в 16:32,Один снимок,observed,E044
+Basic Sprinkler,Gear,Скорость роста и размер плода по описанию,5 мин,observed,E007
+Master Sprinkler,Запас,Область полива,x5,observed,E011
+Trowel,Gear,Перемещение растения,5 применений на карточке,observed,E010
+Cantaloupe,Пакет,Посадка,Legendary,observed,E025
+Bug Egg,Pet Items,Инкубация,7:44:44 осталось,observed,E027
+Sign Crate,Коробка,Декор,11:20 осталось,observed,E034
+Pineapple,Грядка,Свойства плода,Цена неизвестна,observed,E061

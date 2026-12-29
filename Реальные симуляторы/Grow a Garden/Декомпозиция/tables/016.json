@@ -1,0 +1,194 @@
+[
+ {
+  "item": "Recall Wrench",
+  "acquisition": "Gear",
+  "effect": "5 переносов",
+  "limits": "Один снимок",
+  "status": "observed",
+  "evidence": "E007"
+ },
+ {
+  "item": "Blueberry",
+  "acquisition": "Seeds",
+  "effect": "x0",
+  "limits": "Один снимок",
+  "status": "observed",
+  "evidence": "E008"
+ },
+ {
+  "item": "Watering Can",
+  "acquisition": "Gear",
+  "effect": "10 применений",
+  "limits": "Один снимок",
+  "status": "observed",
+  "evidence": "E010"
+ },
+ {
+  "item": "Pitcher Plant",
+  "acquisition": "Seeds",
+  "effect": "Divine",
+  "limits": "Один снимок",
+  "status": "observed",
+  "evidence": "E019"
+ },
+ {
+  "item": "Expand",
+  "acquisition": "Ограда",
+  "effect": "Участок",
+  "limits": "Один снимок",
+  "status": "observed",
+  "evidence": "E022"
+ },
+ {
+  "item": "Skip Timer",
+  "acquisition": "Ограда",
+  "effect": "Ожидание",
+  "limits": "Один снимок",
+  "status": "observed",
+  "evidence": "E023"
+ },
+ {
+  "item": "Rafflesia",
+  "acquisition": "Seeds",
+  "effect": "Отказ",
+  "limits": "Один снимок",
+  "status": "observed",
+  "evidence": "E024"
+ },
+ {
+  "item": "Banana",
+  "acquisition": "Seeds",
+  "effect": "x0",
+  "limits": "Один снимок",
+  "status": "observed",
+  "evidence": "E107"
+ },
+ {
+  "item": "Grow All Plants",
+  "acquisition": "Сад",
+  "effect": "Диалог дважды",
+  "limits": "Один снимок",
+  "status": "observed",
+  "evidence": "E041"
+ },
+ {
+  "item": "Red Tractor",
+  "acquisition": "Cosmetics",
+  "effect": "x1",
+  "limits": "Один снимок",
+  "status": "observed",
+  "evidence": "E045"
+ },
+ {
+  "item": "Medium Wood Flooring",
+  "acquisition": "Cosmetics",
+  "effect": "x1",
+  "limits": "Один снимок",
+  "status": "observed",
+  "evidence": "E045"
+ },
+ {
+  "item": "Beach Crate",
+  "acquisition": "Cosmetics",
+  "effect": "x1",
+  "limits": "Один снимок",
+  "status": "observed",
+  "evidence": "E045"
+ },
+ {
+  "item": "Sugar Apple",
+  "acquisition": "Seeds",
+  "effect": "x1 → x0",
+  "limits": "Один снимок",
+  "status": "observed",
+  "evidence": "E052"
+ },
+ {
+  "item": "Burning Bud",
+  "acquisition": "Seeds",
+  "effect": "Prismatic, диалог",
+  "limits": "Один снимок",
+  "status": "observed",
+  "evidence": "E056"
+ },
+ {
+  "item": "Skip Open",
+  "acquisition": "Ящик",
+  "effect": "Цена не проверена",
+  "limits": "Один снимок",
+  "status": "observed",
+  "evidence": "E032"
+ },
+ {
+  "item": "Skip Growth",
+  "acquisition": "Яйцо",
+  "effect": "Затем Ready",
+  "limits": "Один снимок",
+  "status": "observed",
+  "evidence": "E035"
+ },
+ {
+  "item": "Refresh Cosmetics Shop",
+  "acquisition": "Cosmetics",
+  "effect": "Успех в 16:32",
+  "limits": "Один снимок",
+  "status": "observed",
+  "evidence": "E044"
+ },
+ {
+  "item": "Basic Sprinkler",
+  "acquisition": "Gear",
+  "effect": "Скорость роста и размер плода по описанию",
+  "limits": "5 мин",
+  "status": "observed",
+  "evidence": "E007"
+ },
+ {
+  "item": "Master Sprinkler",
+  "acquisition": "Запас",
+  "effect": "Область полива",
+  "limits": "x5",
+  "status": "observed",
+  "evidence": "E011"
+ },
+ {
+  "item": "Trowel",
+  "acquisition": "Gear",
+  "effect": "Перемещение растения",
+  "limits": "5 применений на карточке",
+  "status": "observed",
+  "evidence": "E010"
+ },
+ {
+  "item": "Cantaloupe",
+  "acquisition": "Пакет",
+  "effect": "Посадка",
+  "limits": "Legendary",
+  "status": "observed",
+  "evidence": "E025"
+ },
+ {
+  "item": "Bug Egg",
+  "acquisition": "Pet Items",
+  "effect": "Инкубация",
+  "limits": "7:44:44 осталось",
+  "status": "observed",
+  "evidence": "E027"
+ },
+ {
+  "item": "Sign Crate",
+  "acquisition": "Коробка",
+  "effect": "Декор",
+  "limits": "11:20 осталось",
+  "status": "observed",
+  "evidence": "E034"
+ },
+ {
+  "item": "Pineapple",
+  "acquisition": "Грядка",
+  "effect": "Свойства плода",
+  "limits": "Цена неизвестна",
+  "status": "observed",
+  "evidence": "E061"
+ }
+]

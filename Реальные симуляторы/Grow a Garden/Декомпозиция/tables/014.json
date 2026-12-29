@@ -1,0 +1,110 @@
+[
+ {
+  "metric": "Вводный баланс",
+  "value": "1160382591566",
+  "unit": "¢",
+  "condition": "00:08",
+  "note": "Челлендж",
+  "status": "observed",
+  "evidence": "E101"
+ },
+ {
+  "metric": "Обычный старт",
+  "value": "20",
+  "unit": "¢",
+  "condition": "Рассказ",
+  "note": "Нет нового аккаунта",
+  "status": "narrated",
+  "evidence": "E201"
+ },
+ {
+  "metric": "Изменение денег",
+  "value": "1907549447994",
+  "unit": "¢",
+  "condition": "01:26–01:48",
+  "note": "Монтаж",
+  "status": "derived",
+  "evidence": "E301"
+ },
+ {
+  "metric": "Расширение",
+  "value": "250000000",
+  "unit": "¢",
+  "condition": "У ограды",
+  "note": "Разница балансов",
+  "status": "derived",
+  "evidence": "E303"
+ },
+ {
+  "metric": "Группа",
+  "value": "8",
+  "unit": "слотов",
+  "condition": "Панель 2/8",
+  "note": "Не универсальный максимум",
+  "status": "observed",
+  "evidence": "E037"
+ },
+ {
+  "metric": "Оценка Sugar Apple",
+  "value": "26724764",
+  "unit": "¢",
+  "condition": "Осмотр",
+  "note": "Не продажа",
+  "status": "observed",
+  "evidence": "E050"
+ },
+ {
+  "metric": "Семя Sugar Apple",
+  "value": "25000000",
+  "unit": "¢",
+  "condition": "18:40",
+  "note": "Переход остатка",
+  "status": "derived",
+  "evidence": "E302"
+ },
+ {
+  "metric": "Потрачено применений",
+  "value": "254",
+  "unit": "заряда",
+  "condition": "09:00–09:28",
+  "note": "Не скорость расхода",
+  "status": "derived",
+  "evidence": "E304"
+ },
+ {
+  "metric": "Косметика на участке",
+  "value": "125",
+  "unit": "мест",
+  "condition": "2/125",
+  "note": "Один профиль",
+  "status": "observed",
+  "evidence": "E063"
+ },
+ {
+  "metric": "Инвентарь декора",
+  "value": "315",
+  "unit": "мест",
+  "condition": "33/315",
+  "note": "Отдельный лимит",
+  "status": "observed",
+  "evidence": "E063"
+ },
+ {
+  "metric": "Friend Boost",
+  "value": "10",
+  "unit": "%",
+  "condition": "Совместный визит",
+  "note": "База неизвестна",
+  "status": "observed",
+  "evidence": "E117"
+ },
+ {
+  "metric": "Остаток инкубации",
+  "value": "21617",
+  "unit": "секунд",
+  "condition": "6:00:17",
+  "note": "Paradise Egg",
+  "status": "derived",
+  "evidence": "E108"
+ }
+]

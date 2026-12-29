@@ -1,0 +1,47 @@
+[
+ {
+  "location": "Центр",
+  "connects_to": "Сад",
+  "landmark": "Полосатые лавки",
+  "access": "SEEDS / SELL",
+  "object_role": "Обмен",
+  "status": "observed",
+  "evidence": "E053"
+ },
+ {
+  "location": "Ограда",
+  "connects_to": "Новые грядки",
+  "landmark": "Expand",
+  "access": "E",
+  "object_role": "Расширение",
+  "status": "observed",
+  "evidence": "E022"
+ },
+ {
+  "location": "Грядки",
+  "connects_to": "Край",
+  "landmark": "Круг полива",
+  "access": "Курсор",
+  "object_role": "Выращивание",
+  "status": "observed",
+  "evidence": "E014"
+ },
+ {
+  "location": "Вход",
+  "connects_to": "Верх",
+  "landmark": "Цепочка опор",
+  "access": "Прыжки",
+  "object_role": "Путь гостя",
+  "status": "observed",
+  "evidence": "E042"
+ },
+ {
+  "location": "Верх",
+  "connects_to": "Дом",
+  "landmark": "Томат и мост",
+  "access": "По настилу",
+  "object_role": "Обзор",
+  "status": "observed",
+  "evidence": "E060"
+ }
+]

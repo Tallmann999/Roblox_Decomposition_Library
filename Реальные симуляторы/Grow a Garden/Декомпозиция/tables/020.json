@@ -1,0 +1,68 @@
+[
+ {
+  "role": "Трава",
+  "hex": "#5FB845",
+  "frame": "F000268000",
+  "x": "751",
+  "y": "292",
+  "radius": "3",
+  "lighting": "День, кадр",
+  "status": "observed",
+  "evidence": "E014"
+ },
+ {
+  "role": "Почва",
+  "hex": "#B6662F",
+  "frame": "F000268000",
+  "x": "270",
+  "y": "204",
+  "radius": "3",
+  "lighting": "День, кадр",
+  "status": "observed",
+  "evidence": "E014"
+ },
+ {
+  "role": "Круг",
+  "hex": "#9EC860",
+  "frame": "F000268000",
+  "x": "495",
+  "y": "262",
+  "radius": "3",
+  "lighting": "День, кадр",
+  "status": "observed",
+  "evidence": "E014"
+ },
+ {
+  "role": "Проход",
+  "hex": "#6CBF53",
+  "frame": "F000268000",
+  "x": "378",
+  "y": "236",
+  "radius": "3",
+  "lighting": "День, кадр",
+  "status": "observed",
+  "evidence": "E014"
+ },
+ {
+  "role": "Лепесток",
+  "hex": "#E71703",
+  "frame": "F001248000",
+  "x": "394",
+  "y": "75",
+  "radius": "3",
+  "lighting": "День, кадр",
+  "status": "observed",
+  "evidence": "E057"
+ },
+ {
+  "role": "Небо",
+  "hex": "#4CD6E4",
+  "frame": "F001248000",
+  "x": "718",
+  "y": "86",
+  "radius": "3",
+  "lighting": "День, кадр",
+  "status": "observed",
+  "evidence": "E057"
+ }
+]

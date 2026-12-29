@@ -1,0 +1,6 @@
+﻿location,connects_to,landmark,access,object_role,status,evidence
+Центр,Сад,Полосатые лавки,SEEDS / SELL,Обмен,observed,E053
+Ограда,Новые грядки,Expand,E,Расширение,observed,E022
+Грядки,Край,Круг полива,Курсор,Выращивание,observed,E014
+Вход,Верх,Цепочка опор,Прыжки,Путь гостя,observed,E042
+Верх,Дом,Томат и мост,По настилу,Обзор,observed,E060
