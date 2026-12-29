@@ -1,0 +1,584 @@
+{
+ "schema": 1,
+ "title": "Wand & Order",
+ "sources": [
+  {
+   "name": "wa_video",
+   "kind": "videokonverter",
+   "frames": 291
+  },
+  {
+   "name": "wa_media",
+   "kind": "Медиа",
+   "files": 70
+  }
+ ],
+ "notes": [],
+ "story": [],
+ "frames": [],
+ "assets": [
+  {
+   "kind": "Звуки",
+   "name": "01 Настройка камеры и старт.mp3",
+   "source": "01 Настройка камеры и старт.mp3",
+   "file": "media/5c57d75073488a0c80f040c6.mp3",
+   "bytes": 132956,
+   "sha": "5c57d75073488a0c80f040c62e5acab0b8b930542e7d6a46b451922d03e005b3"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "01 Настройка камеры и старт.png",
+   "source": "01 Настройка камеры и старт.png",
+   "file": "media/441e8f3c62837bc2cbfdbcd2.png",
+   "bytes": 259679,
+   "sha": "441e8f3c62837bc2cbfdbcd2463eeb83fa791fd761a8ecfa0394359b4a164ae2"
+  },
+  {
+   "kind": "Звуки",
+   "name": "02 Письмо хозяина.mp3",
+   "source": "02 Письмо хозяина.mp3",
+   "file": "media/f00d1eace41a3154b5128766.mp3",
+   "bytes": 132956,
+   "sha": "f00d1eace41a3154b512876610f40e53f901aea3f3d314480a645d9da07ce8ee"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "02 Письмо хозяина.png",
+   "source": "02 Письмо хозяина.png",
+   "file": "media/7679f0af5827b4c4b40abc38.png",
+   "bytes": 202005,
+   "sha": "7679f0af5827b4c4b40abc387c7bd28758f631aa3f54349033121d8010eb473d"
+  },
+  {
+   "kind": "Звуки",
+   "name": "03 Вихрь опустошает полки.mp3",
+   "source": "03 Вихрь опустошает полки.mp3",
+   "file": "media/6300da413e9e44cc98df0abe.mp3",
+   "bytes": 264926,
+   "sha": "6300da413e9e44cc98df0abe0a5cbf6dd7131c2bbaa1b0a9618a9d5c60cadf8a"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "03 Вихрь опустошает полки.png",
+   "source": "03 Вихрь опустошает полки.png",
+   "file": "media/27bb1dd57d46c93293281a54.png",
+   "bytes": 266374,
+   "sha": "27bb1dd57d46c93293281a548121a9dc34858ab3a85cf2a4cf1c7e85d1000bcd"
+  },
+  {
+   "kind": "Звуки",
+   "name": "04 Выбор из россыпи.mp3",
+   "source": "04 Выбор из россыпи.mp3",
+   "file": "media/d51202f1ac1a60c70a63a671.mp3",
+   "bytes": 156779,
+   "sha": "d51202f1ac1a60c70a63a671968883199184a4b0e29b1071d0cc95b92b2630be"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "04 Выбор из россыпи.png",
+   "source": "04 Выбор из россыпи.png",
+   "file": "media/7432a7f9d9e254e4be77c4a2.png",
+   "bytes": 252527,
+   "sha": "7432a7f9d9e254e4be77c4a2f2bea9be7e9d1bcfa95c7c464fcd114d3b6214f6"
+  },
+  {
+   "kind": "Звуки",
+   "name": "05 Отказ при сбросе.mp3",
+   "source": "05 Отказ при сбросе.mp3",
+   "file": "media/c6fe566770cf3d523ea9baf0.mp3",
+   "bytes": 144867,
+   "sha": "c6fe566770cf3d523ea9baf0ad35691e3d691a2936add4a41a1f58b10ded5ed8"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "05 Отказ при сбросе.png",
+   "source": "05 Отказ при сбросе.png",
+   "file": "media/445123ee3f3fa568a534f44e.png",
+   "bytes": 295054,
+   "sha": "445123ee3f3fa568a534f44eba47126ccc5d5dccff93a6f80e971cf1f19ee5a1"
+  },
+  {
+   "kind": "Звуки",
+   "name": "06 Физическое место без зачёта.mp3",
+   "source": "06 Физическое место без зачёта.mp3",
+   "file": "media/c28080ffe3437acd5babcb40.mp3",
+   "bytes": 120730,
+   "sha": "c28080ffe3437acd5babcb4070323cccc0b9d4da7220c21237b0aac23cccfacf"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "06 Физическое место без зачёта.png",
+   "source": "06 Физическое место без зачёта.png",
+   "file": "media/069338ad170318d3eca1acb9.png",
+   "bytes": 159024,
+   "sha": "069338ad170318d3eca1acb9a9a477147383a6cdb4f912af405d6778ed97d463"
+  },
+  {
+   "kind": "Звуки",
+   "name": "07 Хозяйственный шкаф.mp3",
+   "source": "07 Хозяйственный шкаф.mp3",
+   "file": "media/6ed93c26e0a8117b882c7b6e.mp3",
+   "bytes": 108818,
+   "sha": "6ed93c26e0a8117b882c7b6e1f4d48d244fc5c9b3c41c69c5d6568e8050f306e"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "07 Хозяйственный шкаф.png",
+   "source": "07 Хозяйственный шкаф.png",
+   "file": "media/1c8d3055d5ca3231f80814ea.png",
+   "bytes": 145280,
+   "sha": "1c8d3055d5ca3231f80814eab965903eaa013eee1d8b93ae42a93564db6cedf3"
+  },
+  {
+   "kind": "Звуки",
+   "name": "08 Верхушка стопки.mp3",
+   "source": "08 Верхушка стопки.mp3",
+   "file": "media/910d1c1885374ea1019eef26.mp3",
+   "bytes": 120730,
+   "sha": "910d1c1885374ea1019eef269a51be0be6a1414014b4f6837e40d5018c17ac69"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "08 Верхушка стопки.png",
+   "source": "08 Верхушка стопки.png",
+   "file": "media/64f90b2bf91f397429fd421c.png",
+   "bytes": 224584,
+   "sha": "64f90b2bf91f397429fd421c79b706eb4e9366827bd0ba8a413df20316971065"
+  },
+  {
+   "kind": "Звуки",
+   "name": "09 Видение совпадающих копий.mp3",
+   "source": "09 Видение совпадающих копий.mp3",
+   "file": "media/4b2371b2e2defef2a8906ea0.mp3",
+   "bytes": 72769,
+   "sha": "4b2371b2e2defef2a8906ea01fe8be279ecca45cc48bb8b1dd0c2f810e324a76"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "09 Видение совпадающих копий.png",
+   "source": "09 Видение совпадающих копий.png",
+   "file": "media/5c1d70b605af6dca3936d67c.png",
+   "bytes": 111400,
+   "sha": "5c1d70b605af6dca3936d67c7a754641ef89769b002041ae61e5734c4c967022"
+  },
+  {
+   "kind": "Звуки",
+   "name": "10 Подсказка нужной полки.mp3",
+   "source": "10 Подсказка нужной полки.mp3",
+   "file": "media/ed2769007209aba53759579b.mp3",
+   "bytes": 132956,
+   "sha": "ed2769007209aba53759579bf7abfc8c3b0679f95715c52978a0267423bd9906"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "10 Подсказка нужной полки.png",
+   "source": "10 Подсказка нужной полки.png",
+   "file": "media/6a9f2fea35c724cbddcd82f8.png",
+   "bytes": 111974,
+   "sha": "6a9f2fea35c724cbddcd82f8c85d701e2232d6ea42aea81b75262f15b8210523"
+  },
+  {
+   "kind": "Звуки",
+   "name": "11 Карта двух залов.mp3",
+   "source": "11 Карта двух залов.mp3",
+   "file": "media/4440df6d0f6a108d4b2e6596.mp3",
+   "bytes": 132956,
+   "sha": "4440df6d0f6a108d4b2e65967f63be55bc4c54db4ac87bd5d3c372aa18bad43b"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "11 Карта двух залов.png",
+   "source": "11 Карта двух залов.png",
+   "file": "media/0b0296507bc4de9e09ff4a42.png",
+   "bytes": 215181,
+   "sha": "0b0296507bc4de9e09ff4a42e9176da7936a179917c264ed3e6be13cdd081691"
+  },
+  {
+   "kind": "Звуки",
+   "name": "12 Первый зачтённый предмет.mp3",
+   "source": "12 Первый зачтённый предмет.mp3",
+   "file": "media/5715c7ce094258edc512a85c.mp3",
+   "bytes": 132956,
+   "sha": "5715c7ce094258edc512a85cb79a770c7c223bd064c63566d8511d03401db65d"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "12 Первый зачтённый предмет.png",
+   "source": "12 Первый зачтённый предмет.png",
+   "file": "media/b7354714a97f2610e31f8da9.png",
+   "bytes": 213424,
+   "sha": "b7354714a97f2610e31f8da9e732c42b964efd404b527d3e5fa3a7fafb99e6f1"
+  },
+  {
+   "kind": "Звуки",
+   "name": "13 Перенос правила на другую масть.mp3",
+   "source": "13 Перенос правила на другую масть.mp3",
+   "file": "media/dc0224a747d33352952d4fb4.mp3",
+   "bytes": 144867,
+   "sha": "dc0224a747d33352952d4fb410d941439ec33dd0853f7a3d89a1d5fea18da0c6"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "13 Перенос правила на другую масть.png",
+   "source": "13 Перенос правила на другую масть.png",
+   "file": "media/eff69b3ca6f31ae0d7fe838e.png",
+   "bytes": 188281,
+   "sha": "eff69b3ca6f31ae0d7fe838e81af87bd045b0abf572592e21d3555e3bee48cb0"
+  },
+  {
+   "kind": "Звуки",
+   "name": "14 Исправление соседнего ряда.mp3",
+   "source": "14 Исправление соседнего ряда.mp3",
+   "file": "media/0ae2446d9cef5898dc74d631.mp3",
+   "bytes": 132956,
+   "sha": "0ae2446d9cef5898dc74d631a9d07d25637760f93c68bde99241230df83a5d7e"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "14 Исправление соседнего ряда.png",
+   "source": "14 Исправление соседнего ряда.png",
+   "file": "media/d6a05fe93950afda5fd27bbf.png",
+   "bytes": 174585,
+   "sha": "d6a05fe93950afda5fd27bbf6d7f82ba6f7ea31a8129d95566892dac34e075ea"
+  },
+  {
+   "kind": "Звуки",
+   "name": "15 Рука на шесть мест.mp3",
+   "source": "15 Рука на шесть мест.mp3",
+   "file": "media/e20c8f8f7ea7852309b4930e.mp3",
+   "bytes": 156779,
+   "sha": "e20c8f8f7ea7852309b4930ece4ea0b5eabca4b137a0979d2091ce3bb43c20f7"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "15 Рука на шесть мест.png",
+   "source": "15 Рука на шесть мест.png",
+   "file": "media/c4f5a25a9f6d4e828a5c3b02.png",
+   "bytes": 261360,
+   "sha": "c4f5a25a9f6d4e828a5c3b02b5cc2324fcac0bd070bc2fda45a43bf2f345e01b"
+  },
+  {
+   "kind": "Звуки",
+   "name": "16 Пакетная разгрузка.mp3",
+   "source": "16 Пакетная разгрузка.mp3",
+   "file": "media/c054c837856ddbada8cb461c.mp3",
+   "bytes": 192828,
+   "sha": "c054c837856ddbada8cb461c11d9010c4e044feb21266500f6cf4a58f7b656c3"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "16 Пакетная разгрузка.png",
+   "source": "16 Пакетная разгрузка.png",
+   "file": "media/e7041e9aa439359e791f1e64.png",
+   "bytes": 206614,
+   "sha": "e7041e9aa439359e791f1e64fc0968729ff8a18428af1e369052e89a20cbd058"
+  },
+  {
+   "kind": "Звуки",
+   "name": "17 Первая целая полка.mp3",
+   "source": "17 Первая целая полка.mp3",
+   "file": "media/078bc3ab135b991bedecea9a.mp3",
+   "bytes": 168691,
+   "sha": "078bc3ab135b991bedecea9a16a0667a60925e7308e9fc9eafa4c096c0f96879"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "17 Первая целая полка.png",
+   "source": "17 Первая целая полка.png",
+   "file": "media/e86e7cc96d4c03921956b7a5.png",
+   "bytes": 276151,
+   "sha": "e86e7cc96d4c03921956b7a5e4f20c4957549d027086b1fb080232e2cb08d64e"
+  },
+  {
+   "kind": "Звуки",
+   "name": "18 Сортировка в руках.mp3",
+   "source": "18 Сортировка в руках.mp3",
+   "file": "media/14e09035fbb7a1d432c245a2.mp3",
+   "bytes": 120730,
+   "sha": "14e09035fbb7a1d432c245a2122160b1314a52188a8a27b9e15e5430853e4f77"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "18 Сортировка в руках.png",
+   "source": "18 Сортировка в руках.png",
+   "file": "media/7a6b5ef65500f9f75fc2d0d7.png",
+   "bytes": 89356,
+   "sha": "7a6b5ef65500f9f75fc2d0d73ad729ea3c6b788f80095558a647bd86b07f3605"
+  },
+  {
+   "kind": "Звуки",
+   "name": "19 Метла и смена целей.mp3",
+   "source": "19 Метла и смена целей.mp3",
+   "file": "media/d85ad0b911786547684b2d8f.mp3",
+   "bytes": 204740,
+   "sha": "d85ad0b911786547684b2d8f2854f0a9b9988fc088fe5a03162c83ea85f26faf"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "19 Метла и смена целей.png",
+   "source": "19 Метла и смена целей.png",
+   "file": "media/5ed00f109f9d38ea847b7ad8.png",
+   "bytes": 260289,
+   "sha": "5ed00f109f9d38ea847b7ad8cd611f04da7ef938dc07741752ad38f8a58597ff"
+  },
+  {
+   "kind": "Звуки",
+   "name": "20 Паутина вне радиуса обычной уборки.mp3",
+   "source": "20 Паутина вне радиуса обычной уборки.mp3",
+   "file": "media/41921b26f1cc55508f84be94.mp3",
+   "bytes": 180916,
+   "sha": "41921b26f1cc55508f84be94306f47836d257cdc6bd98f916dfb444c7a0e766e"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "20 Паутина вне радиуса обычной уборки.png",
+   "source": "20 Паутина вне радиуса обычной уборки.png",
+   "file": "media/fb687c4e6b22eb6de5a03480.png",
+   "bytes": 279410,
+   "sha": "fb687c4e6b22eb6de5a0348065028a5f2e8d202e77ca539562df89241ddd5c09"
+  },
+  {
+   "kind": "Звуки",
+   "name": "21 Открытие силы в сундуке.mp3",
+   "source": "21 Открытие силы в сундуке.mp3",
+   "file": "media/ce732dba78626be641d2ad21.mp3",
+   "bytes": 120730,
+   "sha": "ce732dba78626be641d2ad219ce90503d584a6a98983db984c10bd50c6a395ff"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "21 Открытие силы в сундуке.png",
+   "source": "21 Открытие силы в сундуке.png",
+   "file": "media/8df0c00900574fca67f11bcf.png",
+   "bytes": 280789,
+   "sha": "8df0c00900574fca67f11bcf0a4bc8836f79c28aec3718868bc3fe9d7897ebe7"
+  },
+  {
+   "kind": "Звуки",
+   "name": "22 Удаление паутины жестом.mp3",
+   "source": "22 Удаление паутины жестом.mp3",
+   "file": "media/68df0e3775c515d4995b935a.mp3",
+   "bytes": 216965,
+   "sha": "68df0e3775c515d4995b935a160aadc3c20395cb417e888dfb0a7f2eac1e4736"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "22 Удаление паутины жестом.png",
+   "source": "22 Удаление паутины жестом.png",
+   "file": "media/169b57315c8145c16234af57.png",
+   "bytes": 254221,
+   "sha": "169b57315c8145c16234af578bc3f0139dd2e24a94f7a7fb2cf3572557a48cbf"
+  },
+  {
+   "kind": "Звуки",
+   "name": "23 Пятно под россыпью.mp3",
+   "source": "23 Пятно под россыпью.mp3",
+   "file": "media/0d949f241879de7f26a59eca.mp3",
+   "bytes": 132956,
+   "sha": "0d949f241879de7f26a59eca723175c0aa170ea5b38cf3af6d85d336ead6cebd"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "23 Пятно под россыпью.png",
+   "source": "23 Пятно под россыпью.png",
+   "file": "media/06bdb0403eb0a4efa601ccae.png",
+   "bytes": 207017,
+   "sha": "06bdb0403eb0a4efa601ccae4934e3855c85a4481f52016ecaceea9ed653974e"
+  },
+  {
+   "kind": "Звуки",
+   "name": "24 Завершённая секция Пентаклей.mp3",
+   "source": "24 Завершённая секция Пентаклей.mp3",
+   "file": "media/494481d76c971dca4d9e9396.mp3",
+   "bytes": 168691,
+   "sha": "494481d76c971dca4d9e93963da8bf0f5b3064017b725372dec060c1f31f76ed"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "24 Завершённая секция Пентаклей.png",
+   "source": "24 Завершённая секция Пентаклей.png",
+   "file": "media/97b44155d127386614edf023.png",
+   "bytes": 293018,
+   "sha": "97b44155d127386614edf023dc07588bce71e1d230d9a27ea38a0bf4ab3ae2bb"
+  },
+  {
+   "kind": "Звуки",
+   "name": "25 Резерв очков.mp3",
+   "source": "25 Резерв очков.mp3",
+   "file": "media/6e59ebbb1476a780468d822f.mp3",
+   "bytes": 108818,
+   "sha": "6e59ebbb1476a780468d822f691e13a315b682263a4fb8f624b332bff7f54057"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "25 Резерв очков.png",
+   "source": "25 Резерв очков.png",
+   "file": "media/5d1f3b1a45936eb3f4b16aa7.png",
+   "bytes": 127789,
+   "sha": "5d1f3b1a45936eb3f4b16aa7691e9c58f3ca37e6a807d788e3dd01123a83d81e"
+  },
+  {
+   "kind": "Звуки",
+   "name": "26 Точный адрес внутри ряда.mp3",
+   "source": "26 Точный адрес внутри ряда.mp3",
+   "file": "media/8cfd0579d3466cdb599e8e05.mp3",
+   "bytes": 132956,
+   "sha": "8cfd0579d3466cdb599e8e058d8067bb840750cf4736a8ce77e078cdb928a924"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "26 Точный адрес внутри ряда.png",
+   "source": "26 Точный адрес внутри ряда.png",
+   "file": "media/d17ec765906a1c9a98c3d61a.png",
+   "bytes": 272224,
+   "sha": "d17ec765906a1c9a98c3d61a8ee1871954852a8d9ef1d79c8c1268ef82df3038"
+  },
+  {
+   "kind": "Звуки",
+   "name": "27 Заправка лейки.mp3",
+   "source": "27 Заправка лейки.mp3",
+   "file": "media/def8bf6698b4772939d196a4.mp3",
+   "bytes": 144867,
+   "sha": "def8bf6698b4772939d196a495f6e64b17e0e8501e6fbdbb008d96c09103caf0"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "27 Заправка лейки.png",
+   "source": "27 Заправка лейки.png",
+   "file": "media/10645e2b27f5eafa61cc9242.png",
+   "bytes": 156565,
+   "sha": "10645e2b27f5eafa61cc9242d3e401b30061cfd75bd911c9dda3be3a3a95104b"
+  },
+  {
+   "kind": "Звуки",
+   "name": "28 Расход воды на кусты.mp3",
+   "source": "28 Расход воды на кусты.mp3",
+   "file": "media/118fbbcbd294e26eb72033e0.mp3",
+   "bytes": 156779,
+   "sha": "118fbbcbd294e26eb72033e0e93b90beedda3b4e05c98eb46fb11738ed2c19d5"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "28 Расход воды на кусты.png",
+   "source": "28 Расход воды на кусты.png",
+   "file": "media/830eaa454b896b0fb78f7d04.png",
+   "bytes": 220068,
+   "sha": "830eaa454b896b0fb78f7d047639cbd67063fcf9a65e1849710b5381dd4cc048"
+  },
+  {
+   "kind": "Звуки",
+   "name": "29 Секрет пятого заряда.mp3",
+   "source": "29 Секрет пятого заряда.mp3",
+   "file": "media/b74e08b9e20ad6be114e4a1b.mp3",
+   "bytes": 144867,
+   "sha": "b74e08b9e20ad6be114e4a1b6c8ea7796c73f25f26fc207921872e4d0b563ad9"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "29 Секрет пятого заряда.png",
+   "source": "29 Секрет пятого заряда.png",
+   "file": "media/74b293bf0ede5847c4b06d66.png",
+   "bytes": 248634,
+   "sha": "74b293bf0ede5847c4b06d662611f98aae9ec6a4e15323de08a0f5f5ac1dbf19"
+  },
+  {
+   "kind": "Звуки",
+   "name": "30 Протирка портрета.mp3",
+   "source": "30 Протирка портрета.mp3",
+   "file": "media/f0e05f5dcb4901d40389ef15.mp3",
+   "bytes": 120730,
+   "sha": "f0e05f5dcb4901d40389ef158428ef3dacf06c0d9dc2a13c49d596dac6af613e"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "30 Протирка портрета.png",
+   "source": "30 Протирка портрета.png",
+   "file": "media/11655bcec8b035b0e15092c9.png",
+   "bytes": 208270,
+   "sha": "11655bcec8b035b0e15092c9b6f129455990f4c4d85c2e8dc46b86e214d3b094"
+  },
+  {
+   "kind": "Звуки",
+   "name": "31 Блик на последней картине.mp3",
+   "source": "31 Блик на последней картине.mp3",
+   "file": "media/d07ce8e9d6fbb5df0c579e86.mp3",
+   "bytes": 120730,
+   "sha": "d07ce8e9d6fbb5df0c579e86d74e30f0e50d41a2f00db912bc4766284fd13dfd"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "31 Блик на последней картине.png",
+   "source": "31 Блик на последней картине.png",
+   "file": "media/5dbae861b39a185094354091.png",
+   "bytes": 151041,
+   "sha": "5dbae861b39a1850943540919a3df71f4a42b584062c98693c90019133b185d9"
+  },
+  {
+   "kind": "Звуки",
+   "name": "32 Последнее пятно.mp3",
+   "source": "32 Последнее пятно.mp3",
+   "file": "media/a28a944bae06a2494eb3563b.mp3",
+   "bytes": 132956,
+   "sha": "a28a944bae06a2494eb3563ba28c839d4552c7cf9d255c953c06b5b599b71c7f"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "32 Последнее пятно.png",
+   "source": "32 Последнее пятно.png",
+   "file": "media/a86369e68d189e37fdbd6f6f.png",
+   "bytes": 275714,
+   "sha": "a86369e68d189e37fdbd6f6fcad79817bef457393e21975d7cf56bd6112fceb4"
+  },
+  {
+   "kind": "Звуки",
+   "name": "33 Возврат к Мечам.mp3",
+   "source": "33 Возврат к Мечам.mp3",
+   "file": "media/d36e46654c2ecb280be2f0bd.mp3",
+   "bytes": 132956,
+   "sha": "d36e46654c2ecb280be2f0bdb78dc27e716e84e81d305ac3941966104be4b621"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "33 Возврат к Мечам.png",
+   "source": "33 Возврат к Мечам.png",
+   "file": "media/e87a4c12e7f1c82237b5cf4e.png",
+   "bytes": 222448,
+   "sha": "e87a4c12e7f1c82237b5cf4ebd43ccc9a5e322b7a3c06f8421a0b6cc107d1889"
+  },
+  {
+   "kind": "Звуки",
+   "name": "34 Видимый итог сессии.mp3",
+   "source": "34 Видимый итог сессии.mp3",
+   "file": "media/fa4447a6459dc0e2867de92c.mp3",
+   "bytes": 192828,
+   "sha": "fa4447a6459dc0e2867de92c0064ff6f4c9e9f1afcc821711ccf692e91dc09eb"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "34 Видимый итог сессии.png",
+   "source": "34 Видимый итог сессии.png",
+   "file": "media/b0491a31edd2c01deaa559d3.png",
+   "bytes": 284495,
+   "sha": "b0491a31edd2c01deaa559d310701bcf2ab1ee538a7c9db5bd537b1afb584b40"
+  },
+  {
+   "kind": "Звуки",
+   "name": "35 Магнит для копий.mp3",
+   "source": "35 Магнит для копий.mp3",
+   "file": "media/2c1f7d53650ff35c57ea43df.mp3",
+   "bytes": 72769,
+   "sha": "2c1f7d53650ff35c57ea43df4951b7a2f7a78934691027972fa37df625567db5"
+  },
+  {
+   "kind": "Текстуры",
+   "name": "35 Магнит для копий.png",
+   "source": "35 Магнит для копий.png",
+   "file": "media/a36e6b7cfedd9598f6a81e6c.png",
+   "bytes": 123989,
+   "sha": "a36e6b7cfedd9598f6a81e6c9c699e51c43d4835571e205615127fbbb6d429cb"
+  }
+ ],
+ "tables": [],
+ "links": [],
+ "screens": []
+}

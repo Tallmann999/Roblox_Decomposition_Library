@@ -1,0 +1,65 @@
+[
+ {
+  "metric": "Рука",
+  "value": "6",
+  "unit": "мест",
+  "condition": "12:45",
+  "note": "Не путать с числом копий на полке",
+  "status": "observed",
+  "evidence": "E015"
+ },
+ {
+  "metric": "Общий объём",
+  "value": "468",
+  "unit": "предметов",
+  "condition": "Итог",
+  "note": "260 зачтено",
+  "status": "observed",
+  "evidence": "E040"
+ },
+ {
+  "metric": "Полки",
+  "value": "78",
+  "unit": "рядов",
+  "condition": "Итог",
+  "note": "42 зачтено",
+  "status": "observed",
+  "evidence": "E040"
+ },
+ {
+  "metric": "Остаток",
+  "value": "208",
+  "unit": "предметов",
+  "condition": "63:55",
+  "note": "468 − 260",
+  "status": "derived",
+  "evidence": "E046"
+ },
+ {
+  "metric": "Скорость",
+  "value": "5.92",
+  "unit": "предм./мин",
+  "condition": "37:00–49:00",
+  "note": "По записи, возможен монтаж",
+  "status": "derived",
+  "evidence": "E048"
+ },
+ {
+  "metric": "Вода",
+  "value": "5",
+  "unit": "зарядов",
+  "condition": "Полная лейка",
+  "note": "4 обязательных растения и опыт с горшком",
+  "status": "observed",
+  "evidence": "E027 E028 E029"
+ },
+ {
+  "metric": "Очки за ряд",
+  "value": "1",
+  "unit": "очко",
+  "condition": "При отсутствии трат",
+  "note": "Рабочая гипотеза",
+  "status": "derived",
+  "evidence": "E049"
+ }
+]

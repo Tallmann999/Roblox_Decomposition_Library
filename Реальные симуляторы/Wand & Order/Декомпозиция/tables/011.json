@@ -1,0 +1,47 @@
+[
+ {
+  "location": "Ниша",
+  "connects_to": "Лестница",
+  "landmark": "Вода и каменный круг",
+  "access": "Мостик",
+  "object_role": "Пополнение лейки",
+  "status": "observed",
+  "evidence": "E027"
+ },
+ {
+  "location": "Лестница",
+  "connects_to": "Зал с окнами",
+  "landmark": "Портреты",
+  "access": "Ступени",
+  "object_role": "Выход с предметами",
+  "status": "observed",
+  "evidence": "E004 E031"
+ },
+ {
+  "location": "Два зала",
+  "connects_to": "Проход",
+  "landmark": "Красный ковёр",
+  "access": "Арка",
+  "object_role": "Место выбора пути",
+  "status": "observed",
+  "evidence": "E011 E034"
+ },
+ {
+  "location": "Проход",
+  "connects_to": "Шкаф",
+  "landmark": "Кольца",
+  "access": "Створки",
+  "object_role": "Смена инструмента",
+  "status": "observed",
+  "evidence": "E007"
+ },
+ {
+  "location": "Окно",
+  "connects_to": "Сундук",
+  "landmark": "Красные шторы",
+  "access": "Крышка",
+  "object_role": "Открытие силы",
+  "status": "observed",
+  "evidence": "E021"
+ }
+]

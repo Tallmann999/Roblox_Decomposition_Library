@@ -1,0 +1,71 @@
+{
+  "kind": "palette",
+  "title": "Лавка  /  свет и материал",
+  "note": "Медианы квадратов 7 × 7 пикселей. Цвета сняты с записи, а не с исходной текстуры.",
+  "swatches": [
+    {
+      "label": "Штора",
+      "frame_file": "frames/F003040000.png",
+      "x": 104,
+      "y": 161,
+      "radius": 3,
+      "evidence": "E028"
+    },
+    {
+      "label": "Окно",
+      "frame_file": "frames/F003010000.png",
+      "x": 95,
+      "y": 119,
+      "radius": 3,
+      "evidence": "E042"
+    },
+    {
+      "label": "Дерево",
+      "frame_file": "frames/F000385000.png",
+      "x": 248,
+      "y": 99,
+      "radius": 3,
+      "evidence": "E012"
+    },
+    {
+      "label": "Силуэт",
+      "frame_file": "frames/F000695000.png",
+      "x": 320,
+      "y": 201,
+      "radius": 3,
+      "evidence": "E014"
+    },
+    {
+      "label": "Лейка",
+      "frame_file": "frames/F003035000.png",
+      "x": 565,
+      "y": 305,
+      "radius": 3,
+      "evidence": "E027"
+    },
+    {
+      "label": "Перчатка",
+      "frame_file": "frames/F003130000.png",
+      "x": 479,
+      "y": 246,
+      "radius": 3,
+      "evidence": "E031"
+    },
+    {
+      "label": "Камень",
+      "frame_file": "frames/F003025000.png",
+      "x": 250,
+      "y": 57,
+      "radius": 3,
+      "evidence": "E027"
+    },
+    {
+      "label": "Бумага",
+      "frame_file": "frames/F000285000.png",
+      "x": 360,
+      "y": 268,
+      "radius": 3,
+      "evidence": "E009"
+    }
+  ]
+}

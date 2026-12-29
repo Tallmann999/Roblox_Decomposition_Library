@@ -1,0 +1,52 @@
+[
+ {
+  "element": "Счётчики",
+  "screen": "Раскладка",
+  "location": "Левый верх",
+  "state": "Три дроби",
+  "feedback": "Полки, предметы, рука",
+  "friction": "При 6/6 три разных знаменателя",
+  "status": "observed",
+  "evidence": "E015"
+ },
+ {
+  "element": "Список",
+  "screen": "Раскладка",
+  "location": "Слева",
+  "state": "Активная строка золотом",
+  "feedback": "Новая верхушка при разгрузке",
+  "friction": "Прицел подписывает другую вещь",
+  "status": "observed",
+  "evidence": "E016"
+ },
+ {
+  "element": "Команды",
+  "screen": "В руке",
+  "location": "Справа внизу",
+  "state": "Выбросить, бросить удержанием, сложить R, разместить",
+  "feedback": "Иконки кнопок",
+  "friction": "Нажатие и удержание рядом",
+  "status": "observed",
+  "evidence": "E011"
+ },
+ {
+  "element": "Силуэт",
+  "screen": "У шкафа",
+  "location": "Под прицелом",
+  "state": "Зелёный",
+  "feedback": "Место установки",
+  "friction": "Цвет не гарантирует зачёт",
+  "status": "observed",
+  "evidence": "E006 E014"
+ },
+ {
+  "element": "Шкала",
+  "screen": "Лейка",
+  "location": "Справа вверху",
+  "state": "0/5 или 5/5",
+  "feedback": "Вода синего цвета",
+  "friction": "Нужно следить за двумя углами",
+  "status": "observed",
+  "evidence": "E027 E028"
+ }
+]
