@@ -1,0 +1,1445 @@
+{
+  "schema": 1,
+  "source": {
+    "url": "https://www.youtube.com/watch?v=hg7dSy_wzMU",
+    "name": "DELVIR · hg7dSy_wzMU"
+  },
+  "duration": 2368.333333,
+  "duration_timecode": "00:39:28.333",
+  "video": {
+    "stream_index": 0,
+    "width": 854,
+    "height": 480,
+    "duration": 2368.333333,
+    "fps": 30.0,
+    "last_sample": 2368.233333
+  },
+  "audio_tracks": [],
+  "frames": {
+    "F000000000": {
+      "id": "F000000000",
+      "requested_seconds": 0.0,
+      "timecode": "00:00:00.000",
+      "file": "frames/F000000000.jpg"
+    },
+    "F000020000": {
+      "id": "F000020000",
+      "requested_seconds": 20.0,
+      "timecode": "00:00:20.000",
+      "file": "frames/F000020000.jpg"
+    },
+    "F000025000": {
+      "id": "F000025000",
+      "requested_seconds": 25.0,
+      "timecode": "00:00:25.000",
+      "file": "frames/F000025000.jpg"
+    },
+    "F000035000": {
+      "id": "F000035000",
+      "requested_seconds": 35.0,
+      "timecode": "00:00:35.000",
+      "file": "frames/F000035000.jpg"
+    },
+    "F000060000": {
+      "id": "F000060000",
+      "requested_seconds": 60.0,
+      "timecode": "00:01:00.000",
+      "file": "frames/F000060000.jpg"
+    },
+    "F000070000": {
+      "id": "F000070000",
+      "requested_seconds": 70.0,
+      "timecode": "00:01:10.000",
+      "file": "frames/F000070000.jpg"
+    },
+    "F000075000": {
+      "id": "F000075000",
+      "requested_seconds": 75.0,
+      "timecode": "00:01:15.000",
+      "file": "frames/F000075000.jpg"
+    },
+    "F000085000": {
+      "id": "F000085000",
+      "requested_seconds": 85.0,
+      "timecode": "00:01:25.000",
+      "file": "frames/F000085000.jpg"
+    },
+    "F000090000": {
+      "id": "F000090000",
+      "requested_seconds": 90.0,
+      "timecode": "00:01:30.000",
+      "file": "frames/F000090000.jpg"
+    },
+    "F000105000": {
+      "id": "F000105000",
+      "requested_seconds": 105.0,
+      "timecode": "00:01:45.000",
+      "file": "frames/F000105000.jpg"
+    },
+    "F000120000": {
+      "id": "F000120000",
+      "requested_seconds": 120.0,
+      "timecode": "00:02:00.000",
+      "file": "frames/F000120000.jpg"
+    },
+    "F000125000": {
+      "id": "F000125000",
+      "requested_seconds": 125.0,
+      "timecode": "00:02:05.000",
+      "file": "frames/F000125000.jpg"
+    },
+    "F000130000": {
+      "id": "F000130000",
+      "requested_seconds": 130.0,
+      "timecode": "00:02:10.000",
+      "file": "frames/F000130000.jpg"
+    },
+    "F000145000": {
+      "id": "F000145000",
+      "requested_seconds": 145.0,
+      "timecode": "00:02:25.000",
+      "file": "frames/F000145000.jpg"
+    },
+    "F000150000": {
+      "id": "F000150000",
+      "requested_seconds": 150.0,
+      "timecode": "00:02:30.000",
+      "file": "frames/F000150000.jpg"
+    },
+    "F000165000": {
+      "id": "F000165000",
+      "requested_seconds": 165.0,
+      "timecode": "00:02:45.000",
+      "file": "frames/F000165000.jpg"
+    },
+    "F000175000": {
+      "id": "F000175000",
+      "requested_seconds": 175.0,
+      "timecode": "00:02:55.000",
+      "file": "frames/F000175000.jpg"
+    },
+    "F000180000": {
+      "id": "F000180000",
+      "requested_seconds": 180.0,
+      "timecode": "00:03:00.000",
+      "file": "frames/F000180000.jpg"
+    },
+    "F000205000": {
+      "id": "F000205000",
+      "requested_seconds": 205.0,
+      "timecode": "00:03:25.000",
+      "file": "frames/F000205000.jpg"
+    },
+    "F000225000": {
+      "id": "F000225000",
+      "requested_seconds": 225.0,
+      "timecode": "00:03:45.000",
+      "file": "frames/F000225000.jpg"
+    },
+    "F000230000": {
+      "id": "F000230000",
+      "requested_seconds": 230.0,
+      "timecode": "00:03:50.000",
+      "file": "frames/F000230000.jpg"
+    },
+    "F000235000": {
+      "id": "F000235000",
+      "requested_seconds": 235.0,
+      "timecode": "00:03:55.000",
+      "file": "frames/F000235000.jpg"
+    },
+    "F000240000": {
+      "id": "F000240000",
+      "requested_seconds": 240.0,
+      "timecode": "00:04:00.000",
+      "file": "frames/F000240000.jpg"
+    },
+    "F000290000": {
+      "id": "F000290000",
+      "requested_seconds": 290.0,
+      "timecode": "00:04:50.000",
+      "file": "frames/F000290000.jpg"
+    },
+    "F000300000": {
+      "id": "F000300000",
+      "requested_seconds": 300.0,
+      "timecode": "00:05:00.000",
+      "file": "frames/F000300000.jpg"
+    },
+    "F000330000": {
+      "id": "F000330000",
+      "requested_seconds": 330.0,
+      "timecode": "00:05:30.000",
+      "file": "frames/F000330000.jpg"
+    },
+    "F000335000": {
+      "id": "F000335000",
+      "requested_seconds": 335.0,
+      "timecode": "00:05:35.000",
+      "file": "frames/F000335000.jpg"
+    },
+    "F000340000": {
+      "id": "F000340000",
+      "requested_seconds": 340.0,
+      "timecode": "00:05:40.000",
+      "file": "frames/F000340000.jpg"
+    },
+    "F000360000": {
+      "id": "F000360000",
+      "requested_seconds": 360.0,
+      "timecode": "00:06:00.000",
+      "file": "frames/F000360000.jpg"
+    },
+    "F000365000": {
+      "id": "F000365000",
+      "requested_seconds": 365.0,
+      "timecode": "00:06:05.000",
+      "file": "frames/F000365000.jpg"
+    },
+    "F000395000": {
+      "id": "F000395000",
+      "requested_seconds": 395.0,
+      "timecode": "00:06:35.000",
+      "file": "frames/F000395000.png"
+    },
+    "F000420000": {
+      "id": "F000420000",
+      "requested_seconds": 420.0,
+      "timecode": "00:07:00.000",
+      "file": "frames/F000420000.jpg"
+    },
+    "F000440000": {
+      "id": "F000440000",
+      "requested_seconds": 440.0,
+      "timecode": "00:07:20.000",
+      "file": "frames/F000440000.jpg"
+    },
+    "F000445000": {
+      "id": "F000445000",
+      "requested_seconds": 445.0,
+      "timecode": "00:07:25.000",
+      "file": "frames/F000445000.jpg"
+    },
+    "F000480000": {
+      "id": "F000480000",
+      "requested_seconds": 480.0,
+      "timecode": "00:08:00.000",
+      "file": "frames/F000480000.jpg"
+    },
+    "F000485000": {
+      "id": "F000485000",
+      "requested_seconds": 485.0,
+      "timecode": "00:08:05.000",
+      "file": "frames/F000485000.jpg"
+    },
+    "F000530000": {
+      "id": "F000530000",
+      "requested_seconds": 530.0,
+      "timecode": "00:08:50.000",
+      "file": "frames/F000530000.jpg"
+    },
+    "F000540000": {
+      "id": "F000540000",
+      "requested_seconds": 540.0,
+      "timecode": "00:09:00.000",
+      "file": "frames/F000540000.jpg"
+    },
+    "F000545000": {
+      "id": "F000545000",
+      "requested_seconds": 545.0,
+      "timecode": "00:09:05.000",
+      "file": "frames/F000545000.jpg"
+    },
+    "F000565000": {
+      "id": "F000565000",
+      "requested_seconds": 565.0,
+      "timecode": "00:09:25.000",
+      "file": "frames/F000565000.jpg"
+    },
+    "F000580000": {
+      "id": "F000580000",
+      "requested_seconds": 580.0,
+      "timecode": "00:09:40.000",
+      "file": "frames/F000580000.jpg"
+    },
+    "F000600000": {
+      "id": "F000600000",
+      "requested_seconds": 600.0,
+      "timecode": "00:10:00.000",
+      "file": "frames/F000600000.jpg"
+    },
+    "F000640000": {
+      "id": "F000640000",
+      "requested_seconds": 640.0,
+      "timecode": "00:10:40.000",
+      "file": "frames/F000640000.jpg"
+    },
+    "F000660000": {
+      "id": "F000660000",
+      "requested_seconds": 660.0,
+      "timecode": "00:11:00.000",
+      "file": "frames/F000660000.jpg"
+    },
+    "F000675000": {
+      "id": "F000675000",
+      "requested_seconds": 675.0,
+      "timecode": "00:11:15.000",
+      "file": "frames/F000675000.jpg"
+    },
+    "F000690000": {
+      "id": "F000690000",
+      "requested_seconds": 690.0,
+      "timecode": "00:11:30.000",
+      "file": "frames/F000690000.jpg"
+    },
+    "F000700000": {
+      "id": "F000700000",
+      "requested_seconds": 700.0,
+      "timecode": "00:11:40.000",
+      "file": "frames/F000700000.jpg"
+    },
+    "F000720000": {
+      "id": "F000720000",
+      "requested_seconds": 720.0,
+      "timecode": "00:12:00.000",
+      "file": "frames/F000720000.jpg"
+    },
+    "F000730000": {
+      "id": "F000730000",
+      "requested_seconds": 730.0,
+      "timecode": "00:12:10.000",
+      "file": "frames/F000730000.png"
+    },
+    "F000745000": {
+      "id": "F000745000",
+      "requested_seconds": 745.0,
+      "timecode": "00:12:25.000",
+      "file": "frames/F000745000.jpg"
+    },
+    "F000750000": {
+      "id": "F000750000",
+      "requested_seconds": 750.0,
+      "timecode": "00:12:30.000",
+      "file": "frames/F000750000.jpg"
+    },
+    "F000780000": {
+      "id": "F000780000",
+      "requested_seconds": 780.0,
+      "timecode": "00:13:00.000",
+      "file": "frames/F000780000.jpg"
+    },
+    "F000805000": {
+      "id": "F000805000",
+      "requested_seconds": 805.0,
+      "timecode": "00:13:25.000",
+      "file": "frames/F000805000.jpg"
+    },
+    "F000840000": {
+      "id": "F000840000",
+      "requested_seconds": 840.0,
+      "timecode": "00:14:00.000",
+      "file": "frames/F000840000.jpg"
+    },
+    "F000850000": {
+      "id": "F000850000",
+      "requested_seconds": 850.0,
+      "timecode": "00:14:10.000",
+      "file": "frames/F000850000.jpg"
+    },
+    "F000900000": {
+      "id": "F000900000",
+      "requested_seconds": 900.0,
+      "timecode": "00:15:00.000",
+      "file": "frames/F000900000.jpg"
+    },
+    "F000905000": {
+      "id": "F000905000",
+      "requested_seconds": 905.0,
+      "timecode": "00:15:05.000",
+      "file": "frames/F000905000.jpg"
+    },
+    "F000925000": {
+      "id": "F000925000",
+      "requested_seconds": 925.0,
+      "timecode": "00:15:25.000",
+      "file": "frames/F000925000.jpg"
+    },
+    "F000930000": {
+      "id": "F000930000",
+      "requested_seconds": 930.0,
+      "timecode": "00:15:30.000",
+      "file": "frames/F000930000.jpg"
+    },
+    "F000935000": {
+      "id": "F000935000",
+      "requested_seconds": 935.0,
+      "timecode": "00:15:35.000",
+      "file": "frames/F000935000.jpg"
+    },
+    "F000950000": {
+      "id": "F000950000",
+      "requested_seconds": 950.0,
+      "timecode": "00:15:50.000",
+      "file": "frames/F000950000.jpg"
+    },
+    "F000960000": {
+      "id": "F000960000",
+      "requested_seconds": 960.0,
+      "timecode": "00:16:00.000",
+      "file": "frames/F000960000.jpg"
+    },
+    "F000975000": {
+      "id": "F000975000",
+      "requested_seconds": 975.0,
+      "timecode": "00:16:15.000",
+      "file": "frames/F000975000.jpg"
+    },
+    "F000980000": {
+      "id": "F000980000",
+      "requested_seconds": 980.0,
+      "timecode": "00:16:20.000",
+      "file": "frames/F000980000.jpg"
+    },
+    "F001010000": {
+      "id": "F001010000",
+      "requested_seconds": 1010.0,
+      "timecode": "00:16:50.000",
+      "file": "frames/F001010000.jpg"
+    },
+    "F001015000": {
+      "id": "F001015000",
+      "requested_seconds": 1015.0,
+      "timecode": "00:16:55.000",
+      "file": "frames/F001015000.jpg"
+    },
+    "F001020000": {
+      "id": "F001020000",
+      "requested_seconds": 1020.0,
+      "timecode": "00:17:00.000",
+      "file": "frames/F001020000.png"
+    },
+    "F001035000": {
+      "id": "F001035000",
+      "requested_seconds": 1035.0,
+      "timecode": "00:17:15.000",
+      "file": "frames/F001035000.jpg"
+    },
+    "F001050000": {
+      "id": "F001050000",
+      "requested_seconds": 1050.0,
+      "timecode": "00:17:30.000",
+      "file": "frames/F001050000.jpg"
+    },
+    "F001080000": {
+      "id": "F001080000",
+      "requested_seconds": 1080.0,
+      "timecode": "00:18:00.000",
+      "file": "frames/F001080000.jpg"
+    },
+    "F001085000": {
+      "id": "F001085000",
+      "requested_seconds": 1085.0,
+      "timecode": "00:18:05.000",
+      "file": "frames/F001085000.jpg"
+    },
+    "F001095000": {
+      "id": "F001095000",
+      "requested_seconds": 1095.0,
+      "timecode": "00:18:15.000",
+      "file": "frames/F001095000.jpg"
+    },
+    "F001105000": {
+      "id": "F001105000",
+      "requested_seconds": 1105.0,
+      "timecode": "00:18:25.000",
+      "file": "frames/F001105000.jpg"
+    },
+    "F001130000": {
+      "id": "F001130000",
+      "requested_seconds": 1130.0,
+      "timecode": "00:18:50.000",
+      "file": "frames/F001130000.jpg"
+    },
+    "F001135000": {
+      "id": "F001135000",
+      "requested_seconds": 1135.0,
+      "timecode": "00:18:55.000",
+      "file": "frames/F001135000.jpg"
+    },
+    "F001140000": {
+      "id": "F001140000",
+      "requested_seconds": 1140.0,
+      "timecode": "00:19:00.000",
+      "file": "frames/F001140000.jpg"
+    },
+    "F001150000": {
+      "id": "F001150000",
+      "requested_seconds": 1150.0,
+      "timecode": "00:19:10.000",
+      "file": "frames/F001150000.jpg"
+    },
+    "F001170000": {
+      "id": "F001170000",
+      "requested_seconds": 1170.0,
+      "timecode": "00:19:30.000",
+      "file": "frames/F001170000.png"
+    },
+    "F001185000": {
+      "id": "F001185000",
+      "requested_seconds": 1185.0,
+      "timecode": "00:19:45.000",
+      "file": "frames/F001185000.jpg"
+    },
+    "F001200000": {
+      "id": "F001200000",
+      "requested_seconds": 1200.0,
+      "timecode": "00:20:00.000",
+      "file": "frames/F001200000.jpg"
+    },
+    "F001205000": {
+      "id": "F001205000",
+      "requested_seconds": 1205.0,
+      "timecode": "00:20:05.000",
+      "file": "frames/F001205000.jpg"
+    },
+    "F001225000": {
+      "id": "F001225000",
+      "requested_seconds": 1225.0,
+      "timecode": "00:20:25.000",
+      "file": "frames/F001225000.jpg"
+    },
+    "F001260000": {
+      "id": "F001260000",
+      "requested_seconds": 1260.0,
+      "timecode": "00:21:00.000",
+      "file": "frames/F001260000.jpg"
+    },
+    "F001275000": {
+      "id": "F001275000",
+      "requested_seconds": 1275.0,
+      "timecode": "00:21:15.000",
+      "file": "frames/F001275000.jpg"
+    },
+    "F001320000": {
+      "id": "F001320000",
+      "requested_seconds": 1320.0,
+      "timecode": "00:22:00.000",
+      "file": "frames/F001320000.jpg"
+    },
+    "F001340000": {
+      "id": "F001340000",
+      "requested_seconds": 1340.0,
+      "timecode": "00:22:20.000",
+      "file": "frames/F001340000.jpg"
+    },
+    "F001350000": {
+      "id": "F001350000",
+      "requested_seconds": 1350.0,
+      "timecode": "00:22:30.000",
+      "file": "frames/F001350000.jpg"
+    },
+    "F001365000": {
+      "id": "F001365000",
+      "requested_seconds": 1365.0,
+      "timecode": "00:22:45.000",
+      "file": "frames/F001365000.jpg"
+    },
+    "F001370000": {
+      "id": "F001370000",
+      "requested_seconds": 1370.0,
+      "timecode": "00:22:50.000",
+      "file": "frames/F001370000.jpg"
+    },
+    "F001380000": {
+      "id": "F001380000",
+      "requested_seconds": 1380.0,
+      "timecode": "00:23:00.000",
+      "file": "frames/F001380000.jpg"
+    },
+    "F001395000": {
+      "id": "F001395000",
+      "requested_seconds": 1395.0,
+      "timecode": "00:23:15.000",
+      "file": "frames/F001395000.jpg"
+    },
+    "F001410000": {
+      "id": "F001410000",
+      "requested_seconds": 1410.0,
+      "timecode": "00:23:30.000",
+      "file": "frames/F001410000.jpg"
+    },
+    "F001430000": {
+      "id": "F001430000",
+      "requested_seconds": 1430.0,
+      "timecode": "00:23:50.000",
+      "file": "frames/F001430000.jpg"
+    },
+    "F001440000": {
+      "id": "F001440000",
+      "requested_seconds": 1440.0,
+      "timecode": "00:24:00.000",
+      "file": "frames/F001440000.jpg"
+    },
+    "F001465000": {
+      "id": "F001465000",
+      "requested_seconds": 1465.0,
+      "timecode": "00:24:25.000",
+      "file": "frames/F001465000.jpg"
+    },
+    "F001500000": {
+      "id": "F001500000",
+      "requested_seconds": 1500.0,
+      "timecode": "00:25:00.000",
+      "file": "frames/F001500000.jpg"
+    },
+    "F001505000": {
+      "id": "F001505000",
+      "requested_seconds": 1505.0,
+      "timecode": "00:25:05.000",
+      "file": "frames/F001505000.jpg"
+    },
+    "F001515000": {
+      "id": "F001515000",
+      "requested_seconds": 1515.0,
+      "timecode": "00:25:15.000",
+      "file": "frames/F001515000.jpg"
+    },
+    "F001525000": {
+      "id": "F001525000",
+      "requested_seconds": 1525.0,
+      "timecode": "00:25:25.000",
+      "file": "frames/F001525000.jpg"
+    },
+    "F001540000": {
+      "id": "F001540000",
+      "requested_seconds": 1540.0,
+      "timecode": "00:25:40.000",
+      "file": "frames/F001540000.png"
+    },
+    "F001560000": {
+      "id": "F001560000",
+      "requested_seconds": 1560.0,
+      "timecode": "00:26:00.000",
+      "file": "frames/F001560000.jpg"
+    },
+    "F001565000": {
+      "id": "F001565000",
+      "requested_seconds": 1565.0,
+      "timecode": "00:26:05.000",
+      "file": "frames/F001565000.jpg"
+    },
+    "F001580000": {
+      "id": "F001580000",
+      "requested_seconds": 1580.0,
+      "timecode": "00:26:20.000",
+      "file": "frames/F001580000.jpg"
+    },
+    "F001610000": {
+      "id": "F001610000",
+      "requested_seconds": 1610.0,
+      "timecode": "00:26:50.000",
+      "file": "frames/F001610000.jpg"
+    },
+    "F001620000": {
+      "id": "F001620000",
+      "requested_seconds": 1620.0,
+      "timecode": "00:27:00.000",
+      "file": "frames/F001620000.jpg"
+    },
+    "F001645000": {
+      "id": "F001645000",
+      "requested_seconds": 1645.0,
+      "timecode": "00:27:25.000",
+      "file": "frames/F001645000.jpg"
+    },
+    "F001650000": {
+      "id": "F001650000",
+      "requested_seconds": 1650.0,
+      "timecode": "00:27:30.000",
+      "file": "frames/F001650000.jpg"
+    },
+    "F001665000": {
+      "id": "F001665000",
+      "requested_seconds": 1665.0,
+      "timecode": "00:27:45.000",
+      "file": "frames/F001665000.jpg"
+    },
+    "F001680000": {
+      "id": "F001680000",
+      "requested_seconds": 1680.0,
+      "timecode": "00:28:00.000",
+      "file": "frames/F001680000.jpg"
+    },
+    "F001700000": {
+      "id": "F001700000",
+      "requested_seconds": 1700.0,
+      "timecode": "00:28:20.000",
+      "file": "frames/F001700000.jpg"
+    },
+    "F001735000": {
+      "id": "F001735000",
+      "requested_seconds": 1735.0,
+      "timecode": "00:28:55.000",
+      "file": "frames/F001735000.jpg"
+    },
+    "F001740000": {
+      "id": "F001740000",
+      "requested_seconds": 1740.0,
+      "timecode": "00:29:00.000",
+      "file": "frames/F001740000.jpg"
+    },
+    "F001745000": {
+      "id": "F001745000",
+      "requested_seconds": 1745.0,
+      "timecode": "00:29:05.000",
+      "file": "frames/F001745000.jpg"
+    },
+    "F001765000": {
+      "id": "F001765000",
+      "requested_seconds": 1765.0,
+      "timecode": "00:29:25.000",
+      "file": "frames/F001765000.jpg"
+    },
+    "F001775000": {
+      "id": "F001775000",
+      "requested_seconds": 1775.0,
+      "timecode": "00:29:35.000",
+      "file": "frames/F001775000.jpg"
+    },
+    "F001790000": {
+      "id": "F001790000",
+      "requested_seconds": 1790.0,
+      "timecode": "00:29:50.000",
+      "file": "frames/F001790000.jpg"
+    },
+    "F001800000": {
+      "id": "F001800000",
+      "requested_seconds": 1800.0,
+      "timecode": "00:30:00.000",
+      "file": "frames/F001800000.jpg"
+    },
+    "F001825000": {
+      "id": "F001825000",
+      "requested_seconds": 1825.0,
+      "timecode": "00:30:25.000",
+      "file": "frames/F001825000.jpg"
+    },
+    "F001850000": {
+      "id": "F001850000",
+      "requested_seconds": 1850.0,
+      "timecode": "00:30:50.000",
+      "file": "frames/F001850000.jpg"
+    },
+    "F001860000": {
+      "id": "F001860000",
+      "requested_seconds": 1860.0,
+      "timecode": "00:31:00.000",
+      "file": "frames/F001860000.jpg"
+    },
+    "F001865000": {
+      "id": "F001865000",
+      "requested_seconds": 1865.0,
+      "timecode": "00:31:05.000",
+      "file": "frames/F001865000.jpg"
+    },
+    "F001900000": {
+      "id": "F001900000",
+      "requested_seconds": 1900.0,
+      "timecode": "00:31:40.000",
+      "file": "frames/F001900000.jpg"
+    },
+    "F001905000": {
+      "id": "F001905000",
+      "requested_seconds": 1905.0,
+      "timecode": "00:31:45.000",
+      "file": "frames/F001905000.jpg"
+    },
+    "F001910000": {
+      "id": "F001910000",
+      "requested_seconds": 1910.0,
+      "timecode": "00:31:50.000",
+      "file": "frames/F001910000.jpg"
+    },
+    "F001920000": {
+      "id": "F001920000",
+      "requested_seconds": 1920.0,
+      "timecode": "00:32:00.000",
+      "file": "frames/F001920000.jpg"
+    },
+    "F001930000": {
+      "id": "F001930000",
+      "requested_seconds": 1930.0,
+      "timecode": "00:32:10.000",
+      "file": "frames/F001930000.jpg"
+    },
+    "F001940000": {
+      "id": "F001940000",
+      "requested_seconds": 1940.0,
+      "timecode": "00:32:20.000",
+      "file": "frames/F001940000.jpg"
+    },
+    "F001965000": {
+      "id": "F001965000",
+      "requested_seconds": 1965.0,
+      "timecode": "00:32:45.000",
+      "file": "frames/F001965000.jpg"
+    },
+    "F001975000": {
+      "id": "F001975000",
+      "requested_seconds": 1975.0,
+      "timecode": "00:32:55.000",
+      "file": "frames/F001975000.jpg"
+    },
+    "F001980000": {
+      "id": "F001980000",
+      "requested_seconds": 1980.0,
+      "timecode": "00:33:00.000",
+      "file": "frames/F001980000.jpg"
+    },
+    "F002025000": {
+      "id": "F002025000",
+      "requested_seconds": 2025.0,
+      "timecode": "00:33:45.000",
+      "file": "frames/F002025000.jpg"
+    },
+    "F002040000": {
+      "id": "F002040000",
+      "requested_seconds": 2040.0,
+      "timecode": "00:34:00.000",
+      "file": "frames/F002040000.jpg"
+    },
+    "F002100000": {
+      "id": "F002100000",
+      "requested_seconds": 2100.0,
+      "timecode": "00:35:00.000",
+      "file": "frames/F002100000.jpg"
+    },
+    "F002125000": {
+      "id": "F002125000",
+      "requested_seconds": 2125.0,
+      "timecode": "00:35:25.000",
+      "file": "frames/F002125000.jpg"
+    },
+    "F002135000": {
+      "id": "F002135000",
+      "requested_seconds": 2135.0,
+      "timecode": "00:35:35.000",
+      "file": "frames/F002135000.png"
+    },
+    "F002160000": {
+      "id": "F002160000",
+      "requested_seconds": 2160.0,
+      "timecode": "00:36:00.000",
+      "file": "frames/F002160000.jpg"
+    },
+    "F002195000": {
+      "id": "F002195000",
+      "requested_seconds": 2195.0,
+      "timecode": "00:36:35.000",
+      "file": "frames/F002195000.jpg"
+    },
+    "F002220000": {
+      "id": "F002220000",
+      "requested_seconds": 2220.0,
+      "timecode": "00:37:00.000",
+      "file": "frames/F002220000.jpg"
+    },
+    "F002245000": {
+      "id": "F002245000",
+      "requested_seconds": 2245.0,
+      "timecode": "00:37:25.000",
+      "file": "frames/F002245000.jpg"
+    },
+    "F002260000": {
+      "id": "F002260000",
+      "requested_seconds": 2260.0,
+      "timecode": "00:37:40.000",
+      "file": "frames/F002260000.jpg"
+    },
+    "F002280000": {
+      "id": "F002280000",
+      "requested_seconds": 2280.0,
+      "timecode": "00:38:00.000",
+      "file": "frames/F002280000.jpg"
+    },
+    "F002305000": {
+      "id": "F002305000",
+      "requested_seconds": 2305.0,
+      "timecode": "00:38:25.000",
+      "file": "frames/F002305000.jpg"
+    },
+    "F002325000": {
+      "id": "F002325000",
+      "requested_seconds": 2325.0,
+      "timecode": "00:38:45.000",
+      "file": "frames/F002325000.jpg"
+    },
+    "F002330000": {
+      "id": "F002330000",
+      "requested_seconds": 2330.0,
+      "timecode": "00:38:50.000",
+      "file": "frames/F002330000.jpg"
+    },
+    "F002340000": {
+      "id": "F002340000",
+      "requested_seconds": 2340.0,
+      "timecode": "00:39:00.000",
+      "file": "frames/F002340000.jpg"
+    },
+    "F002345000": {
+      "id": "F002345000",
+      "requested_seconds": 2345.0,
+      "timecode": "00:39:05.000",
+      "file": "frames/F002345000.jpg"
+    },
+    "F001543000": {
+      "id": "F001543000",
+      "requested_seconds": 1543.0,
+      "timecode": "00:25:43.000",
+      "file": "frames/F001543000.jpg"
+    },
+    "F001544000": {
+      "id": "F001544000",
+      "requested_seconds": 1544.0,
+      "timecode": "00:25:44.000",
+      "file": "frames/F001544000.jpg"
+    },
+    "F001579000": {
+      "id": "F001579000",
+      "requested_seconds": 1579.0,
+      "timecode": "00:26:19.000",
+      "file": "frames/F001579000.jpg"
+    },
+    "F001624000": {
+      "id": "F001624000",
+      "requested_seconds": 1624.0,
+      "timecode": "00:27:04.000",
+      "file": "frames/F001624000.jpg"
+    },
+    "F001864000": {
+      "id": "F001864000",
+      "requested_seconds": 1864.0,
+      "timecode": "00:31:04.000",
+      "file": "frames/F001864000.jpg"
+    },
+    "F002086000": {
+      "id": "F002086000",
+      "requested_seconds": 2086.0,
+      "timecode": "00:34:46.000",
+      "file": "frames/F002086000.jpg"
+    }
+  },
+  "sampling_step": 5.0,
+  "segments": [
+    {
+      "id": "S0001",
+      "start": "00:00:00.000",
+      "end": "00:01:00.000",
+      "frames": [
+        "F000000000",
+        "F000020000",
+        "F000025000",
+        "F000035000"
+      ],
+      "unreadable_sample_times": [],
+      "video_ends_in_segment": false
+    },
+    {
+      "id": "S0002",
+      "start": "00:01:00.000",
+      "end": "00:02:00.000",
+      "frames": [
+        "F000060000",
+        "F000070000",
+        "F000075000",
+        "F000085000",
+        "F000090000",
+        "F000105000"
+      ],
+      "unreadable_sample_times": [],
+      "video_ends_in_segment": false
+    },
+    {
+      "id": "S0003",
+      "start": "00:02:00.000",
+      "end": "00:03:00.000",
+      "frames": [
+        "F000120000",
+        "F000125000",
+        "F000130000",
+        "F000145000",
+        "F000150000",
+        "F000165000",
+        "F000175000"
+      ],
+      "unreadable_sample_times": [],
+      "video_ends_in_segment": false
+    },
+    {
+      "id": "S0004",
+      "start": "00:03:00.000",
+      "end": "00:04:00.000",
+      "frames": [
+        "F000180000",
+        "F000205000",
+        "F000225000",
+        "F000230000",
+        "F000235000"
+      ],
+      "unreadable_sample_times": [],
+      "video_ends_in_segment": false
+    },
+    {
+      "id": "S0005",
+      "start": "00:04:00.000",
+      "end": "00:05:00.000",
+      "frames": [
+        "F000240000",
+        "F000290000"
+      ],
+      "unreadable_sample_times": [],
+      "video_ends_in_segment": false
+    },
+    {
+      "id": "S0006",
+      "start": "00:05:00.000",
+      "end": "00:06:00.000",
+      "frames": [
+        "F000300000",
+        "F000330000",
+        "F000335000",
+        "F000340000"
+      ],
+      "unreadable_sample_times": [],
+      "video_ends_in_segment": false
+    },
+    {
+      "id": "S0007",
+      "start": "00:06:00.000",
+      "end": "00:07:00.000",
+      "frames": [
+        "F000360000",
+        "F000365000",
+        "F000395000"
+      ],
+      "unreadable_sample_times": [],
+      "video_ends_in_segment": false
+    },
+    {
+      "id": "S0008",
+      "start": "00:07:00.000",
+      "end": "00:08:00.000",
+      "frames": [
+        "F000420000",
+        "F000440000",
+        "F000445000"
+      ],
+      "unreadable_sample_times": [],
+      "video_ends_in_segment": false
+    },
+    {
+      "id": "S0009",
+      "start": "00:08:00.000",
+      "end": "00:09:00.000",
+      "frames": [
+        "F000480000",
+        "F000485000",
+        "F000530000"
+      ],
+      "unreadable_sample_times": [],
+      "video_ends_in_segment": false
+    },
+    {
+      "id": "S0010",
+      "start": "00:09:00.000",
+      "end": "00:10:00.000",
+      "frames": [
+        "F000540000",
+        "F000545000",
+        "F000565000",
+        "F000580000"
+      ],
+      "unreadable_sample_times": [],
+      "video_ends_in_segment": false
+    },
+    {
+      "id": "S0011",
+      "start": "00:10:00.000",
+      "end": "00:11:00.000",
+      "frames": [
+        "F000600000",
+        "F000640000"
+      ],
+      "unreadable_sample_times": [],
+      "video_ends_in_segment": false
+    },
+    {
+      "id": "S0012",
+      "start": "00:11:00.000",
+      "end": "00:12:00.000",
+      "frames": [
+        "F000660000",
+        "F000675000",
+        "F000690000",
+        "F000700000"
+      ],
+      "unreadable_sample_times": [],
+      "video_ends_in_segment": false
+    },
+    {
+      "id": "S0013",
+      "start": "00:12:00.000",
+      "end": "00:13:00.000",
+      "frames": [
+        "F000720000",
+        "F000730000",
+        "F000745000",
+        "F000750000"
+      ],
+      "unreadable_sample_times": [],
+      "video_ends_in_segment": false
+    },
+    {
+      "id": "S0014",
+      "start": "00:13:00.000",
+      "end": "00:14:00.000",
+      "frames": [
+        "F000780000",
+        "F000805000"
+      ],
+      "unreadable_sample_times": [],
+      "video_ends_in_segment": false
+    },
+    {
+      "id": "S0015",
+      "start": "00:14:00.000",
+      "end": "00:15:00.000",
+      "frames": [
+        "F000840000",
+        "F000850000"
+      ],
+      "unreadable_sample_times": [],
+      "video_ends_in_segment": false
+    },
+    {
+      "id": "S0016",
+      "start": "00:15:00.000",
+      "end": "00:16:00.000",
+      "frames": [
+        "F000900000",
+        "F000905000",
+        "F000925000",
+        "F000930000",
+        "F000935000",
+        "F000950000"
+      ],
+      "unreadable_sample_times": [],
+      "video_ends_in_segment": false
+    },
+    {
+      "id": "S0017",
+      "start": "00:16:00.000",
+      "end": "00:17:00.000",
+      "frames": [
+        "F000960000",
+        "F000975000",
+        "F000980000",
+        "F001010000",
+        "F001015000"
+      ],
+      "unreadable_sample_times": [],
+      "video_ends_in_segment": false
+    },
+    {
+      "id": "S0018",
+      "start": "00:17:00.000",
+      "end": "00:18:00.000",
+      "frames": [
+        "F001020000",
+        "F001035000",
+        "F001050000"
+      ],
+      "unreadable_sample_times": [],
+      "video_ends_in_segment": false
+    },
+    {
+      "id": "S0019",
+      "start": "00:18:00.000",
+      "end": "00:19:00.000",
+      "frames": [
+        "F001080000",
+        "F001085000",
+        "F001095000",
+        "F001105000",
+        "F001130000",
+        "F001135000"
+      ],
+      "unreadable_sample_times": [],
+      "video_ends_in_segment": false
+    },
+    {
+      "id": "S0020",
+      "start": "00:19:00.000",
+      "end": "00:20:00.000",
+      "frames": [
+        "F001140000",
+        "F001150000",
+        "F001170000",
+        "F001185000"
+      ],
+      "unreadable_sample_times": [],
+      "video_ends_in_segment": false
+    },
+    {
+      "id": "S0021",
+      "start": "00:20:00.000",
+      "end": "00:21:00.000",
+      "frames": [
+        "F001200000",
+        "F001205000",
+        "F001225000"
+      ],
+      "unreadable_sample_times": [],
+      "video_ends_in_segment": false
+    },
+    {
+      "id": "S0022",
+      "start": "00:21:00.000",
+      "end": "00:22:00.000",
+      "frames": [
+        "F001260000",
+        "F001275000"
+      ],
+      "unreadable_sample_times": [],
+      "video_ends_in_segment": false
+    },
+    {
+      "id": "S0023",
+      "start": "00:22:00.000",
+      "end": "00:23:00.000",
+      "frames": [
+        "F001320000",
+        "F001340000",
+        "F001350000",
+        "F001365000",
+        "F001370000"
+      ],
+      "unreadable_sample_times": [],
+      "video_ends_in_segment": false
+    },
+    {
+      "id": "S0024",
+      "start": "00:23:00.000",
+      "end": "00:24:00.000",
+      "frames": [
+        "F001380000",
+        "F001395000",
+        "F001410000",
+        "F001430000"
+      ],
+      "unreadable_sample_times": [],
+      "video_ends_in_segment": false
+    },
+    {
+      "id": "S0025",
+      "start": "00:24:00.000",
+      "end": "00:25:00.000",
+      "frames": [
+        "F001440000",
+        "F001465000"
+      ],
+      "unreadable_sample_times": [],
+      "video_ends_in_segment": false
+    },
+    {
+      "id": "S0026",
+      "start": "00:25:00.000",
+      "end": "00:26:00.000",
+      "frames": [
+        "F001500000",
+        "F001505000",
+        "F001515000",
+        "F001525000",
+        "F001540000"
+      ],
+      "unreadable_sample_times": [],
+      "video_ends_in_segment": false
+    },
+    {
+      "id": "S0027",
+      "start": "00:26:00.000",
+      "end": "00:27:00.000",
+      "frames": [
+        "F001560000",
+        "F001565000",
+        "F001580000",
+        "F001610000"
+      ],
+      "unreadable_sample_times": [],
+      "video_ends_in_segment": false
+    },
+    {
+      "id": "S0028",
+      "start": "00:27:00.000",
+      "end": "00:28:00.000",
+      "frames": [
+        "F001620000",
+        "F001645000",
+        "F001650000",
+        "F001665000"
+      ],
+      "unreadable_sample_times": [],
+      "video_ends_in_segment": false
+    },
+    {
+      "id": "S0029",
+      "start": "00:28:00.000",
+      "end": "00:29:00.000",
+      "frames": [
+        "F001680000",
+        "F001700000",
+        "F001735000"
+      ],
+      "unreadable_sample_times": [],
+      "video_ends_in_segment": false
+    },
+    {
+      "id": "S0030",
+      "start": "00:29:00.000",
+      "end": "00:30:00.000",
+      "frames": [
+        "F001740000",
+        "F001745000",
+        "F001765000",
+        "F001775000",
+        "F001790000"
+      ],
+      "unreadable_sample_times": [],
+      "video_ends_in_segment": false
+    },
+    {
+      "id": "S0031",
+      "start": "00:30:00.000",
+      "end": "00:31:00.000",
+      "frames": [
+        "F001800000",
+        "F001825000",
+        "F001850000"
+      ],
+      "unreadable_sample_times": [],
+      "video_ends_in_segment": false
+    },
+    {
+      "id": "S0032",
+      "start": "00:31:00.000",
+      "end": "00:32:00.000",
+      "frames": [
+        "F001860000",
+        "F001865000",
+        "F001900000",
+        "F001905000",
+        "F001910000"
+      ],
+      "unreadable_sample_times": [],
+      "video_ends_in_segment": false
+    },
+    {
+      "id": "S0033",
+      "start": "00:32:00.000",
+      "end": "00:33:00.000",
+      "frames": [
+        "F001920000",
+        "F001930000",
+        "F001940000",
+        "F001965000",
+        "F001975000"
+      ],
+      "unreadable_sample_times": [],
+      "video_ends_in_segment": false
+    },
+    {
+      "id": "S0034",
+      "start": "00:33:00.000",
+      "end": "00:34:00.000",
+      "frames": [
+        "F001980000",
+        "F002025000"
+      ],
+      "unreadable_sample_times": [],
+      "video_ends_in_segment": false
+    },
+    {
+      "id": "S0035",
+      "start": "00:34:00.000",
+      "end": "00:35:00.000",
+      "frames": [
+        "F002040000"
+      ],
+      "unreadable_sample_times": [],
+      "video_ends_in_segment": false
+    },
+    {
+      "id": "S0036",
+      "start": "00:35:00.000",
+      "end": "00:36:00.000",
+      "frames": [
+        "F002100000",
+        "F002125000",
+        "F002135000"
+      ],
+      "unreadable_sample_times": [],
+      "video_ends_in_segment": false
+    },
+    {
+      "id": "S0037",
+      "start": "00:36:00.000",
+      "end": "00:37:00.000",
+      "frames": [
+        "F002160000",
+        "F002195000"
+      ],
+      "unreadable_sample_times": [],
+      "video_ends_in_segment": false
+    },
+    {
+      "id": "S0038",
+      "start": "00:37:00.000",
+      "end": "00:38:00.000",
+      "frames": [
+        "F002220000",
+        "F002245000",
+        "F002260000"
+      ],
+      "unreadable_sample_times": [],
+      "video_ends_in_segment": false
+    },
+    {
+      "id": "S0039",
+      "start": "00:38:00.000",
+      "end": "00:39:00.000",
+      "frames": [
+        "F002280000",
+        "F002305000",
+        "F002325000",
+        "F002330000"
+      ],
+      "unreadable_sample_times": [],
+      "video_ends_in_segment": false
+    },
+    {
+      "id": "S0040",
+      "start": "00:39:00.000",
+      "end": "00:39:28.333",
+      "frames": [
+        "F002340000",
+        "F002345000"
+      ],
+      "unreadable_sample_times": [],
+      "video_ends_in_segment": false
+    }
+  ],
+  "transcript": {
+    "status": "local-only",
+    "description": "Автосубтитры YouTube, в архиве только пересказ."
+  }
+}

@@ -1,0 +1,101 @@
+[
+ {
+  "metric": "Мешки",
+  "value": "5 / 15 / 25",
+  "unit": "мест",
+  "condition": "02:25",
+  "note": "Разные модели",
+  "status": "observed",
+  "evidence": "E012"
+ },
+ {
+  "metric": "Огонь",
+  "value": "90/100",
+  "unit": "прогресс",
+  "condition": "03:25",
+  "note": "Уровень 3",
+  "status": "observed",
+  "evidence": "E013"
+ },
+ {
+  "metric": "Нехватка",
+  "value": "13",
+  "unit": "дерево",
+  "condition": "05:40",
+  "note": "Казан",
+  "status": "derived",
+  "evidence": "E430"
+ },
+ {
+  "metric": "Множитель",
+  "value": "9",
+  "unit": "×",
+  "condition": "12:10",
+  "note": "Счётчик дней",
+  "status": "observed",
+  "evidence": "E035"
+ },
+ {
+  "metric": "Стол V",
+  "value": "50 / 50 / 1",
+  "unit": "лом / дерево / лесной камень",
+  "condition": "26:05",
+  "note": "Проверка по остатку",
+  "status": "derived",
+  "evidence": "E434"
+ },
+ {
+  "metric": "Секции",
+  "value": "13",
+  "unit": "шт.",
+  "condition": "27:25",
+  "note": "Верхняя граница",
+  "status": "derived",
+  "evidence": "E431"
+ },
+ {
+  "metric": "Заряд",
+  "value": "1",
+  "unit": "красный камень",
+  "condition": "27:04",
+  "note": "Первый",
+  "status": "observed",
+  "evidence": "E408"
+ },
+ {
+  "metric": "Заряд",
+  "value": "2",
+  "unit": "красный камень",
+  "condition": "28:20",
+  "note": "Повтор",
+  "status": "observed",
+  "evidence": "E081"
+ },
+ {
+  "metric": "Заряд",
+  "value": "8",
+  "unit": "красный камень",
+  "condition": "34:46",
+  "note": "Поздний",
+  "status": "observed",
+  "evidence": "E099"
+ },
+ {
+  "metric": "Рекорд",
+  "value": "639",
+  "unit": "дни",
+  "condition": "38:25",
+  "note": "В лобби",
+  "status": "observed",
+  "evidence": "E103"
+ },
+ {
+  "metric": "Приз",
+  "value": "8",
+  "unit": "алмазы",
+  "condition": "38:50",
+  "note": "Порог 500",
+  "status": "derived",
+  "evidence": "E432"
+ }
+]

@@ -1,0 +1,22 @@
+[
+ {
+  "offer": "Revive Everyone",
+  "price": "200",
+  "currency": "Robux",
+  "benefit": "Возврат в бой",
+  "duration": "одна покупка",
+  "note": "Окно успеха на 25:43",
+  "status": "observed",
+  "evidence": "E075 E402 E407"
+ },
+ {
+  "offer": "Пакеты алмазов",
+  "price": "",
+  "currency": "",
+  "benefit": "",
+  "duration": "",
+  "note": "Нужна витрина цен",
+  "status": "unknown",
+  "evidence": ""
+ }
+]

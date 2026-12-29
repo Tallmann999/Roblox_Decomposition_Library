@@ -1,0 +1,65 @@
+[
+ {
+  "location": "Костёр",
+  "connects_to": "Лес",
+  "landmark": "Огонь",
+  "access": "Топливо",
+  "object_role": "Центр возврата",
+  "status": "observed",
+  "evidence": "E008"
+ },
+ {
+  "location": "Лес",
+  "connects_to": "Логово",
+  "landmark": "Решётка",
+  "access": "Ключ",
+  "object_role": "Спасение",
+  "status": "observed",
+  "evidence": "E015"
+ },
+ {
+  "location": "Лес",
+  "connects_to": "Крепость",
+  "landmark": "Каменные залы",
+  "access": "Бой",
+  "object_role": "Камни",
+  "status": "observed",
+  "evidence": "E042"
+ },
+ {
+  "location": "Снег",
+  "connects_to": "Хижина",
+  "landmark": "Стойка",
+  "access": "Шкуры",
+  "object_role": "Утепление",
+  "status": "observed",
+  "evidence": "E054"
+ },
+ {
+  "location": "Снег",
+  "connects_to": "Храм",
+  "landmark": "Лёд",
+  "access": "Разрушение",
+  "object_role": "Фрагменты",
+  "status": "observed",
+  "evidence": "E058"
+ },
+ {
+  "location": "Лагерь",
+  "connects_to": "Кухня",
+  "landmark": "Чаша",
+  "access": "Чертёж",
+  "object_role": "Еда",
+  "status": "derived",
+  "evidence": "E065"
+ },
+ {
+  "location": "Лагерь",
+  "connects_to": "Берег",
+  "landmark": "Шипы",
+  "access": "Узкий проход",
+  "object_role": "Оборона",
+  "status": "derived",
+  "evidence": "E114"
+ }
+]

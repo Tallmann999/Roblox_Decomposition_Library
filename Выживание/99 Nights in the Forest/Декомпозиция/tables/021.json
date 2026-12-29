@@ -1,0 +1,302 @@
+[
+ {
+  "shop": "Верстак",
+  "item": "Map",
+  "price": "— / 3",
+  "currency": "лом / дерево",
+  "extra_cost": "",
+  "condition": "05:30 · видимый рецепт",
+  "status": "observed",
+  "evidence": "E412"
+ },
+ {
+  "shop": "Верстак",
+  "item": "Old Bed",
+  "price": "— / 20",
+  "currency": "лом / дерево",
+  "extra_cost": "",
+  "condition": "05:30 · видимый рецепт",
+  "status": "observed",
+  "evidence": "E412"
+ },
+ {
+  "shop": "Верстак",
+  "item": "Bunny Trap",
+  "price": "— / 5",
+  "currency": "лом / дерево",
+  "extra_cost": "",
+  "condition": "05:30 · видимый рецепт",
+  "status": "observed",
+  "evidence": "E412"
+ },
+ {
+  "shop": "Верстак",
+  "item": "Crafting Bench 2",
+  "price": "1 / 5",
+  "currency": "лом / дерево",
+  "extra_cost": "",
+  "condition": "05:30 · видимый рецепт",
+  "status": "observed",
+  "evidence": "E412"
+ },
+ {
+  "shop": "Верстак",
+  "item": "Sun Dial",
+  "price": "5 / —",
+  "currency": "лом / дерево",
+  "extra_cost": "",
+  "condition": "05:35 · видимый рецепт",
+  "status": "observed",
+  "evidence": "E020"
+ },
+ {
+  "shop": "Верстак",
+  "item": "Regular Bed",
+  "price": "5 / —",
+  "currency": "лом / дерево",
+  "extra_cost": "",
+  "condition": "05:35 · видимый рецепт",
+  "status": "observed",
+  "evidence": "E020"
+ },
+ {
+  "shop": "Верстак",
+  "item": "Compass",
+  "price": "3 / —",
+  "currency": "лом / дерево",
+  "extra_cost": "",
+  "condition": "05:35 · видимый рецепт",
+  "status": "observed",
+  "evidence": "E020"
+ },
+ {
+  "shop": "Верстак",
+  "item": "Freezer",
+  "price": "4 / —",
+  "currency": "лом / дерево",
+  "extra_cost": "",
+  "condition": "05:35 · видимый рецепт",
+  "status": "observed",
+  "evidence": "E020"
+ },
+ {
+  "shop": "Верстак",
+  "item": "Farm Plot",
+  "price": "— / 10",
+  "currency": "лом / дерево",
+  "extra_cost": "",
+  "condition": "05:35 · видимый рецепт",
+  "status": "observed",
+  "evidence": "E020"
+ },
+ {
+  "shop": "Верстак",
+  "item": "Wood Rain Storage",
+  "price": "5 / —",
+  "currency": "лом / дерево",
+  "extra_cost": "",
+  "condition": "05:35 · видимый рецепт",
+  "status": "observed",
+  "evidence": "E020"
+ },
+ {
+  "shop": "Верстак",
+  "item": "Shelf",
+  "price": "2 / —",
+  "currency": "лом / дерево",
+  "extra_cost": "",
+  "condition": "05:35 · видимый рецепт",
+  "status": "observed",
+  "evidence": "E020"
+ },
+ {
+  "shop": "Верстак",
+  "item": "Log Wall",
+  "price": "— / 12",
+  "currency": "лом / дерево",
+  "extra_cost": "",
+  "condition": "05:35 · видимый рецепт",
+  "status": "observed",
+  "evidence": "E020"
+ },
+ {
+  "shop": "Верстак",
+  "item": "Bear Trap",
+  "price": "3 / —",
+  "currency": "лом / дерево",
+  "extra_cost": "",
+  "condition": "05:35 · видимый рецепт",
+  "status": "observed",
+  "evidence": "E020"
+ },
+ {
+  "shop": "Верстак",
+  "item": "Crafting Bench 3",
+  "price": "10 / 15",
+  "currency": "лом / дерево",
+  "extra_cost": "",
+  "condition": "05:35 · видимый рецепт",
+  "status": "observed",
+  "evidence": "E020"
+ },
+ {
+  "shop": "Верстак",
+  "item": "Crock Pot",
+  "price": "10 / 15",
+  "currency": "лом / дерево",
+  "extra_cost": "",
+  "condition": "05:40 · видимый рецепт",
+  "status": "observed",
+  "evidence": "E021"
+ },
+ {
+  "shop": "Верстак",
+  "item": "Good Bed",
+  "price": "10 / 10",
+  "currency": "лом / дерево",
+  "extra_cost": "",
+  "condition": "05:40 · видимый рецепт",
+  "status": "observed",
+  "evidence": "E021"
+ },
+ {
+  "shop": "Верстак",
+  "item": "Radar",
+  "price": "10 / 15",
+  "currency": "лом / дерево",
+  "extra_cost": "",
+  "condition": "05:40 · видимый рецепт",
+  "status": "observed",
+  "evidence": "E021"
+ },
+ {
+  "shop": "Верстак",
+  "item": "Boost Pad",
+  "price": "10 / 15",
+  "currency": "лом / дерево",
+  "extra_cost": "",
+  "condition": "05:40 · видимый рецепт",
+  "status": "observed",
+  "evidence": "E021"
+ },
+ {
+  "shop": "Верстак",
+  "item": "Biofuel Processor",
+  "price": "12 / 12",
+  "currency": "лом / дерево",
+  "extra_cost": "",
+  "condition": "05:40 · видимый рецепт",
+  "status": "observed",
+  "evidence": "E021"
+ },
+ {
+  "shop": "Верстак",
+  "item": "Lightning Rod",
+  "price": "8 / —",
+  "currency": "лом / дерево",
+  "extra_cost": "",
+  "condition": "11:40 · видимый рецепт",
+  "status": "observed",
+  "evidence": "E411"
+ },
+ {
+  "shop": "Верстак",
+  "item": "Torch",
+  "price": "6 / 6",
+  "currency": "лом / дерево",
+  "extra_cost": "",
+  "condition": "11:40 · видимый рецепт",
+  "status": "observed",
+  "evidence": "E411"
+ },
+ {
+  "shop": "Верстак",
+  "item": "Ammo Crate",
+  "price": "30 / 20",
+  "currency": "лом / дерево",
+  "extra_cost": "1 красный камень",
+  "condition": "11:40 · видимый рецепт",
+  "status": "observed",
+  "evidence": "E411"
+ },
+ {
+  "shop": "Верстак",
+  "item": "Giant Bed",
+  "price": "30 / 20",
+  "currency": "лом / дерево",
+  "extra_cost": "1 красный камень",
+  "condition": "11:40 · видимый рецепт",
+  "status": "observed",
+  "evidence": "E411"
+ },
+ {
+  "shop": "Верстак",
+  "item": "Oil Drill",
+  "price": "35 / 25",
+  "currency": "лом / дерево",
+  "extra_cost": "1 красный камень",
+  "condition": "11:40 · видимый рецепт",
+  "status": "observed",
+  "evidence": "E411"
+ },
+ {
+  "shop": "Верстак",
+  "item": "Teleporter",
+  "price": "25 / 15",
+  "currency": "лом / дерево",
+  "extra_cost": "1 красный камень",
+  "condition": "11:40 · видимый рецепт",
+  "status": "observed",
+  "evidence": "E411"
+ },
+ {
+  "shop": "Верстак",
+  "item": "Crafting Bench 5",
+  "price": "50 / 50",
+  "currency": "лом / дерево",
+  "extra_cost": "1 лесной камень",
+  "condition": "26:05 · видимый рецепт",
+  "status": "observed",
+  "evidence": "E076"
+ },
+ {
+  "shop": "Верстак",
+  "item": "Respawn Capsule",
+  "price": "40 / 40",
+  "currency": "лом / дерево",
+  "extra_cost": "1 лесной камень",
+  "condition": "26:50 · видимый рецепт",
+  "status": "observed",
+  "evidence": "E079"
+ },
+ {
+  "shop": "Верстак",
+  "item": "Temporal Accelerometer",
+  "price": "40 / 40",
+  "currency": "лом / дерево",
+  "extra_cost": "1 лесной камень",
+  "condition": "26:19 · видимый рецепт",
+  "status": "observed",
+  "evidence": "E413"
+ },
+ {
+  "shop": "Верстак",
+  "item": "Weather Machine",
+  "price": "40 / 40",
+  "currency": "лом / дерево",
+  "extra_cost": "1 лесной камень",
+  "condition": "26:20 · видимый рецепт",
+  "status": "observed",
+  "evidence": "E077"
+ },
+ {
+  "shop": "Daily Class Shop",
+  "item": "Классы",
+  "price": "",
+  "currency": "",
+  "extra_cost": "",
+  "condition": "Видна вывеска, нужен экран магазина",
+  "status": "unknown",
+  "evidence": "E401"
+ }
+]

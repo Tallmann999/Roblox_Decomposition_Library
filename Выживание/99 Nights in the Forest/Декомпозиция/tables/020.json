@@ -1,0 +1,79 @@
+[
+ {
+  "role": "Трава",
+  "hex": "#3AB221",
+  "frame": "F000395000",
+  "x": "570",
+  "y": "285",
+  "radius": "4",
+  "lighting": "день",
+  "status": "observed",
+  "evidence": "E023"
+ },
+ {
+  "role": "Трава под дождём",
+  "hex": "#50AB2C",
+  "frame": "F000730000",
+  "x": "150",
+  "y": "290",
+  "radius": "4",
+  "lighting": "дождь",
+  "status": "observed",
+  "evidence": "E035"
+ },
+ {
+  "role": "Ночь",
+  "hex": "#100B28",
+  "frame": "F001020000",
+  "x": "350",
+  "y": "48",
+  "radius": "4",
+  "lighting": "ночь",
+  "status": "observed",
+  "evidence": "E111"
+ },
+ {
+  "role": "Пол храма",
+  "hex": "#4450A3",
+  "frame": "F001170000",
+  "x": "400",
+  "y": "310",
+  "radius": "4",
+  "lighting": "ночь в храме",
+  "status": "observed",
+  "evidence": "E057"
+ },
+ {
+  "role": "Мешок",
+  "hex": "#E697AB",
+  "frame": "F000395000",
+  "x": "408",
+  "y": "236",
+  "radius": "4",
+  "lighting": "день",
+  "status": "observed",
+  "evidence": "E023"
+ },
+ {
+  "role": "Стена",
+  "hex": "#BB5D40",
+  "frame": "F002135000",
+  "x": "648",
+  "y": "160",
+  "radius": "4",
+  "lighting": "день",
+  "status": "observed",
+  "evidence": "E404"
+ },
+ {
+  "role": "Кнопка",
+  "hex": "#00A700",
+  "frame": "F001540000",
+  "x": "400",
+  "y": "360",
+  "radius": "4",
+  "lighting": "экран поражения",
+  "status": "observed",
+  "evidence": "E075"
+ }
+]
