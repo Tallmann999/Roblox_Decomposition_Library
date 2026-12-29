@@ -1,13 +1,44 @@
-<!doctype html><html lang="ru"><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>99 Nights · Полевой журнал</title><style>*{box-sizing:border-box}body{margin:auto;max-width:980px;padding:4vw 24px;background:#101e21;color:#f6faf3;font:17px/1.5 system-ui}a{color:#8fddc1;text-underline-offset:4px}small,em{color:#a7c7c6;font-style:normal}b{color:#ffcb88}h1{font-size:clamp(28px,5vw,47px);line-height:1.09;letter-spacing:-.03em}h2{font-size:21px;margin:32px 0 8px}article,figure{padding:16px;background:#1a3033;border-radius:12px;margin:10px 0}article{display:flex;gap:12px;flex-wrap:wrap}article a{flex:auto}img{width:100%;display:block;border-radius:6px}button,input,select{background:#284448;border:0;border-radius:6px;color:white;font:inherit;padding:9px 14px;max-width:100%;cursor:pointer}button:first-child{background:#ffcb80;color:#142426;font-weight:bold}nav{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:15px 0}input[type=range]{width:115px;accent-color:#fbc98d}input[type=search]{flex:1;min-width:190px}figcaption{padding:9px 0 0}#bar{height:4px;background:#fdbd76;width:0}.active{outline:2px solid #ffc784}p{max-width:76ch}summary{cursor:pointer}audio{max-width:100%}[hidden]{display:none}</style><a href="../index.html">← Каталог</a>　 <a href="https://www.youtube.com/watch?v=hg7dSy_wzMU&t=1700s">DELVIR ↗ 28:20</a><p><small>Поражение и страховка · 081 · E081 · Кадры и интерфейс</small></p><h1>Повторная активация</h1>
- <figure><img id=shot src=before.jpg alt="Эпизод"><div id=bar></div><figcaption aria-live=polite id=desc></figcaption></figure>
- <nav><button id=go>Повторить</button><button id=reset>Сброс</button><button id=mute>Выключить звук</button><label>Громкость <input id=vol type=range min=0 max=1 step=.05 value=.55></label></nav>
- <nav><button data-k="0">28:15</button><button data-k="1">28:20</button><button data-k="2">28:20</button></nav><b>Открыть Activate Device</b><p>В окне указано 2 gems, в запасе 9. Нужно накопить больше камней на новую страховку.</p>
- <p><small>Наблюдения 1, 2 и позднее 8 не доказывают формулу удвоения. Окно сравнения 5 с. Возможны монтаж и ускорение. Снимки показывают контекст, временная шкала повтора условна.</small></p><details><summary>Послушать дорожки отдельно</summary><p>Демонстрационные дорожки из библиотеки и синтез для схемы. Щелчок 0,4 с отмечает переход к опорному кадру. Фон 4,5 с — заставка Sound из раздела Clean a Pool, карточка 01. Игровое аудио не выделялось.</p><audio controls preload=auto src=action.wav></audio><audio controls preload=auto src=cue.mp3></audio></details>
- <script>const text=["28:15 · После пропущенной гибели автор снова на базе", "28:20 · В окне указано 2 gems, в запасе 9", "28:20 · Нужно накопить больше камней на новую страховку"], pics=['before.jpg','focus.jpg','after.jpg'], tracks=[...document.querySelectorAll('audio')],steps=[...document.querySelectorAll('[data-k]')];
- let timers=[],silent=false;
- function show(k){shot.src=pics[k];desc.textContent=text[k];bar.style.width=(k*50)+'%';steps.forEach((v,j)=>v.classList.toggle('active',k===j))}
- function stopAll(){timers.forEach(clearTimeout);timers=[];tracks.forEach(x=>{x.pause();x.currentTime=0})}
- function volume(){tracks.forEach((x,j)=>{x.muted=silent;x.volume=vol.value*(j?.31:1)})}
- vol.oninput=volume;mute.onclick=()=>{silent=!silent;volume();mute.textContent=silent?'Включить звук':'Выключить звук'};
- go.onclick=()=>{stopAll();show(0);tracks[1].play().catch(e=>{if(e.name!='AbortError')throw e});timers.push(setTimeout(()=>{show(1);tracks[0].play().catch(e=>{if(e.name!='AbortError')throw e})},650),setTimeout(()=>show(2),2350),setTimeout(stopAll,4600))};
- reset.onclick=()=>{stopAll();show(0)};steps.forEach((x,j)=>x.onclick=()=>{stopAll();show(j)});onpagehide=stopAll;volume();show(0)</script></html>
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>081 · Повторная активация | 99 Nights in the Forest</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1070px;padding:24px;color:#eff8f5;background:#0b191a;font:16px/1.5 system-ui}
+a{color:#8fddc1;text-underline-offset:4px}small,figcaption,.note{color:#b4ccca;font-size:14px}b,time{color:#ffcb88;font-variant-numeric:tabular-nums}
+nav,.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}nav{justify-content:space-between;border-bottom:1px solid #335254;padding-bottom:15px;margin-bottom:23px}
+h1{font-size:clamp(26px,4vw,41px);line-height:1.13;margin:6px 0 20px;letter-spacing:-.03em}
+main{display:grid;grid-template-columns:2.1fr 1fr;gap:20px}section,aside{min-width:0}aside{background:#152c2c;padding:18px;border-radius:12px}
+h2{font-size:15px;color:#ffcb88;margin:0}aside p{margin:3px 0 13px}aside p:last-child{margin-bottom:0}
+video{display:block;width:100%;aspect-ratio:854/480;background:#000;border-radius:9px}
+button,input{font:inherit;cursor:pointer;max-width:100%}button{border:0;border-radius:7px;background:#264545;color:white;padding:8px 13px}
+button:first-child,button[aria-pressed=true]{background:#ffcb88;color:#11292c}button:hover{outline:2px solid #90ddc2}
+.row{margin:12px 0;gap:8px}.row time{margin-left:auto}details{margin-top:20px;border-top:1px solid #335254;padding:14px 0}summary{cursor:pointer}
+.frames{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}figure{margin:14px 0 0}img{width:100%;border-radius:8px}#missing{padding:14px;background:#203d40;border-radius:9px}
+@media(max-width:780px){main,.frames{grid-template-columns:1fr}body{padding:15px}.row time{margin:0}}
+</style></head><body>
+<nav><a href="../index.html">← 115 механик</a><small>99 Nights in the Forest　/　Поражение и страховка</small><span><a href="../080%20%D0%97%D0%B0%D1%80%D1%8F%D0%B4%20%D0%BA%D0%B0%D0%BF%D1%81%D1%83%D0%BB%D1%8B/index.html">← Назад</a>　081 / 115　<a href="../082%20%D0%A1%D0%BC%D0%B5%D1%82%D0%B0%20%D1%87%D0%B0%D1%81%D1%82%D0%BE%D0%BA%D0%BE%D0%BB%D0%B0/index.html">Далее →</a></span></nav>
+<b>DELVIR　·　28:16 – 28:24　·　8 с</b>
+<h1>Повторная активация</h1>
+<main><section>
+<video id="film" aria-label="Повторная активация" controls playsinline preload="metadata" poster="focus.jpg" src="081.mp4"></video>
+<div id="missing" hidden>Поместите 081.mp4 рядом с карточкой и обновите страницу.</div>
+<div class="row"><button id="again">▶ С начала</button><button id="focus">К событию</button><button id="stop">Сброс</button><button id="slow" aria-pressed="false">½×</button><time id="clock">28:16 / 28:24</time></div>
+<p><b>28:20　</b>В окне указано 2 gems, в запасе 9.</p>
+<p class="note">Общий звук записи DELVIR. Слышны голос автора и звуки сцены. Фоновая музыка приглушена, тихие эффекты тоже могли стать тише. Игровые звуки и монтаж не разделены.</p>
+<a href="https://www.youtube.com/watch?v=hg7dSy_wzMU&t=1696s" target="_blank" rel="noopener">Оригинал с 28:16 ↗</a>　<a href="card.md">Карточка</a>
+</section>
+<aside><h2>Условие</h2><p>После пропущенной гибели автор снова на базе.</p><h2>Действие</h2><p>Открыть Activate Device.</p><h2>Результат</h2><p>Нужно накопить больше камней на новую страховку.</p><h2>Что видно и чего не видно</h2><p class="note">Наблюдения 1, 2 и позднее 8 не доказывают формулу удвоения.</p></aside></main>
+<details><summary>Сравнить кадры до и после события</summary><div class="frames"><figure><img src="before.jpg" alt="Начало"><figcaption>Начало · <a href="https://www.youtube.com/watch?v=hg7dSy_wzMU&t=1695s">28:15</a></figcaption></figure><figure><img src="focus.jpg" alt="Событие"><figcaption>Событие · <a href="https://www.youtube.com/watch?v=hg7dSy_wzMU&t=1700s">28:20</a></figcaption></figure><figure><img src="after.jpg" alt="Конец"><figcaption>Конец · <a href="https://www.youtube.com/watch?v=hg7dSy_wzMU&t=1700s">28:20</a></figcaption></figure></div><small>Контекст может выходить за границы клипа. Время указано по монтажу DELVIR.</small></details>
+<script>
+const film=document.querySelector('video'),msg=document.getElementById('missing'),slow=document.getElementById('slow')
+film.onerror=()=>msg.hidden=false
+if(film.error) msg.hidden=false
+film.onloadedmetadata=()=>msg.hidden=true
+film.ontimeupdate=()=>{let t=1696+Math.floor(film.currentTime);document.getElementById('clock').textContent=[Math.floor(t/60),t%60].map(x=>String(x).padStart(2,'0')).join(':')+' / 28:24'}
+function playAt(pos){if(film.error)return;film.currentTime=pos;film.play().catch(e=>{if(e.name!=='AbortError')msg.hidden=false})}
+document.getElementById('again').onclick=()=>playAt(0)
+document.getElementById('focus').onclick=()=>playAt(4)
+document.getElementById('stop').onclick=()=>{film.pause();film.currentTime=0;film.playbackRate=1}
+film.onratechange=()=>slow.setAttribute('aria-pressed',String(film.playbackRate===0.5))
+slow.onclick=()=>film.playbackRate=film.playbackRate===0.5?1:0.5
+
+</script></body></html>
