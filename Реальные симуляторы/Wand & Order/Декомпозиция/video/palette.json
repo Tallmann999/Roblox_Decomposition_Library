@@ -14,8 +14,8 @@
     {
       "label": "Окно",
       "frame_file": "frames/F003010000.png",
-      "x": 95,
-      "y": 119,
+      "x": 62,
+      "y": 130,
       "radius": 3,
       "evidence": "E042"
     },

@@ -2707,5 +2707,10 @@
       "unreadable_sample_times": [],
       "video_ends_in_segment": true
     }
-  ]
+  ],
+  "transcript": {
+    "status": "partial",
+    "file": "transcript.srt",
+    "note": "Только шесть проверенных фраз, временные окна округлены."
+  }
 }
