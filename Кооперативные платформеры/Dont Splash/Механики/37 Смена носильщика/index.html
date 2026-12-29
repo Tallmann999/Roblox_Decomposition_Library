@@ -1,0 +1,40 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>DON’T SPLASH</title><style>
+*{box-sizing:border-box}body{max-width:980px;margin:auto;padding:4%;font:17px/1.45 'Segoe UI',sans-serif;color:#f6fafc;background:#071c2a}nav,section{display:flex;align-items:center;gap:14px;flex-wrap:wrap}nav{justify-content:space-between}a,small,dt{color:#74e9d9}h1{font-size:clamp(28px,5vw,46px);line-height:1.13;margin:14px 0}article{padding:22px;border-radius:20px;background:#11354b;margin:22px 0}canvas{width:100%;display:block}button{border:none;background:#25536c;color:white;border-radius:10px;font:inherit;cursor:pointer;padding:10px 15px}#go{background:#ffbf65;color:#112336;font-weight:700}p{margin:9px 0 16px}#phase{min-height:55px;font-size:19px}input{width:105px;accent-color:#66ead6}dl{display:grid;grid-template-columns:24% 1fr;gap:13px}dd{margin:0}footer{color:#a1bccd;border-top:1px solid #396073;padding-top:16px;font-size:14px}@media(max-width:600px){dl{display:block}dd{margin-bottom:10px}}</style>
+<nav><a href="../index.html">← Все механики</a><a id="src">YouTube</a></nav><h1></h1><small id="meta"></small><article><canvas width="840" height="196"></canvas><p id="phase" aria-live="polite"></p><section><button id="go">Показать</button><button id="stop">Сброс</button><button id="mute">Звук включён</button><input aria-label="Громкость" type="range" min="0" max="100" value="60"></section></article><dl></dl><footer>Схема перехода · 4 с. Синтетический сигнал и оригинальный фон Sound иллюстрируют событие. Для проверки оригинала откройте ссылку YouTube. Варианты меню показывают заявленное действие.</footer><audio src="bg.mp3" preload="auto"></audio><audio src="action.wav" preload="auto"></audio>
+<script>
+const o={"id": "37", "title": "Смена носильщика", "group": "Перенос напарника", "tags": ["роли", "тактика"], "time": "23:45–24:20", "action": "Передать инициативу Квинке и повторить покупку", "result": "Пара чередует ведущих на одной трассе", "condition": "Сначала несёт Холи", "feedback": "После окна покупки сверху оказывается другой аватар", "limits": "Тактика зависит от отдельных активаций", "evidence": "E037", "card": "Механики/37 Смена носильщика/card.md", "start": 1425, "end": 1460, "key": 1440, "status": "Тактика пары", "url": "https://www.youtube.com/watch?v=_P3i4nuOz9Q&t=1425s", "mode": "carry"},$=s=>document.querySelector(s),ctx=$('canvas').getContext('2d'),[bg,fx]=document.querySelectorAll('audio'),id=+o.id,k=o.mode;
+$('h1').textContent=document.title=o.title;$('#src').href=o.url;$('#src').textContent+=' · '+o.time;$('#meta').textContent=['DON’T SPLASH',o.id,o.group,o.status,o.evidence].join('   /   ');
+for(let [n,v] of Object.entries({'Условие':o.condition,'Действие':o.action,'Отклик':o.feedback,'Результат':o.result,'Границы':o.limits})){let t=document.createElement('dt'),d=document.createElement('dd');t.textContent=n;d.textContent=v;$('dl').append(t,d)}
+let run=0,muted=false;
+function volume(){bg.volume=$('input').value*.004;fx.volume=$('input').value*.007;for(let a of [bg,fx])a.muted=muted;$('#mute').textContent=muted?'Звук выключен':'Звук включён'}
+function draw(t){
+let c=ctx,z=Math.min(1,t/1.4),p=Math.min(1,Math.max(0,(t-.55)/1.2)),r=Math.sin(Math.PI*p),gold='#ffc368',mint='#65efdc',red='#ff8378',pale='#daeff6';
+c.clearRect(0,0,840,196);
+function box(x,y,w,h,col){c.fillStyle=col;c.beginPath();c.roundRect(x,y,w,h,7);c.fill()}
+function dot(x,y,a,col){c.fillStyle=col;c.beginPath();c.arc(x,y,a,0,7);c.fill()}
+function label(x,y,v,col=pale){c.textAlign='center';c.font='bold 22px Segoe UI';c.fillStyle=col;c.fillText(v,x,y)}
+if(['choice','info','coin'].includes(k)){
+let a=k=='choice'?['Помощь','Дикий','Сложнее']:['Условие','Действие','Результат'],sel=k=='choice'?([42,45,48,51].includes(id)?2:[41,44,47,50].includes(id)?1:0):Math.min(2,Math.floor(t/1.14));
+a.forEach((v,j)=>{let x=22+j*271,h=sel===j?18:0;box(x,55-h,250,82+h,sel===j?[mint,gold,k=='choice'?red:mint][j]:'#20506b');label(x+125,105-h/2,v,sel===j?'#062032':pale)});
+if(k=='coin')dot(120+565*z,25+8*r,13,gold)
+}else{
+box(0,134,840,40,'#146891');for(let i=0;i<15;i++)box(i*60,146+5*Math.sin(i+6*t),36,4,'#4a95ad');
+let x=210,y=88,b=390,d=88,deck=100,dx=0;
+if(k=='pull'){b=535-170*p;d=145-57*p;c.strokeStyle=gold;c.lineWidth=5;c.beginPath();c.arc(210,87,28+50*(1-Math.min(1,t)),0,7);c.stroke()}
+if(k=='carry'||k=='drop'){let h=k=='drop'?1-p:p;x=225+125*z;b=x+120*(1-h);d=88-47*h}
+if(k=='fall'){d=88+60*p;b+=96*p;if(id===13)y=d;if(id===54)deck+=55*p}
+if(k=='chain')b+=250*p;
+if(k=='stage'){if(id===56)deck=143-43*p;if(id===52)dx=130*(1-p);x=230+300*p;b=x+92;y=d=88-67*r}
+box(60,100,350,18,pale);box(465+dx,deck,245,18,id===58&&t<.9?'#3c6b81':pale);
+if(id===31&&p>.35)box(403,94,68,31,gold);
+c.strokeStyle='#92b5c8';c.lineWidth=5;c.setLineDash([9,4]);c.beginPath();c.moveTo(x,y-10);c.quadraticCurveTo((b+x)/2,Math.max(y,d)+18-23*p,b,d-10);c.stroke();c.setLineDash([]);
+if(k=='swim'){dot(733-210*p,131,28,'#081d31');dot(725-210*p,126,5,red);dot(405+90*p,80-50*r+48*p,9,gold);if(p>.6)box(452,130,80*p,6,mint)}
+for(let [a,h,col] of [[x,y,gold],[b,d,mint]]){box(a-14,h-16,28,30,col);dot(a,h-27,10,col)}
+}
+box(0,187,840,6,'#28576e');box(0,187,840*t/4,6,gold)
+let v=t===0?o.condition:t<1?o.action:t<2.4?o.feedback:o.result;if($('#phase').textContent!==v)$('#phase').textContent=v
+}
+function reset(){cancelAnimationFrame(run);for(let a of [bg,fx]){a.pause();a.currentTime=0}draw(0)}
+$('#go').onclick=()=>{reset();bg.play();let start=performance.now(),played=false;function frame(now){let t=Math.min(4,(now-start)/1000);if(t>=1&&!played){fx.play();played=true}draw(t);if(t<4)run=requestAnimationFrame(frame)}run=requestAnimationFrame(frame);$('#go').textContent='Повторить'};
+$('#stop').onclick=reset;$('#mute').onclick=()=>{muted=!muted;volume()};$('input').oninput=volume;volume();draw(0)
+</script></html>

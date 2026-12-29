@@ -1,0 +1,17 @@
+shop,item,price,currency,extra_cost,condition,status,evidence
+HUD,Набор новичка,11,Robux,,Квинка,observed,E027
+HUD,Набор новичка,19,Robux,,Холи,observed,E079
+HUD,Монеты ×2,6,Robux,,Квинка,observed,E027
+HUD,Монеты ×2,9,Robux,,Холи,observed,E079
+HUD,Пропуск этапа,99,Robux,вне рейтинга,Холи,observed,E017
+HUD,Пропуск этапа,59,Robux,вне рейтинга,Квинка,observed,E069
+HUD,Возрождение группы,15,Robux,,Квинка,observed,E071
+HUD,Пропуск задания на броски,15,Robux,,Квинка,observed,E025
+HUD,Камешек,5,Robux,,Холи,observed,E019
+Buy Item,Лебёдка,19,Robux,,Холи,observed,E073
+Buy Item,Ступень,12,Robux,,Холи,observed,E074
+Buy Item,Вспышка,15,Robux,,Холи,observed,E075
+HUD,Бомба для ванны,12,Robux,,Холи,observed,E029
+Buy Item,Подбор игрока,6,Robux,вне рейтинга,Квинка,observed,E072
+HUD,Монеты ×2 после выхода,6,Robux,,Квинка,observed,E067
+Киоск,Постоянное усиление,,,,меню не раскрыто,unknown,E002
