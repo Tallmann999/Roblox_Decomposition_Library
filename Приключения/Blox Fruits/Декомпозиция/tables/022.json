@@ -1,0 +1,68 @@
+[
+ {
+  "role": "Трава",
+  "hex": "#08360F",
+  "frame": "F001168000",
+  "x": "320",
+  "y": "264",
+  "radius": "3",
+  "lighting": "Свет сцены и HUD",
+  "status": "observed",
+  "evidence": "E034"
+ },
+ {
+  "role": "Стена",
+  "hex": "#C6B682",
+  "frame": "F001168000",
+  "x": "704",
+  "y": "37",
+  "radius": "3",
+  "lighting": "Свет сцены и HUD",
+  "status": "observed",
+  "evidence": "E034"
+ },
+ {
+  "role": "Кнопка",
+  "hex": "#F8DE3C",
+  "frame": "F001168000",
+  "x": "14",
+  "y": "305",
+  "radius": "3",
+  "lighting": "Свет сцены и HUD",
+  "status": "observed",
+  "evidence": "E034"
+ },
+ {
+  "role": "Здоровье",
+  "hex": "#35FB0C",
+  "frame": "F001168000",
+  "x": "18",
+  "y": "421",
+  "radius": "3",
+  "lighting": "Свет сцены и HUD",
+  "status": "observed",
+  "evidence": "E034"
+ },
+ {
+  "role": "Энергия",
+  "hex": "#13D0EB",
+  "frame": "F001168000",
+  "x": "12",
+  "y": "449",
+  "radius": "3",
+  "lighting": "Свет сцены и HUD",
+  "status": "observed",
+  "evidence": "E034"
+ },
+ {
+  "role": "Тень",
+  "hex": "#0D2F1E",
+  "frame": "F001168000",
+  "x": "665",
+  "y": "135",
+  "radius": "3",
+  "lighting": "Свет сцены и HUD",
+  "status": "observed",
+  "evidence": "E034"
+ }
+]

@@ -1,0 +1,25 @@
+﻿shop,item,price,currency,extra_cost,condition,status,evidence
+Boat Dealer,Brigade,1000,$,,Диалог продавца,observed,E007
+Zioles,Gacha Box,32500,$,,Диалог продавца,observed,E008
+Zioles,Gacha Box,40000,$,,Диалог продавца,observed,E019
+Zioles,Gacha Box,55300,$,,Диалог продавца,observed,E101
+Zioles,Gacha Box,130600,$,,Диалог продавца,observed,E109
+Ability Teacher,Air Jump,10000,$,,Диалог продавца,observed,E017
+Ability Teacher,Aura,25000,$,,Диалог продавца,observed,E018
+Ability Teacher,Flash Step,100000,$,,Диалог продавца,observed,E048
+Parlus,Black Cape,50000,$,,Диалог продавца,observed,E022
+Instinct Teacher,Instinct,750000,$,,Диалог продавца,observed,E057
+Yoshi,Tomoe Ring,500000,$,,Melee 200 по автору,observed,E062
+Sword Dealer,Katana,1000,$,,Диалог продавца,narrated,E068
+Sword Dealer,Cutlass,1000,$,,Диалог продавца,narrated,E068
+Деревня,Dual Katana,12000,$,,Диалог продавца,narrated,E069
+Деревня,Iron Mace,25000,$,,Диалог продавца,narrated,E069
+Вулкан,Soul Cane,750000,$,,Диалог продавца,narrated,E070
+Master Sword Dealer,Bisento,1000000,$,,Диалог продавца,narrated,E071
+Master Sword Dealer,Dual-Headed Blade,400000,$,,Диалог продавца,observed,E100
+Форт,Triple Katana,60000,$,,Диалог продавца,narrated,E072
+Форт,Pipe,100000,$,,Диалог продавца,narrated,E072
+Weapon Dealer,Flintlock,10500,$,,Диалог продавца,observed,E075
+Advanced Weapon Dealer,Dual Flintlock,65000,$,,Диалог продавца,observed,E076
+Advanced Weapon Dealer,Cannon,100000,$,,Диалог продавца,observed,E076
+Hasan,Swordsman Hat,150000,$,,Sword 300,observed,E080

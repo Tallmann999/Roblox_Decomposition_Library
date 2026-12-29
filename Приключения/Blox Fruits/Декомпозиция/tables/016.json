@@ -1,0 +1,164 @@
+[
+ {
+  "metric": "Бандиты",
+  "value": "5",
+  "unit": "целей",
+  "condition": "Задание",
+  "note": "В окне, до множителей",
+  "status": "observed",
+  "evidence": "E001"
+ },
+ {
+  "metric": "Бандиты",
+  "value": "350",
+  "unit": "$",
+  "condition": "Задание",
+  "note": "В окне, до множителей",
+  "status": "observed",
+  "evidence": "E001"
+ },
+ {
+  "metric": "Бандиты",
+  "value": "300",
+  "unit": "EXP",
+  "condition": "Задание",
+  "note": "В окне, до множителей",
+  "status": "observed",
+  "evidence": "E001"
+ },
+ {
+  "metric": "Dangerous Prisoners",
+  "value": "8",
+  "unit": "целей",
+  "condition": "Задание",
+  "note": "В окне, до множителей",
+  "status": "observed",
+  "evidence": "E083"
+ },
+ {
+  "metric": "Dangerous Prisoners",
+  "value": "7500",
+  "unit": "$",
+  "condition": "Задание",
+  "note": "В окне, до множителей",
+  "status": "observed",
+  "evidence": "E083"
+ },
+ {
+  "metric": "Dangerous Prisoners",
+  "value": "780000",
+  "unit": "EXP",
+  "condition": "Задание",
+  "note": "В окне, до множителей",
+  "status": "observed",
+  "evidence": "E083"
+ },
+ {
+  "metric": "Toga Warriors",
+  "value": "7",
+  "unit": "целей",
+  "condition": "Задание",
+  "note": "В окне, до множителей",
+  "status": "observed",
+  "evidence": "E034"
+ },
+ {
+  "metric": "Toga Warriors",
+  "value": "7000",
+  "unit": "$",
+  "condition": "Задание",
+  "note": "В окне, до множителей",
+  "status": "observed",
+  "evidence": "E034"
+ },
+ {
+  "metric": "Toga Warriors",
+  "value": "1100000",
+  "unit": "EXP",
+  "condition": "Задание",
+  "note": "В окне, до множителей",
+  "status": "observed",
+  "evidence": "E034"
+ },
+ {
+  "metric": "Gladiators",
+  "value": "8",
+  "unit": "целей",
+  "condition": "Задание",
+  "note": "В окне, до множителей",
+  "status": "observed",
+  "evidence": "E036"
+ },
+ {
+  "metric": "Gladiators",
+  "value": "7500",
+  "unit": "$",
+  "condition": "Задание",
+  "note": "В окне, до множителей",
+  "status": "observed",
+  "evidence": "E036"
+ },
+ {
+  "metric": "Gladiators",
+  "value": "1300000",
+  "unit": "EXP",
+  "condition": "Задание",
+  "note": "В окне, до множителей",
+  "status": "observed",
+  "evidence": "E036"
+ },
+ {
+  "metric": "Fishman Commandos",
+  "value": "7",
+  "unit": "целей",
+  "condition": "Задание",
+  "note": "В окне, до множителей",
+  "status": "observed",
+  "evidence": "E117"
+ },
+ {
+  "metric": "Fishman Commandos",
+  "value": "9000",
+  "unit": "$",
+  "condition": "Задание",
+  "note": "В окне, до множителей",
+  "status": "observed",
+  "evidence": "E117"
+ },
+ {
+  "metric": "Fishman Commandos",
+  "value": "3350000",
+  "unit": "EXP",
+  "condition": "Задание",
+  "note": "В окне, до множителей",
+  "status": "observed",
+  "evidence": "E117"
+ },
+ {
+  "metric": "Spring",
+  "value": "2430",
+  "unit": "урон",
+  "condition": "Группа",
+  "note": "486 × 5",
+  "status": "observed",
+  "evidence": "E034"
+ },
+ {
+  "metric": "Spring",
+  "value": "2400",
+  "unit": "урон",
+  "condition": "Комментарий",
+  "note": "480 × 5",
+  "status": "narrated",
+  "evidence": "E122"
+ },
+ {
+  "metric": "Порог времени",
+  "value": "1.1818",
+  "unit": "отношение",
+  "condition": "Gladiators / Warriors",
+  "note": "Только опыт задания",
+  "status": "derived",
+  "evidence": "E123"
+ }
+]

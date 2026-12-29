@@ -1,0 +1,232 @@
+[
+ {
+  "segment": "S0001",
+  "status": "reviewed",
+  "notes": "Сборник и личное правило автора, бандиты, обезьяны и гориллы. С 00:56 реклама"
+ },
+ {
+  "segment": "S0002",
+  "status": "reviewed",
+  "notes": "Внешняя реклама до 01:35, затем задание Gorilla King"
+ },
+ {
+  "segment": "S0003",
+  "status": "reviewed",
+  "notes": "Обход босса, пиратская деревня, сложность Brute"
+ },
+ {
+  "segment": "S0004",
+  "status": "reviewed",
+  "notes": "Обычные пираты, лодка, Zioles, Ghost"
+ },
+ {
+  "segment": "S0005",
+  "status": "reviewed",
+  "notes": "Ожидание Z, бой с бандитами пустыни"
+ },
+ {
+  "segment": "S0006",
+  "status": "reviewed",
+  "notes": "Stats, Wanted и повтор задания"
+ },
+ {
+  "segment": "S0007",
+  "status": "reviewed",
+  "notes": "Проверка мест появления, сундук и плавание"
+ },
+ {
+  "segment": "S0008",
+  "status": "reviewed",
+  "notes": "Blade, путь на снег, учитель навыков"
+ },
+ {
+  "segment": "S0009",
+  "status": "reviewed",
+  "notes": "Снежные враги, перерыв и Rocket"
+ },
+ {
+  "segment": "S0010",
+  "status": "reviewed",
+  "notes": "Предупреждение замены, случайный Ice"
+ },
+ {
+  "segment": "S0011",
+  "status": "reviewed",
+  "notes": "Ледяные атаки, Black Cape и требования задания"
+ },
+ {
+  "segment": "S0012",
+  "status": "reviewed",
+  "notes": "Подъём, установка дома, вставка с QR не относится к игре"
+ },
+ {
+  "segment": "S0013",
+  "status": "reviewed",
+  "notes": "Отсчёт телепорта, Dark Master, компас Prison"
+ },
+ {
+  "segment": "S0014",
+  "status": "reviewed",
+  "notes": "Тюрьма, уровень 203 и начало второй части"
+ },
+ {
+  "segment": "S0015",
+  "status": "reviewed",
+  "notes": "Flame, переправа, подготовка боя"
+ },
+ {
+  "segment": "S0016",
+  "status": "reviewed",
+  "notes": "Рост мастерства, Fire Column и опасные заключённые"
+ },
+ {
+  "segment": "S0017",
+  "status": "reviewed",
+  "notes": "Warden, комбинация атак и сбой"
+ },
+ {
+  "segment": "S0018",
+  "status": "reviewed",
+  "notes": "Ошибка 279, повторный вход, получение подарков"
+ },
+ {
+  "segment": "S0019",
+  "status": "reviewed",
+  "notes": "Permanent Rocket, нехватка энергии, Колизей и Spring"
+ },
+ {
+  "segment": "S0020",
+  "status": "reviewed",
+  "notes": "Воины, урон группы, Spring Snipe"
+ },
+ {
+  "segment": "S0021",
+  "status": "reviewed",
+  "notes": "Гладиаторы и выбор более простого задания"
+ },
+ {
+  "segment": "S0022",
+  "status": "reviewed",
+  "notes": "Уровень 300, отклонение к головоломке"
+ },
+ {
+  "segment": "S0023",
+  "status": "reviewed",
+  "notes": "Факел, чаша, больной, Rich Man и Relic"
+ },
+ {
+  "segment": "S0024",
+  "status": "reviewed",
+  "notes": "Арена Saber Expert, гибель, победа, Flash Step"
+ },
+ {
+  "segment": "S0025",
+  "status": "reviewed",
+  "notes": "Magma Admiral и спорная награда"
+ },
+ {
+  "segment": "S0026",
+  "status": "reviewed",
+  "notes": "Регион сервера, смена цели, подводный город"
+ },
+ {
+  "segment": "S0027",
+  "status": "reviewed",
+  "notes": "Бои с рыболюдьми, расходы очков"
+ },
+ {
+  "segment": "S0028",
+  "status": "reviewed",
+  "notes": "Уровень 401, третья часть, Sand"
+ },
+ {
+  "segment": "S0029",
+  "status": "reviewed",
+  "notes": "Подарки, усилители и ограничения захвата"
+ },
+ {
+  "segment": "S0030",
+  "status": "reviewed",
+  "notes": "Гибель, продолжение боёв, Fishman Lord и Trident"
+ },
+ {
+  "segment": "S0031",
+  "status": "reviewed",
+  "notes": "Инвентарь, возврат на небо, стража"
+ },
+ {
+  "segment": "S0032",
+  "status": "reviewed",
+  "notes": "Уровень 501, Wysper и учитель"
+ },
+ {
+  "segment": "S0033",
+  "status": "reviewed",
+  "notes": "Instinct, находка и применение Mammoth"
+ },
+ {
+  "segment": "S0034",
+  "status": "reviewed",
+  "notes": "Переход к Фонтану, перераспределение очков и кольцо"
+ },
+ {
+  "segment": "S0035",
+  "status": "reviewed",
+  "notes": "Light, перелёт и пираты"
+ },
+ {
+  "segment": "S0036",
+  "status": "reviewed",
+  "notes": "Обычная атака и задание Cyborg"
+ },
+ {
+  "segment": "S0037",
+  "status": "reviewed",
+  "notes": "Смена сервера и повторный бой с Cyborg"
+ },
+ {
+  "segment": "S0038",
+  "status": "reviewed",
+  "notes": "План коллекции, Smoke, Katana и Cutlass"
+ },
+ {
+  "segment": "S0039",
+  "status": "reviewed",
+  "notes": "Деревня, ниша на вулкане, небесный торговец"
+ },
+ {
+  "segment": "S0040",
+  "status": "reviewed",
+  "notes": "Bisento, Triple Katana, Pipe и тюрьма"
+ },
+ {
+  "segment": "S0041",
+  "status": "reviewed",
+  "notes": "Смена попыток и Warden’s Sword"
+ },
+ {
+  "segment": "S0042",
+  "status": "reviewed",
+  "notes": "Таймер The Saw, Shark Saw и оружейная лавка"
+ },
+ {
+  "segment": "S0043",
+  "status": "reviewed",
+  "notes": "Стрелковое оружие, Coat, возвращение на вулкан"
+ },
+ {
+  "segment": "S0044",
+  "status": "reviewed",
+  "notes": "Серия боёв с адмиралом, монтажный счётчик"
+ },
+ {
+  "segment": "S0045",
+  "status": "reviewed",
+  "notes": "Magma Blaster, рекомендация детектива, потайной ход"
+ },
+ {
+  "segment": "S0046",
+  "status": "reviewed",
+  "notes": "Шляпа, прощание и дополнительный кадр очков"
+ }
+]

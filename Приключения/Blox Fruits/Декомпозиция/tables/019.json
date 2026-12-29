@@ -1,0 +1,119 @@
+[
+ {
+  "location": "Мельница",
+  "connects_to": "Джунгли",
+  "landmark": "Выбор задания",
+  "access": "Последовательность с монтажом",
+  "object_role": "Выбрать цель и подтвердить",
+  "status": "observed",
+  "evidence": "E001"
+ },
+ {
+  "location": "Джунгли",
+  "connects_to": "Деревня",
+  "landmark": "Смена целей по уровню",
+  "access": "Последовательность с монтажом",
+  "object_role": "В джунглях сменить обезьян на горилл",
+  "status": "observed",
+  "evidence": "E004"
+ },
+ {
+  "location": "Деревня",
+  "connects_to": "Пустыня",
+  "landmark": "Откат к лёгкой цели",
+  "access": "Последовательность с монтажом",
+  "object_role": "Повторять обычных пиратов вместо Brute",
+  "status": "observed",
+  "evidence": "E006"
+ },
+ {
+  "location": "Пустыня",
+  "connects_to": "Снег",
+  "landmark": "Попадание по площади",
+  "access": "Последовательность с монтажом",
+  "object_role": "Выстроить бандитов вдоль направления Z",
+  "status": "observed",
+  "evidence": "E010"
+ },
+ {
+  "location": "Снег",
+  "connects_to": "Морской форт",
+  "landmark": "Случайная находка во время боя",
+  "access": "Последовательность с монтажом",
+  "object_role": "Прервать маршрут ради Ice на земле",
+  "status": "observed",
+  "evidence": "E020"
+ },
+ {
+  "location": "Морской форт",
+  "connects_to": "Облака",
+  "landmark": "Покупка и бонусы плаща",
+  "access": "Последовательность с монтажом",
+  "object_role": "Купить Black Cape за 50 000 и изучить свойства",
+  "status": "observed",
+  "evidence": "E022"
+ },
+ {
+  "location": "Облака",
+  "connects_to": "Тюрьма",
+  "landmark": "Точка возвращения",
+  "access": "Последовательность с монтажом",
+  "object_role": "Задать дом рядом с квестодателем перед спуском",
+  "status": "observed",
+  "evidence": "E023"
+ },
+ {
+  "location": "Тюрьма",
+  "connects_to": "Колизей",
+  "landmark": "Мастерство отдельного фрукта",
+  "access": "Последовательность с монтажом",
+  "object_role": "Завершать бои с активным фруктом",
+  "status": "observed",
+  "evidence": "E028"
+ },
+ {
+  "location": "Колизей",
+  "connects_to": "Вулкан",
+  "landmark": "Урон Spring по строю",
+  "access": "Последовательность с монтажом",
+  "object_role": "Направить Z сквозь строй",
+  "status": "observed",
+  "evidence": "E034"
+ },
+ {
+  "location": "Вулкан",
+  "connects_to": "Подводный город",
+  "landmark": "Быстрый шаг",
+  "access": "Последовательность с монтажом",
+  "object_role": "Позже вернуться к учителю и купить навык",
+  "status": "observed",
+  "evidence": "E048"
+ },
+ {
+  "location": "Подводный город",
+  "connects_to": "Верхнее небо",
+  "landmark": "Подводная зона",
+  "access": "Последовательность с монтажом",
+  "object_role": "Пройти переход и найти нового квестодателя",
+  "status": "observed",
+  "evidence": "E050"
+ },
+ {
+  "location": "Верхнее небо",
+  "connects_to": "Фонтан",
+  "landmark": "Босс без редкой награды в показанной попытке",
+  "access": "Последовательность с монтажом",
+  "object_role": "Уклоняться от взрыва и завершить бой",
+  "status": "observed",
+  "evidence": "E056"
+ },
+ {
+  "location": "Фонтан",
+  "connects_to": "Возврат за вещами",
+  "landmark": "Отказ продавца при достаточном балансе",
+  "access": "Последовательность с монтажом",
+  "object_role": "Запросить покупку у продавца",
+  "status": "observed",
+  "evidence": "E060"
+ }
+]

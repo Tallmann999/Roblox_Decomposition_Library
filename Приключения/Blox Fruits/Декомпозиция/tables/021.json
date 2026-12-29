@@ -1,0 +1,52 @@
+[
+ {
+  "offer": "Yeti",
+  "price": "3000",
+  "currency": "Robux",
+  "benefit": "Предложение Permanent Fruits & Skins",
+  "duration": "Постоянные фрукты в заголовке",
+  "note": "Транзакция не показана",
+  "status": "observed",
+  "evidence": "E085"
+ },
+ {
+  "offer": "Control",
+  "price": "4000",
+  "currency": "Robux",
+  "benefit": "Предложение Permanent Fruits & Skins",
+  "duration": "Постоянные фрукты в заголовке",
+  "note": "Транзакция не показана",
+  "status": "observed",
+  "evidence": "E085"
+ },
+ {
+  "offer": "EXP",
+  "price": "",
+  "currency": "",
+  "benefit": "Удвоение",
+  "duration": "15 мин или 1 ч",
+  "note": "Подарок, цену не видно",
+  "status": "observed",
+  "evidence": "E032"
+ },
+ {
+  "offer": "Mastery",
+  "price": "",
+  "currency": "",
+  "benefit": "Удвоение",
+  "duration": "не установлено",
+  "note": "Подарок, цену не видно",
+  "status": "observed",
+  "evidence": "E052"
+ },
+ {
+  "offer": "Money",
+  "price": "",
+  "currency": "",
+  "benefit": "Удвоение",
+  "duration": "не установлено",
+  "note": "Подарок, цену не видно",
+  "status": "observed",
+  "evidence": "E052"
+ }
+]

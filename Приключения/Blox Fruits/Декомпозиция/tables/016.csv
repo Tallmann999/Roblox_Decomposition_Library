@@ -1,0 +1,19 @@
+﻿metric,value,unit,condition,note,status,evidence
+Бандиты,5,целей,Задание,"В окне, до множителей",observed,E001
+Бандиты,350,$,Задание,"В окне, до множителей",observed,E001
+Бандиты,300,EXP,Задание,"В окне, до множителей",observed,E001
+Dangerous Prisoners,8,целей,Задание,"В окне, до множителей",observed,E083
+Dangerous Prisoners,7500,$,Задание,"В окне, до множителей",observed,E083
+Dangerous Prisoners,780000,EXP,Задание,"В окне, до множителей",observed,E083
+Toga Warriors,7,целей,Задание,"В окне, до множителей",observed,E034
+Toga Warriors,7000,$,Задание,"В окне, до множителей",observed,E034
+Toga Warriors,1100000,EXP,Задание,"В окне, до множителей",observed,E034
+Gladiators,8,целей,Задание,"В окне, до множителей",observed,E036
+Gladiators,7500,$,Задание,"В окне, до множителей",observed,E036
+Gladiators,1300000,EXP,Задание,"В окне, до множителей",observed,E036
+Fishman Commandos,7,целей,Задание,"В окне, до множителей",observed,E117
+Fishman Commandos,9000,$,Задание,"В окне, до множителей",observed,E117
+Fishman Commandos,3350000,EXP,Задание,"В окне, до множителей",observed,E117
+Spring,2430,урон,Группа,486 × 5,observed,E034
+Spring,2400,урон,Комментарий,480 × 5,narrated,E122
+Порог времени,1.1818,отношение,Gladiators / Warriors,Только опыт задания,derived,E123

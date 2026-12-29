@@ -1,0 +1,7 @@
+﻿role,hex,frame,x,y,radius,lighting,status,evidence
+Трава,#08360F,F001168000,320,264,3,Свет сцены и HUD,observed,E034
+Стена,#C6B682,F001168000,704,37,3,Свет сцены и HUD,observed,E034
+Кнопка,#F8DE3C,F001168000,14,305,3,Свет сцены и HUD,observed,E034
+Здоровье,#35FB0C,F001168000,18,421,3,Свет сцены и HUD,observed,E034
+Энергия,#13D0EB,F001168000,12,449,3,Свет сцены и HUD,observed,E034
+Тень,#0D2F1E,F001168000,665,135,3,Свет сцены и HUD,observed,E034

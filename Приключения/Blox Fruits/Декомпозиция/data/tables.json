@@ -1,0 +1,184 @@
+[
+ {
+  "title": "Маршрут",
+  "source": "Анализ",
+  "count": 13,
+  "csv": "tables/001.csv",
+  "json": "tables/001.json"
+ },
+ {
+  "title": "Экономика",
+  "source": "Анализ",
+  "count": 24,
+  "csv": "tables/002.csv",
+  "json": "tables/002.json"
+ },
+ {
+  "title": "Интерфейс",
+  "source": "Анализ",
+  "count": 2,
+  "csv": "tables/003.csv",
+  "json": "tables/003.json"
+ },
+ {
+  "title": "Saber",
+  "source": "Анализ",
+  "count": 9,
+  "csv": "tables/004.csv",
+  "json": "tables/004.json"
+ },
+ {
+  "title": "Социальное",
+  "source": "Анализ",
+  "count": 7,
+  "csv": "tables/005.csv",
+  "json": "tables/005.json"
+ },
+ {
+  "title": "Снаряжение",
+  "source": "Анализ",
+  "count": 22,
+  "csv": "tables/006.csv",
+  "json": "tables/006.json"
+ },
+ {
+  "title": "Мир",
+  "source": "Анализ",
+  "count": 6,
+  "csv": "tables/007.csv",
+  "json": "tables/007.json"
+ },
+ {
+  "title": "Развитие",
+  "source": "Анализ",
+  "count": 15,
+  "csv": "tables/008.csv",
+  "json": "tables/008.json"
+ },
+ {
+  "title": "Фрукты",
+  "source": "Анализ",
+  "count": 13,
+  "csv": "tables/009.csv",
+  "json": "tables/009.json"
+ },
+ {
+  "title": "Море",
+  "source": "Анализ",
+  "count": 8,
+  "csv": "tables/010.csv",
+  "json": "tables/010.json"
+ },
+ {
+  "title": "Задания",
+  "source": "Анализ",
+  "count": 8,
+  "csv": "tables/011.csv",
+  "json": "tables/011.json"
+ },
+ {
+  "title": "Бой",
+  "source": "Анализ",
+  "count": 15,
+  "csv": "tables/012.csv",
+  "json": "tables/012.json"
+ },
+ {
+  "title": "Диалог",
+  "source": "Анализ",
+  "count": 1,
+  "csv": "tables/013.csv",
+  "json": "tables/013.json"
+ },
+ {
+  "title": "Доказательства",
+  "source": "Видео",
+  "count": 124,
+  "csv": "tables/014.csv",
+  "json": "tables/014.json"
+ },
+ {
+  "title": "Просмотр по минутам",
+  "source": "Видео",
+  "count": 46,
+  "csv": "tables/015.csv",
+  "json": "tables/015.json"
+ },
+ {
+  "title": "balance",
+  "source": "Видео",
+  "count": 18,
+  "csv": "tables/016.csv",
+  "json": "tables/016.json"
+ },
+ {
+  "title": "events",
+  "source": "Видео",
+  "count": 106,
+  "csv": "tables/017.csv",
+  "json": "tables/017.json"
+ },
+ {
+  "title": "items",
+  "source": "Видео",
+  "count": 59,
+  "csv": "tables/018.csv",
+  "json": "tables/018.json"
+ },
+ {
+  "title": "level",
+  "source": "Видео",
+  "count": 13,
+  "csv": "tables/019.csv",
+  "json": "tables/019.json"
+ },
+ {
+  "title": "mechanics",
+  "source": "Видео",
+  "count": 106,
+  "csv": "tables/020.csv",
+  "json": "tables/020.json"
+ },
+ {
+  "title": "monetization",
+  "source": "Видео",
+  "count": 5,
+  "csv": "tables/021.csv",
+  "json": "tables/021.json"
+ },
+ {
+  "title": "palette",
+  "source": "Видео",
+  "count": 6,
+  "csv": "tables/022.csv",
+  "json": "tables/022.json"
+ },
+ {
+  "title": "shops",
+  "source": "Видео",
+  "count": 24,
+  "csv": "tables/023.csv",
+  "json": "tables/023.json"
+ },
+ {
+  "title": "ui",
+  "source": "Видео",
+  "count": 11,
+  "csv": "tables/024.csv",
+  "json": "tables/024.json"
+ },
+ {
+  "title": "Хронология",
+  "source": "Видео",
+  "count": 114,
+  "csv": "tables/025.csv",
+  "json": "tables/025.json"
+ },
+ {
+  "title": "Зоны HUD, %",
+  "source": "Видео",
+  "count": 11,
+  "csv": "tables/026.csv",
+  "json": "tables/026.json"
+ }
+]

@@ -1,0 +1,242 @@
+[
+ {
+  "shop": "Boat Dealer",
+  "item": "Brigade",
+  "price": "1000",
+  "currency": "$",
+  "extra_cost": "",
+  "condition": "Диалог продавца",
+  "status": "observed",
+  "evidence": "E007"
+ },
+ {
+  "shop": "Zioles",
+  "item": "Gacha Box",
+  "price": "32500",
+  "currency": "$",
+  "extra_cost": "",
+  "condition": "Диалог продавца",
+  "status": "observed",
+  "evidence": "E008"
+ },
+ {
+  "shop": "Zioles",
+  "item": "Gacha Box",
+  "price": "40000",
+  "currency": "$",
+  "extra_cost": "",
+  "condition": "Диалог продавца",
+  "status": "observed",
+  "evidence": "E019"
+ },
+ {
+  "shop": "Zioles",
+  "item": "Gacha Box",
+  "price": "55300",
+  "currency": "$",
+  "extra_cost": "",
+  "condition": "Диалог продавца",
+  "status": "observed",
+  "evidence": "E101"
+ },
+ {
+  "shop": "Zioles",
+  "item": "Gacha Box",
+  "price": "130600",
+  "currency": "$",
+  "extra_cost": "",
+  "condition": "Диалог продавца",
+  "status": "observed",
+  "evidence": "E109"
+ },
+ {
+  "shop": "Ability Teacher",
+  "item": "Air Jump",
+  "price": "10000",
+  "currency": "$",
+  "extra_cost": "",
+  "condition": "Диалог продавца",
+  "status": "observed",
+  "evidence": "E017"
+ },
+ {
+  "shop": "Ability Teacher",
+  "item": "Aura",
+  "price": "25000",
+  "currency": "$",
+  "extra_cost": "",
+  "condition": "Диалог продавца",
+  "status": "observed",
+  "evidence": "E018"
+ },
+ {
+  "shop": "Ability Teacher",
+  "item": "Flash Step",
+  "price": "100000",
+  "currency": "$",
+  "extra_cost": "",
+  "condition": "Диалог продавца",
+  "status": "observed",
+  "evidence": "E048"
+ },
+ {
+  "shop": "Parlus",
+  "item": "Black Cape",
+  "price": "50000",
+  "currency": "$",
+  "extra_cost": "",
+  "condition": "Диалог продавца",
+  "status": "observed",
+  "evidence": "E022"
+ },
+ {
+  "shop": "Instinct Teacher",
+  "item": "Instinct",
+  "price": "750000",
+  "currency": "$",
+  "extra_cost": "",
+  "condition": "Диалог продавца",
+  "status": "observed",
+  "evidence": "E057"
+ },
+ {
+  "shop": "Yoshi",
+  "item": "Tomoe Ring",
+  "price": "500000",
+  "currency": "$",
+  "extra_cost": "",
+  "condition": "Melee 200 по автору",
+  "status": "observed",
+  "evidence": "E062"
+ },
+ {
+  "shop": "Sword Dealer",
+  "item": "Katana",
+  "price": "1000",
+  "currency": "$",
+  "extra_cost": "",
+  "condition": "Диалог продавца",
+  "status": "narrated",
+  "evidence": "E068"
+ },
+ {
+  "shop": "Sword Dealer",
+  "item": "Cutlass",
+  "price": "1000",
+  "currency": "$",
+  "extra_cost": "",
+  "condition": "Диалог продавца",
+  "status": "narrated",
+  "evidence": "E068"
+ },
+ {
+  "shop": "Деревня",
+  "item": "Dual Katana",
+  "price": "12000",
+  "currency": "$",
+  "extra_cost": "",
+  "condition": "Диалог продавца",
+  "status": "narrated",
+  "evidence": "E069"
+ },
+ {
+  "shop": "Деревня",
+  "item": "Iron Mace",
+  "price": "25000",
+  "currency": "$",
+  "extra_cost": "",
+  "condition": "Диалог продавца",
+  "status": "narrated",
+  "evidence": "E069"
+ },
+ {
+  "shop": "Вулкан",
+  "item": "Soul Cane",
+  "price": "750000",
+  "currency": "$",
+  "extra_cost": "",
+  "condition": "Диалог продавца",
+  "status": "narrated",
+  "evidence": "E070"
+ },
+ {
+  "shop": "Master Sword Dealer",
+  "item": "Bisento",
+  "price": "1000000",
+  "currency": "$",
+  "extra_cost": "",
+  "condition": "Диалог продавца",
+  "status": "narrated",
+  "evidence": "E071"
+ },
+ {
+  "shop": "Master Sword Dealer",
+  "item": "Dual-Headed Blade",
+  "price": "400000",
+  "currency": "$",
+  "extra_cost": "",
+  "condition": "Диалог продавца",
+  "status": "observed",
+  "evidence": "E100"
+ },
+ {
+  "shop": "Форт",
+  "item": "Triple Katana",
+  "price": "60000",
+  "currency": "$",
+  "extra_cost": "",
+  "condition": "Диалог продавца",
+  "status": "narrated",
+  "evidence": "E072"
+ },
+ {
+  "shop": "Форт",
+  "item": "Pipe",
+  "price": "100000",
+  "currency": "$",
+  "extra_cost": "",
+  "condition": "Диалог продавца",
+  "status": "narrated",
+  "evidence": "E072"
+ },
+ {
+  "shop": "Weapon Dealer",
+  "item": "Flintlock",
+  "price": "10500",
+  "currency": "$",
+  "extra_cost": "",
+  "condition": "Диалог продавца",
+  "status": "observed",
+  "evidence": "E075"
+ },
+ {
+  "shop": "Advanced Weapon Dealer",
+  "item": "Dual Flintlock",
+  "price": "65000",
+  "currency": "$",
+  "extra_cost": "",
+  "condition": "Диалог продавца",
+  "status": "observed",
+  "evidence": "E076"
+ },
+ {
+  "shop": "Advanced Weapon Dealer",
+  "item": "Cannon",
+  "price": "100000",
+  "currency": "$",
+  "extra_cost": "",
+  "condition": "Диалог продавца",
+  "status": "observed",
+  "evidence": "E076"
+ },
+ {
+  "shop": "Hasan",
+  "item": "Swordsman Hat",
+  "price": "150000",
+  "currency": "$",
+  "extra_cost": "",
+  "condition": "Sword 300",
+  "status": "observed",
+  "evidence": "E080"
+ }
+]
