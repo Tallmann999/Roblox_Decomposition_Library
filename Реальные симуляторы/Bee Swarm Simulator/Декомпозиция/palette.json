@@ -1,0 +1,79 @@
+{
+  "kind": "palette",
+  "title": "Палитра поля и жетона",
+  "note": "05:10. Медианы областей 9 × 9 пикселей. Цвета относятся к кадру после монтажа.",
+  "swatches": [
+    {
+      "label": "Трава",
+      "frame_file": "keyframes/F000310000.png",
+      "x": 185,
+      "y": 373,
+      "radius": 4,
+      "evidence": "E030"
+    },
+    {
+      "label": "Лепесток белый",
+      "frame_file": "keyframes/F000310000.png",
+      "x": 226,
+      "y": 224,
+      "radius": 4,
+      "evidence": "E030"
+    },
+    {
+      "label": "Лепесток красный",
+      "frame_file": "keyframes/F000310000.png",
+      "x": 245,
+      "y": 317,
+      "radius": 4,
+      "evidence": "E030"
+    },
+    {
+      "label": "Лепесток синий",
+      "frame_file": "keyframes/F000310000.png",
+      "x": 53,
+      "y": 374,
+      "radius": 4,
+      "evidence": "E030"
+    },
+    {
+      "label": "Сердцевина",
+      "frame_file": "keyframes/F000310000.png",
+      "x": 80,
+      "y": 373,
+      "radius": 4,
+      "evidence": "E030"
+    },
+    {
+      "label": "Обод жетона",
+      "frame_file": "keyframes/F000310000.png",
+      "x": 625,
+      "y": 516,
+      "radius": 4,
+      "evidence": "E030"
+    },
+    {
+      "label": "Тень семени",
+      "frame_file": "keyframes/F000310000.png",
+      "x": 759,
+      "y": 510,
+      "radius": 4,
+      "evidence": "E030"
+    },
+    {
+      "label": "Свет семени",
+      "frame_file": "keyframes/F000310000.png",
+      "x": 824,
+      "y": 520,
+      "radius": 4,
+      "evidence": "E030"
+    },
+    {
+      "label": "Панель мёда",
+      "frame_file": "keyframes/F000310000.png",
+      "x": 438,
+      "y": 56,
+      "radius": 4,
+      "evidence": "E030"
+    }
+  ]
+}

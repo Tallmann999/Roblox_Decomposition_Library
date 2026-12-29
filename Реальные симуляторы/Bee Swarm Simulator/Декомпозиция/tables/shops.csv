@@ -1,0 +1,16 @@
+﻿status,evidence,shop,item,price,currency,extra_cost,condition
+observed,E158,Старт,Clippers,,мёд,,Equipped
+observed,E032,Старт,Контейнер,22000,мёд,,Buy
+observed,E043,Синий интерьер,Контейнер,50000,мёд,,Предложение
+observed,E160,Снаряжение,Пояс,,,Рецепт не раскрыт,Craft Item
+observed,E045,Memory Match,Партия,25000,мёд,,Условие входа
+observed,E065,Кашпо,Paper Planter,,,Неизвестно,Craft Item
+observed,E077,Снаряжение,Ботинки,,мёд,,Can’t afford
+observed,E104,Красный магазин,Коса,3500000,мёд,,Предложение
+observed,E156,Гора,Билет,,мёд,,Can’t afford
+observed,E098,Книга,24 места,20,билеты,,Подтверждение
+observed,E213,Книга,32 места,50,билеты,,Подтверждение
+observed,E040,Аппарат яиц,Basic Egg,23670,мёд,,07:55 предложение
+observed,E210,Аппарат яиц,Basic Egg,272151,мёд,,20:00 предложение
+observed,E211,Аппарат яиц,Basic Egg,612527,мёд,,22:55 предложение
+observed,E212,Аппарат яиц,Basic Egg,2067580,мёд,,26:25 предложение

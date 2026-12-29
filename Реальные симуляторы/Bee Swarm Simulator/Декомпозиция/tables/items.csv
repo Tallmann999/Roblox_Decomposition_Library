@@ -1,0 +1,31 @@
+﻿status,evidence,item,acquisition,effect,limits
+observed,E003,Basic Egg,Аппарат,Новая пчела,Нужна свободная сота
+observed,E162,Gold Egg,По словам автора после задания,В эпизоде Demo Bee,Нет таблицы вероятностей
+observed,E103,Diamond Egg,После серии заданий,Подтверждение вылупления,Не прогнозировать результат
+observed,E099,Royal Jelly,Тайники и выдачи,Замена пчелы,Случайный тип
+observed,E099,Star Jelly,В инвентаре,Gifted по описанию,Шансы неизвестны
+observed,E068,Treat,Задания и подбор,В окне 35 штук,Riley Bee
+observed,E153,Sunflower Seed,Поле и награды,Кормление до уровня,Подпись Lvl Up
+observed,E172,Neonberry,Инвентарь,Есть команда Lvl Up (1),У выбранной пчелы
+observed,E137,Magic Bean,Код ClubBean также виден в 35:37,Случайный росток по описанию,Поле игрока
+observed,E137,Glue,Инвентарь,"×1,25 пыльцы по описанию",10 минут
+observed,E137,Oil,Инвентарь,"×1,2 к скорости персонажа и пчёл",10 минут
+observed,E099,Ticket Planter,Награда,Билеты и Puffshroom,Около двух часов игрового времени
+observed,E119,Plastic Planter,Растение,Пыльца и предметы,Состав одного сбора
+observed,E164,Paper Planter,Витрина крафта,Пыльца и нектар,Один сбор
+observed,E146,Whirligig,Инвентарь,Возвращение к улью,Описание
+observed,E146,Micro-Converter,Инвентарь,Переработка на месте,Описание
+observed,E146,Field Dice,Инвентарь,Усиление случайного поля,Описание
+observed,E146,Honeysuckle,Инвентарь,Помощь при полном рюкзаке,Описание
+observed,E146,Gumdrops,Инвентарь,Goo на поле,Описание
+observed,E146,Sprinkler Builder,Инвентарь,Установка разбрызгивателя,Описание
+observed,E101,Stinger,Gifted Vicious Bee,Боевая награда,Есть ежедневная прибавка
+observed,E082,Silver Ant Amulet,Score 39,Сравнение с прежним,Keep Old или Replace
+observed,E113,Moon Amulet,Станция,Выбор характеристик,Проверить до замены
+observed,E064,Red Extract,За Red X по окну,Дополнительная награда,Получение отдельно не проверено
+observed,E165,Launching Rocket,Книга,10 Whirligigs и +15000 Capacity,Предложение
+observed,E117,Porcini Mushroom,Книга,+5% Epic Bee Pollen,Подсказка
+observed,E220,Happy Fish,Книга,+3% Bubble Pollen и 3 билета,Подсказка
+observed,E138,Strawberry,В инвентаре,+25 связи по описанию,Не измерено по всем пчёлам
+observed,E138,Blueberry,В инвентаре,+25 связи по описанию,Не измерено по всем пчёлам
+observed,E138,Pineapple,В инвентаре,+25 связи по описанию,Не измерено по всем пчёлам

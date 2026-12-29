@@ -1,0 +1,20 @@
+﻿status,evidence,metric,value,unit,condition,note
+observed,E006,Вместимость,200,пыльца,00:50,Ранний рюкзак
+observed,E007,Вместимость,3500,пыльца,00:55,После смены
+observed,E132,Полный рюкзак,18750,пыльца,09:30,Полоса красная
+observed,E048,Вместимость,37500,пыльца,09:50,После смены
+observed,E068,Угощения,35,Treat,All,За одну пчелу
+observed,E069,Связь,3680,Bond,Riley Bee,Порог 4000
+derived,E301,Остаток,320,Bond,4000 минус 3680,До уровня
+derived,E302,Остаток,721,пыльца,Rose,Расходится с речью
+observed,E071,Медаль,250000,пыльца,Strawberry Junior,Пять билетов
+observed,E124,Медаль,2500000,пыльца,Spider Cadet,Десять билетов
+observed,E080,Conversion efficiency bonus,125,%,Текст Science Bear,Не полевой замер
+observed,E164,Satisfying Nectar,44:58,мин:с,Paper Planter,Указано в журнале
+observed,E101,Жала,12,Stinger,Враг,Без добавки
+observed,E101,Daily Bonus,5,Stinger,Враг,Отдельная строка
+derived,E303,Жала вместе,17,Stinger,12 + 5,Только данная победа
+observed,E128,Рой,25,пчёлы,44:00,24 открытых типа
+observed,E110,Награда,1000000,мёд,Planter Practice,Вместе с предметами
+observed,E016,Награда,500,мёд,Pollen Fetcher,Сдача задания
+observed,E104,Цена косы,3500000,мёд,Витрина,Без проверки списания
