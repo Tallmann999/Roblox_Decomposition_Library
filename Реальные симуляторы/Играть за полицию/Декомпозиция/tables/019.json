@@ -1,0 +1,156 @@
+[
+ {
+  "role": "Плитка",
+  "hex": "#BCC5C6",
+  "frame": "F000090000",
+  "x": "850",
+  "y": "102",
+  "radius": "4",
+  "lighting": "Участок",
+  "status": "observed",
+  "evidence": "E026"
+ },
+ {
+  "role": "Нижняя панель",
+  "hex": "#18346C",
+  "frame": "F000090000",
+  "x": "770",
+  "y": "401",
+  "radius": "4",
+  "lighting": "Участок",
+  "status": "observed",
+  "evidence": "E026"
+ },
+ {
+  "role": "Форма задержанной",
+  "hex": "#F79110",
+  "frame": "F000090000",
+  "x": "621",
+  "y": "398",
+  "radius": "4",
+  "lighting": "Участок",
+  "status": "observed",
+  "evidence": "E026"
+ },
+ {
+  "role": "Небо",
+  "hex": "#0F8EDF",
+  "frame": "F000240000",
+  "x": "800",
+  "y": "24",
+  "radius": "4",
+  "lighting": "День",
+  "status": "observed",
+  "evidence": "E063"
+ },
+ {
+  "role": "Трава у полосы",
+  "hex": "#477E44",
+  "frame": "F000240000",
+  "x": "883",
+  "y": "368",
+  "radius": "4",
+  "lighting": "День",
+  "status": "observed",
+  "evidence": "E063"
+ },
+ {
+  "role": "Фон строки Calls",
+  "hex": "#151825",
+  "frame": "F000285000",
+  "x": "540",
+  "y": "236",
+  "radius": "4",
+  "lighting": "Планшет",
+  "status": "observed",
+  "evidence": "E076"
+ },
+ {
+  "role": "Switch",
+  "hex": "#31BDF4",
+  "frame": "F000285000",
+  "x": "860",
+  "y": "212",
+  "radius": "4",
+  "lighting": "Планшет",
+  "status": "observed",
+  "evidence": "E076"
+ },
+ {
+  "role": "Available",
+  "hex": "#3CB278",
+  "frame": "F000285000",
+  "x": "1004",
+  "y": "208",
+  "radius": "4",
+  "lighting": "Планшет",
+  "status": "observed",
+  "evidence": "E076"
+ },
+ {
+  "role": "Навигация",
+  "hex": "#79BB92",
+  "frame": "F000425000",
+  "x": "703",
+  "y": "307",
+  "radius": "4",
+  "lighting": "Ночь",
+  "status": "observed",
+  "evidence": "E112"
+ },
+ {
+  "role": "Дорога",
+  "hex": "#1D121C",
+  "frame": "F000425000",
+  "x": "356",
+  "y": "343",
+  "radius": "4",
+  "lighting": "Ночь",
+  "status": "observed",
+  "evidence": "E112"
+ },
+ {
+  "role": "Аллея",
+  "hex": "#E3BE98",
+  "frame": "F000473000",
+  "x": "510",
+  "y": "550",
+  "radius": "4",
+  "lighting": "Пляж",
+  "status": "observed",
+  "evidence": "E125"
+ },
+ {
+  "role": "Спасатель",
+  "hex": "#A1110E",
+  "frame": "F000473000",
+  "x": "920",
+  "y": "437",
+  "radius": "4",
+  "lighting": "Пляж",
+  "status": "observed",
+  "evidence": "E125"
+ },
+ {
+  "role": "Небо",
+  "hex": "#42CAEB",
+  "frame": "F000473000",
+  "x": "1210",
+  "y": "63",
+  "radius": "4",
+  "lighting": "Пляж",
+  "status": "observed",
+  "evidence": "E125"
+ },
+ {
+  "role": "Покупка",
+  "hex": "#D61A0D",
+  "frame": "F000555000",
+  "x": "125",
+  "y": "547",
+  "radius": "4",
+  "lighting": "Витрина",
+  "status": "observed",
+  "evidence": "E149"
+ }
+]

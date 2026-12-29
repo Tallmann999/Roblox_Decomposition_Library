@@ -1,0 +1,152 @@
+[
+ {
+  "shop": "Motor Pool",
+  "item": "Caprice",
+  "price": "",
+  "currency": "",
+  "extra_cost": "",
+  "condition": "Your Unit · Bring It Here",
+  "status": "observed",
+  "evidence": "E006"
+ },
+ {
+  "shop": "Motor Pool",
+  "item": "Explorer 2016",
+  "price": "",
+  "currency": "",
+  "extra_cost": "",
+  "condition": "Free",
+  "status": "observed",
+  "evidence": "E006"
+ },
+ {
+  "shop": "Motor Pool",
+  "item": "E-Bike",
+  "price": "",
+  "currency": "",
+  "extra_cost": "",
+  "condition": "Join Group",
+  "status": "observed",
+  "evidence": "E006"
+ },
+ {
+  "shop": "Motor Pool",
+  "item": "Charger Classic",
+  "price": "49",
+  "currency": "Robux",
+  "extra_cost": "",
+  "condition": "Locked · осталось 475 XP",
+  "status": "observed",
+  "evidence": "E006"
+ },
+ {
+  "shop": "Motor Pool",
+  "item": "Crown Vic",
+  "price": "49",
+  "currency": "Robux",
+  "extra_cost": "",
+  "condition": "Locked · осталось 1475 XP",
+  "status": "observed",
+  "evidence": "E006"
+ },
+ {
+  "shop": "Motor Pool",
+  "item": "Interceptor",
+  "price": "49",
+  "currency": "Robux",
+  "extra_cost": "",
+  "condition": "Locked · осталось 2475 XP",
+  "status": "observed",
+  "evidence": "E006"
+ },
+ {
+  "shop": "Motor Pool",
+  "item": "Transit",
+  "price": "49",
+  "currency": "Robux",
+  "extra_cost": "",
+  "condition": "Locked · осталось 3475 XP",
+  "status": "observed",
+  "evidence": "E006"
+ },
+ {
+  "shop": "Motor Pool",
+  "item": "Tahoe 2015",
+  "price": "99",
+  "currency": "Robux",
+  "extra_cost": "",
+  "condition": "Locked · осталось 6475 XP",
+  "status": "observed",
+  "evidence": "E006"
+ },
+ {
+  "shop": "Motor Pool",
+  "item": "Durango",
+  "price": "99",
+  "currency": "Robux",
+  "extra_cost": "",
+  "condition": "Locked · осталось 10975 XP",
+  "status": "observed",
+  "evidence": "E006"
+ },
+ {
+  "shop": "Motor Pool",
+  "item": "Explorer",
+  "price": "199",
+  "currency": "Robux",
+  "extra_cost": "",
+  "condition": "Locked · осталось 16975 XP",
+  "status": "observed",
+  "evidence": "E006"
+ },
+ {
+  "shop": "Motor Pool",
+  "item": "F-150",
+  "price": "199",
+  "currency": "Robux",
+  "extra_cost": "",
+  "condition": "Locked · осталось 24975 XP",
+  "status": "observed",
+  "evidence": "E006"
+ },
+ {
+  "shop": "Motor Pool",
+  "item": "Charger",
+  "price": "199",
+  "currency": "Robux",
+  "extra_cost": "",
+  "condition": "Locked · осталось 35975 XP",
+  "status": "observed",
+  "evidence": "E006"
+ },
+ {
+  "shop": "Duty Gear",
+  "item": "LL-12 Beanbag",
+  "price": "",
+  "currency": "",
+  "extra_cost": "",
+  "condition": "Police Officer, показано 1 350 из 1 500 XP · осталось 150 XP",
+  "status": "observed",
+  "evidence": "E148"
+ },
+ {
+  "shop": "Duty Gear",
+  "item": "S.W.A.T. Pass",
+  "price": "999",
+  "currency": "Robux",
+  "extra_cost": "",
+  "condition": "На витрине 5 видов оружия, 7 машин, форма, броня, XP и звания SWAT",
+  "status": "observed",
+  "evidence": "E149"
+ },
+ {
+  "shop": "Duty Gear",
+  "item": "BX-110 .308",
+  "price": "",
+  "currency": "",
+  "extra_cost": "",
+  "condition": "Пропуск, затем 12 000 SWAT XP",
+  "status": "observed",
+  "evidence": "E192"
+ }
+]

@@ -1,0 +1,23 @@
+﻿status,evidence,shop,item,price,currency,extra_cost,condition
+observed,E015 E018 E020,Motor Pool,Caprice,,,,"Your Unit, E Bring It Here. Текущая машина."
+observed,E020,Motor Pool,Explorer 2016,0,,,Карточка Free. Валюта не указана.
+observed,E020,Motor Pool,E-Bike,,,Вступление в группу,"Group, Join Group. Присоединение не показано."
+observed,E020,Motor Pool,Charger Classic,49,Robux,,На карточке Locked указаны Unlock и остаток 475 XP. Совместное списание XP и Robux не показано.
+observed,E020,Motor Pool,Crown Vic,49,Robux,,На карточке Locked указаны Unlock и остаток 1475 XP. Совместное списание XP и Robux не показано.
+observed,E020,Motor Pool,Interceptor,49,Robux,,На карточке Locked указаны Unlock и остаток 2475 XP. Совместное списание XP и Robux не показано.
+observed,E020,Motor Pool,Transit,49,Robux,,На карточке Locked указаны Unlock и остаток 3475 XP. Совместное списание XP и Robux не показано.
+observed,E020,Motor Pool,Tahoe 2015,99,Robux,,На карточке Locked указаны Unlock и остаток 6475 XP. Совместное списание XP и Robux не показано.
+observed,E020,Motor Pool,Durango,99,Robux,,На карточке Locked указаны Unlock и остаток 10975 XP. Совместное списание XP и Robux не показано.
+observed,E020,Motor Pool,Explorer,199,Robux,,На карточке Locked указаны Unlock и остаток 16975 XP. Совместное списание XP и Robux не показано.
+observed,E020,Motor Pool,F-150,199,Robux,,На карточке Locked указаны Unlock и остаток 24975 XP. Совместное списание XP и Robux не показано.
+observed,E020,Motor Pool,Charger,199,Robux,,На карточке Locked указаны Unlock и остаток 35975 XP. Совместное списание XP и Robux не показано.
+observed,E438,Locker,MBPD Class C,,,,Выбрана форма. Есть Save Outfit.
+observed,E441 E443 E444,Locker · Vest,"No Vest, Plate Carrier, Loaded Carrier, Traffic Vest",,,,Примерка отличается от состояния Worn.
+observed,E542 E545,Armory · Duty Gear,Baton,,,,Секция Gear. Действие Remove.
+observed,E548,Duty Gear,GPS Dart,,,,"Lieutenant, 1350 / 17000 XP. В момент переключения виден переход между силуэтами."
+observed,E552,Duty Gear · Guns,LL-12 Beanbag,,,,"Police Officer, 1350 / 1500 XP."
+observed,E554,Duty Gear · Guns,BX-16 Rifle,,,,"Corporal, 1350 / 6500 XP."
+observed,E555,Duty Gear · SWAT,S.W.A.T Pass,999,Robux,,"Game Pass, кнопка Buy. Заявлены ветви Police и Sheriff."
+observed,E555,Duty Gear · SWAT,BX-16 Mod,,,Входит в пропуск,Цена на кнопке относится ко всему пропуску.
+observed,E556,Duty Gear · SWAT,BX-110 .308,,,Требуется 12000 SWAT XP,"Сначала пропуск, затем условие опыта. Отдельная цена не показана."
+unknown,E020 E555,Случайные награды,Редкости и вероятности,,,,Показаны прямые условия доступа. Для данных о шансах нужна отдельная витрина с вероятностями.

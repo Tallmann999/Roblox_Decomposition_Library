@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1170" height="476" viewBox="0 0 1170 476" role="img" aria-labelledby="tit des">
+<title id="tit">Три пространства и задачи патруля</title>
+<desc id="des">У выезда важен свободный проём, у аэродрома видимость вдоль ограждения, на променаде пересечение пешеходных путей с траекторией машины. Независимые эскизы сверху.</desc>
+<defs>
+<marker id="arrow" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0 0L6 3L0 6Z" fill="#08745b"/></marker>
+<pattern id="grid" width="14" height="14" patternUnits="userSpaceOnUse"><path d="M0 0L14 14M14 0L0 14" stroke="#374966" stroke-width="2"/></pattern>
+<pattern id="lawn" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M0 0L10 10M10 0L20 10" stroke="#b2d8be" stroke-width="1"/></pattern>
+<g id="car"><rect x="-18" y="-35" width="36" height="70" rx="8" fill="#152b49" stroke="white" stroke-width="2"/><rect x="-14" y="-21" width="28" height="7" fill="#768aa3"/><rect x="-14" y="12" width="28" height="8" fill="#768aa3"/><rect x="-15" y="-8" width="15" height="5" fill="#ef6146"/><rect x="0" y="-8" width="15" height="5" fill="#63d2fb"/></g>
+<g id="tree"><circle r="12" fill="#518466"/><circle r="4" fill="#233e36"/></g>
+<g id="focus"><circle r="19" fill="#ffead5" stroke="#c55113" stroke-width="2"/><path d="M-7 -7L7 7M-7 7L7 -7" stroke="#c55113" stroke-width="4"/></g>
+<style>text{font-family:Arial,sans-serif;fill:#152b49;font-weight:bold;font-size:16px}.hd{font-size:22px}.mini{font-size:14px;fill:#40546c;font-weight:normal}.road{fill:#8997a7}.rule{stroke:#fff;stroke-width:3;stroke-dasharray:20 10}.path{stroke:#08745b;stroke-width:5;fill:none;stroke-dasharray:10 6;marker-end:url(#arrow)}.paper{fill:#fafaf7;stroke:#dbe0de}</style>
+</defs>
+<rect width="1170" height="476" rx="15" fill="#eef2ef"/>
+<g transform="translate(24 0)">
+<text x="0" y="42" class="hd">01   Ворота</text><text x="0" y="68" class="mini">01:45  /  03:34  /  07:40  /  08:50</text>
+<rect y="88" width="356" height="266" class="paper"/>
+<path class="road" d="M0 88H356V195H258V354H98V195H0Z"/>
+<path stroke="white" stroke-width="2" fill="none" d="M0 169H136M57 88V169M105 88V169M0 191H98V354M258 354V195H356"/>
+<rect x="0" y="221" width="138" height="14" fill="url(#grid)"/><rect x="218" y="221" width="138" height="14" fill="url(#grid)"/>
+<path stroke="#152b49" fill="none" stroke-width="3" d="M0 220H138V236H0M356 220H218V236H356"/>
+<path class="path" d="M178 293V184Q178 142 220 142H319"/>
+<use href="#car" x="178" y="306"/>
+<use href="#focus" x="138" y="227"/>
+<text x="12" y="316" class="mini">гараж</text>
+<text x="0" y="388">Выдержать траекторию</text>
+<text x="0" y="412" class="mini">Створка перекрывает путь.</text>
+<text x="0" y="434" class="mini">Разрешить проезд до входа в поворот.</text>
+</g>
+<g transform="translate(407 0)">
+<text x="0" y="42" class="hd">02   Периметр</text><text x="0" y="68" class="mini">03:50  /  03:57  /  04:01</text>
+<rect y="88" width="356" height="266" class="paper"/>
+<rect y="88" width="104" height="266" fill="#d2e7d6"/><rect x="0" y="88" width="104" height="266" fill="url(#lawn)"/><rect x="90" y="88" width="14" height="266" fill="url(#grid)"/>
+<rect x="144" y="88" width="212" height="266" class="road"/>
+<path class="rule" d="M246 88V354"/><path stroke="white" stroke-width="2" d="M154 88V354"/>
+<path d="M194 276L153 89H235Z" fill="#b3ebd7" opacity=".8"/>
+<use href="#car" x="194" y="306"/><use href="#car" transform="translate(303 177) rotate(180)"/>
+<path class="path" d="M194 260V115"/><path class="path" d="M171 279L44 233"/>
+<use href="#focus" x="97" y="253"/>
+<text class="mini" transform="translate(51 209) rotate(-90)">аэродром</text>
+<text x="0" y="388">Покинуть автомобиль</text>
+<text x="0" y="412" class="mini">Через сетку видна цель вызова.</text>
+<text x="0" y="434" class="mini">Можно ли сократить путь пешком?</text>
+</g>
+<g transform="translate(790 0)">
+<text x="0" y="42" class="hd">03   Променад</text><text x="0" y="68" class="mini">07:50  /  08:00  /  08:10</text>
+<rect y="88" width="356" height="266" class="paper"/>
+<rect y="88" width="61" height="266" fill="#f3e7c6"/><rect x="61" y="88" width="234" height="266" fill="#d2e7d6"/>
+<rect x="61" y="88" width="234" height="266" fill="url(#lawn)"/>
+<path stroke="#eca96c" stroke-width="33" d="M167 88V354M55 223H302"/>
+<path stroke="#ffdbb6" stroke-width="25" d="M167 88V354M55 223H302"/>
+<path stroke="#c4a688" stroke-width="28" d="M0 223H61"/>
+<rect x="306" y="88" width="50" height="266" class="road"/><path stroke="white" stroke-width="2" stroke-dasharray="14 8" d="M334 88V354"/>
+<use href="#tree" x="106" y="139"/><use href="#tree" x="106" y="302"/><use href="#tree" x="239" y="125"/><use href="#tree" x="239" y="185"/><use href="#tree" x="239" y="308"/>
+<text class="mini" transform="translate(35 175) rotate(-90)">пляж</text>
+<path class="path" d="M166 227L307 160"/>
+<use href="#car" transform="translate(156 234) rotate(48)"/><use href="#focus" x="241" y="189"/>
+<text x="0" y="388">Найти безопасный выезд</text>
+<text x="0" y="412" class="mini">Дорожка и подсказка расходятся.</text>
+<text x="0" y="434" class="mini">Проверить просвет между пальмами.</text>
+</g>
+</svg>

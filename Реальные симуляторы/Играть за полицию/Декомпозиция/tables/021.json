@@ -1,0 +1,752 @@
+[
+ {
+  "element": "Общий опыт",
+  "screen": "Выбор транспорта",
+  "location": "77%, 5%",
+  "state": "Подойти к терминалу и посмотреть доступ",
+  "feedback": "Motor Pool. У Caprice команда Bring It Here, у Charger Classic остаток 475 XP и Unlock 49.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E006"
+ },
+ {
+  "element": "Условия Charger Classic",
+  "screen": "Выбор транспорта",
+  "location": "74%, 10%",
+  "state": "Подойти к терминалу и посмотреть доступ",
+  "feedback": "Motor Pool. У Caprice команда Bring It Here, у Charger Classic остаток 475 XP и Unlock 49.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E006"
+ },
+ {
+  "element": "Текущий автомобиль",
+  "screen": "Выбор транспорта",
+  "location": "2%, 10%",
+  "state": "Подойти к терминалу и посмотреть доступ",
+  "feedback": "Motor Pool. У Caprice команда Bring It Here, у Charger Classic остаток 475 XP и Unlock 49.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E006"
+ },
+ {
+  "element": "Y · ответ на вызов",
+  "screen": "Ответ на взлом",
+  "location": "1%, 46%",
+  "state": "Проверить адрес и предложение Y",
+  "feedback": "Backup Break-in в Brickell Residences, до точки 600 ft. На панели Cadet, 25 XP, $20.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E007"
+ },
+ {
+  "element": "Активные происшествия",
+  "screen": "Ответ на взлом",
+  "location": "82%, 8%",
+  "state": "Проверить адрес и предложение Y",
+  "feedback": "Backup Break-in в Brickell Residences, до точки 600 ft. На панели Cadet, 25 XP, $20.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E007"
+ },
+ {
+  "element": "Карта, звание, XP и деньги",
+  "screen": "Ответ на взлом",
+  "location": "1%, 82%",
+  "state": "Проверить адрес и предложение Y",
+  "feedback": "Backup Break-in в Brickell Residences, до точки 600 ft. На панели Cadet, 25 XP, $20.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E007"
+ },
+ {
+  "element": "Вождение",
+  "screen": "Ответ на взлом",
+  "location": "91%, 63%",
+  "state": "Проверить адрес и предложение Y",
+  "feedback": "Backup Break-in в Brickell Residences, до точки 600 ft. На панели Cadet, 25 XP, $20.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E007"
+ },
+ {
+  "element": "Скорость, mph",
+  "screen": "Ответ на взлом",
+  "location": "48%, 85%",
+  "state": "Проверить адрес и предложение Y",
+  "feedback": "Backup Break-in в Brickell Residences, до точки 600 ft. На панели Cadet, 25 XP, $20.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E007"
+ },
+ {
+  "element": "Команды G",
+  "screen": "Контакт",
+  "location": "56%, 28%",
+  "state": "Навести взгляд на разные фигуры",
+  "feedback": "Человек поднимает руки. В списке G Get Down, On Your Knees и Turn Around.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E010"
+ },
+ {
+  "element": "On Scene",
+  "screen": "Контакт",
+  "location": "1%, 57%",
+  "state": "Навести взгляд на разные фигуры",
+  "feedback": "Человек поднимает руки. В списке G Get Down, On Your Knees и Turn Around.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E010"
+ },
+ {
+  "element": "Пять ячеек",
+  "screen": "Контакт",
+  "location": "43%, 94%",
+  "state": "Навести взгляд на разные фигуры",
+  "feedback": "Человек поднимает руки. В списке G Get Down, On Your Knees и Turn Around.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E010"
+ },
+ {
+  "element": "Убрать оружие",
+  "screen": "Контакт",
+  "location": "56%, 44%",
+  "state": "Навести взгляд на разные фигуры",
+  "feedback": "За стойкой видна вооружённая фигура. Команда G сменилась на Drop the Gun.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E011"
+ },
+ {
+  "element": "Зона поиска",
+  "screen": "Контакт",
+  "location": "1%, 82%",
+  "state": "Навести взгляд на разные фигуры",
+  "feedback": "За стойкой видна вооружённая фигура. Команда G сменилась на Drop the Gun.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E011"
+ },
+ {
+  "element": "Выбор помощи и действий",
+  "screen": "Задержание",
+  "location": "59%, 40%",
+  "state": "Выбрать действие у лежащего человека",
+  "feedback": "Лежащая на тротуаре фигура. Выделено Call EMS, ниже Arrest и Let Go.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E016"
+ },
+ {
+  "element": "E · посадить",
+  "screen": "Свободное место",
+  "location": "52%, 46%",
+  "state": "Посадить в машину",
+  "feedback": "Задняя дверь предлагает E Seat in Car. У карты уже видны $270 и 25 XP.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E020"
+ },
+ {
+  "element": "E · вывести А. Браун",
+  "screen": "Занятое место",
+  "location": "52%, 46%",
+  "state": "Проверить дверь и маршрут",
+  "feedback": "А. Браун видна в салоне, у той же двери теперь E Take Out.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E021"
+ },
+ {
+  "element": "Путь 0,2 mi",
+  "screen": "Занятое место",
+  "location": "1%, 82%",
+  "state": "Проверить дверь и маршрут",
+  "feedback": "А. Браун видна в салоне, у той же двери теперь E Take Out.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E021"
+ },
+ {
+  "element": "Остановка и руки вверх",
+  "screen": "Пешая погоня",
+  "location": "49%, 37%",
+  "state": "Обратиться к бегущему",
+  "feedback": "У Sea Grape Market рядом с целью видны G Stop и Hands Up. Слева текст о погоне.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E030"
+ },
+ {
+  "element": "Карточка дела 0400",
+  "screen": "Рапорт",
+  "location": "2%, 0%",
+  "state": "Проверить исход и очки",
+  "feedback": "Рапорт о взломе 261201-0400. Два ареста, один погибший, +200 XP.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E035"
+ },
+ {
+  "element": "Транспортировка",
+  "screen": "Меню радио",
+  "location": "29%, 44%",
+  "state": "Перевести указатель на другой сектор",
+  "feedback": "Выделение перешло на Transport. Tow, Run Name, Run Plate затемнены.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E053"
+ },
+ {
+  "element": "Активная служба",
+  "screen": "Меню радио",
+  "location": "42%, 35%",
+  "state": "Перевести указатель на другой сектор",
+  "feedback": "Выделение перешло на Transport. Tow, Run Name, Run Plate затемнены.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E053"
+ },
+ {
+  "element": "Индикатор REC",
+  "screen": "Нагрудная камера",
+  "location": "46%, 36%",
+  "state": "Посмотреть индикацию",
+  "feedback": "Между двумя машинами появился знак REC. Панель внизу показывает 350 XP и $410.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E054"
+ },
+ {
+  "element": "Навигация",
+  "screen": "Остановка",
+  "location": "1%, 82%",
+  "state": "Подойти к водительскому окну",
+  "feedback": "Пешком у светлой машины. Свой автомобиль виден через сетку слева, на HUD On Scene.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E063"
+ },
+ {
+  "element": "YOU и число экипажей",
+  "screen": "Остановка",
+  "location": "79%, 8%",
+  "state": "Подойти к водительскому окну",
+  "feedback": "Пешком у светлой машины. Свой автомобиль виден через сетку слева, на HUD On Scene.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E063"
+ },
+ {
+  "element": "Уточнить причину въезда",
+  "screen": "Диалог",
+  "location": "49%, 43%",
+  "state": "Выбрать вопрос или проверку",
+  "feedback": "У водителя можно уточнить причину въезда, запросить документ, попросить выйти или отпустить.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E064"
+ },
+ {
+  "element": "Документы, выход, освобождение",
+  "screen": "Диалог",
+  "location": "49%, 50%",
+  "state": "Выбрать вопрос или проверку",
+  "feedback": "У водителя можно уточнить причину въезда, запросить документ, попросить выйти или отпустить.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E064"
+ },
+ {
+  "element": "Своё дело",
+  "screen": "Планшет",
+  "location": "15%, 37%",
+  "state": "Сравнить вызовы и ориентировки",
+  "feedback": "Calls. Trespassing Vehicle — On Scene и Leave, альтернативы — Switch. Внизу 1P73 Needs Help.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E076"
+ },
+ {
+  "element": "Статус сотрудника",
+  "screen": "Планшет",
+  "location": "77%, 27%",
+  "state": "Сравнить вызовы и ориентировки",
+  "feedback": "Calls. Trespassing Vehicle — On Scene и Leave, альтернативы — Switch. Внизу 1P73 Needs Help.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E076"
+ },
+ {
+  "element": "Требуется помощь",
+  "screen": "Планшет",
+  "location": "15%, 81%",
+  "state": "Сравнить вызовы и ориентировки",
+  "feedback": "Calls. Trespassing Vehicle — On Scene и Leave, альтернативы — Switch. Внизу 1P73 Needs Help.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E076"
+ },
+ {
+  "element": "Розыск · 5",
+  "screen": "Планшет",
+  "location": "53%, 14%",
+  "state": "Сравнить вызовы и ориентировки",
+  "feedback": "BOLO. Счётчик 5, четыре автомобиля и один человек. У записей есть Run.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E077"
+ },
+ {
+  "element": "Описание, номер и Run",
+  "screen": "Планшет",
+  "location": "15%, 27%",
+  "state": "Сравнить вызовы и ориентировки",
+  "feedback": "BOLO. Счётчик 5, четыре автомобиля и один человек. У записей есть Run.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E077"
+ },
+ {
+  "element": "Ответ медика на экране",
+  "screen": "Ответ EMS",
+  "location": "26%, 21%",
+  "state": "Прочесть реплику медика",
+  "feedback": "Медик между автомобилями. Экранный текст сообщает, что помочь уже нельзя.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E078"
+ },
+ {
+  "element": "Номер, нарушение, сумма",
+  "screen": "Квитанция",
+  "location": "29%, 31%",
+  "state": "Сверить основание и сумму",
+  "feedback": "Квитанция YEF C60. Парковка у гидранта, $75.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E090"
+ },
+ {
+  "element": "Выбранное ограбление",
+  "screen": "Банк ночью",
+  "location": "3%, 26%",
+  "state": "Посмотреть текущий вызов и альтернативы",
+  "feedback": "Вызов в Bay Federal Bank на расстоянии 290 ft в статусе En Route. Ещё четыре строки предлагают Switch.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E097"
+ },
+ {
+  "element": "Смена назначения",
+  "screen": "Банк ночью",
+  "location": "77%, 43%",
+  "state": "Посмотреть текущий вызов и альтернативы",
+  "feedback": "Вызов в Bay Federal Bank на расстоянии 290 ft в статусе En Route. Ещё четыре строки предлагают Switch.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E097"
+ },
+ {
+  "element": "Возврат $54 000",
+  "screen": "Возврат денег",
+  "location": "4%, 31%",
+  "state": "Проверить текст у окна",
+  "feedback": "У окна банка S. Jackson благодарит за возврат $54 000. Счётчик игрока в том же кадре — $480.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E107"
+ },
+ {
+  "element": "На счету $480",
+  "screen": "Возврат денег",
+  "location": "14%, 95%",
+  "state": "Проверить текст у окна",
+  "feedback": "У окна банка S. Jackson благодарит за возврат $54 000. Счётчик игрока в том же кадре — $480.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E107"
+ },
+ {
+  "element": "Посадить",
+  "screen": "Конвой",
+  "location": "52%, 46%",
+  "state": "Сопроводить к задней двери",
+  "feedback": "Сопровождаемый человек в зелёном жилете у двери. Видны Seat in Car, EMS Requested, 475 XP и $480.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E109"
+ },
+ {
+  "element": "Запрос EMS",
+  "screen": "Конвой",
+  "location": "79%, 23%",
+  "state": "Сопроводить к задней двери",
+  "feedback": "Сопровождаемый человек в зелёном жилете у двери. Видны Seat in Car, EMS Requested, 475 XP и $480.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E109"
+ },
+ {
+  "element": "До повышения",
+  "screen": "Конвой",
+  "location": "14%, 95%",
+  "state": "Сопроводить к задней двери",
+  "feedback": "Сопровождаемый человек в зелёном жилете у двери. Видны Seat in Car, EMS Requested, 475 XP и $480.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E109"
+ },
+ {
+  "element": "Открыта машина",
+  "screen": "Порог 500",
+  "location": "42%, 5%",
+  "state": "Прочитать баннер открытия",
+  "feedback": "Unlocked Charger Classic, подсказка о Motor Pool. На панели 500 XP, $500 и Probationary Officer.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E112"
+ },
+ {
+  "element": "500 XP, новое звание",
+  "screen": "Порог 500",
+  "location": "14%, 95%",
+  "state": "Прочитать баннер открытия",
+  "feedback": "Unlocked Charger Classic, подсказка о Motor Pool. На панели 500 XP, $500 и Probationary Officer.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E112"
+ },
+ {
+  "element": "36 mph",
+  "screen": "Порог 500",
+  "location": "44%, 79%",
+  "state": "Прочитать баннер открытия",
+  "feedback": "Unlocked Charger Classic, подсказка о Motor Pool. На панели 500 XP, $500 и Probationary Officer.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E112"
+ },
+ {
+  "element": "Дело 0421",
+  "screen": "Повышение",
+  "location": "1%, 5%",
+  "state": "Сопоставить ранг и рапорт",
+  "feedback": "Рапорт 261201-0421. Два ареста, один побег, +75 XP. На панели 650 XP и $685.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E114"
+ },
+ {
+  "element": "Общий счёт",
+  "screen": "Повышение",
+  "location": "14%, 95%",
+  "state": "Сопоставить ранг и рапорт",
+  "feedback": "Рапорт 261201-0421. Два ареста, один побег, +75 XP. На панели 650 XP и $685.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E114"
+ },
+ {
+  "element": "Текущий ранг",
+  "screen": "Карьера",
+  "location": "11%, 20%",
+  "state": "Сверить общий XP и шкалу звания",
+  "feedback": "Career File. Ранг 2 из 12, 750 XP всего и 250 из 1 000 внутри ранга.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E118"
+ },
+ {
+  "element": "Следующая машина",
+  "screen": "Карьера",
+  "location": "69%, 20%",
+  "state": "Сверить общий XP и шкалу звания",
+  "feedback": "Career File. Ранг 2 из 12, 750 XP всего и 250 из 1 000 внутри ранга.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E118"
+ },
+ {
+  "element": "Статистика",
+  "screen": "Карьера",
+  "location": "11%, 39%",
+  "state": "Сверить общий XP и шкалу звания",
+  "feedback": "Career File. Ранг 2 из 12, 750 XP всего и 250 из 1 000 внутри ранга.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E118"
+ },
+ {
+  "element": "Порог текущего звания",
+  "screen": "Карьера",
+  "location": "11%, 68%",
+  "state": "Сверить общий XP и шкалу звания",
+  "feedback": "Career File. Ранг 2 из 12, 750 XP всего и 250 из 1 000 внутри ранга.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E118"
+ },
+ {
+  "element": "Команда G",
+  "screen": "Поиск на пляже",
+  "location": "17%, 50%",
+  "state": "Выслушать указание спасателя",
+  "feedback": "Спасатель в красном указывает на человека с напитком. Слева над целью G Hands Up.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E125"
+ },
+ {
+  "element": "Указание спасателя",
+  "screen": "Поиск на пляже",
+  "location": "53%, 41%",
+  "state": "Выслушать указание спасателя",
+  "feedback": "Спасатель в красном указывает на человека с напитком. Слева над целью G Hands Up.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E125"
+ },
+ {
+  "element": "Квитанция",
+  "screen": "Штраф",
+  "location": "82%, 45%",
+  "state": "Проверить квитанцию",
+  "feedback": "У человека подняты руки. Штраф A. Campbell за энергетик на пляже — $75.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E126"
+ },
+ {
+  "element": "Шесть ячеек",
+  "screen": "Штраф",
+  "location": "42%, 94%",
+  "state": "Проверить квитанцию",
+  "feedback": "У человека подняты руки. Штраф A. Campbell за энергетик на пляже — $75.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E126"
+ },
+ {
+  "element": "Основание и $75",
+  "screen": "Штраф",
+  "location": "67%, 41%",
+  "state": "Проверить квитанцию",
+  "feedback": "Квитанция справа, в руках слева бланк с той же суммой $75.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E127"
+ },
+ {
+  "element": "Варианты решения",
+  "screen": "После оформления",
+  "location": "36%, 36%",
+  "state": "Проверить другие действия у человека",
+  "feedback": "Рядом с целью ещё видны Grab, Arrest, Ticket и Let Go. Активно E Ticket.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E128"
+ },
+ {
+  "element": "Розыск человека",
+  "screen": "Проверка ориентировок",
+  "location": "28%, 36%",
+  "state": "Открыть BOLO",
+  "feedback": "В BOLO одна строка Battery, имя Marcus Hill и команда Run.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E130"
+ },
+ {
+  "element": "CLEAR и ARREST",
+  "screen": "Сомнение в цели",
+  "location": "58%, 42%",
+  "state": "Сверить имя и статус",
+  "feedback": "Т. Эванс поднял руки. Рядом зелёное CLEAR, ниже активная команда ARREST.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E136"
+ },
+ {
+  "element": "T. Evans",
+  "screen": "Сомнение в цели",
+  "location": "44%, 28%",
+  "state": "Сверить имя и статус",
+  "feedback": "Т. Эванс поднял руки. Рядом зелёное CLEAR, ниже активная команда ARREST.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E136"
+ },
+ {
+  "element": "Статус CLEAR",
+  "screen": "Сомнение в цели",
+  "location": "65%, 31%",
+  "state": "Сверить имя и статус",
+  "feedback": "Крупно показаны CLEAR и E Grab у того же силуэта.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E137"
+ },
+ {
+  "element": "Команда Grab",
+  "screen": "Сомнение в цели",
+  "location": "65%, 57%",
+  "state": "Сверить имя и статус",
+  "feedback": "Крупно показаны CLEAR и E Grab у того же силуэта.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E137"
+ },
+ {
+  "element": "Итог драки",
+  "screen": "Разбор драки",
+  "location": "2%, 0%",
+  "state": "Прочитать имена и награду",
+  "feedback": "Рапорт 261201-0429. Задержан Kevin Wilson, двое свидетелей отпущены, +325 XP.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E139"
+ },
+ {
+  "element": "Порог LL-12 Beanbag",
+  "screen": "Предмет за звание",
+  "location": "38%, 61%",
+  "state": "Сравнить XP с требованием",
+  "feedback": "Силуэт LL-12 Beanbag с требованием Police Officer, 1 350 из 1 500 XP.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E148"
+ },
+ {
+  "element": "S.W.A.T. Pass",
+  "screen": "Платный доступ",
+  "location": "3%, 19%",
+  "state": "Просмотреть предложение",
+  "feedback": "Вкладка SWAT. На витрине S.W.A.T. Pass за 999 со значком Robux.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E149"
+ },
+ {
+  "element": "Панель снаряжения",
+  "screen": "Платный доступ",
+  "location": "35%, 87%",
+  "state": "Просмотреть предложение",
+  "feedback": "Вкладка SWAT. На витрине S.W.A.T. Pass за 999 со значком Robux.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E149"
+ },
+ {
+  "element": "Подобрать картину",
+  "screen": "Картина",
+  "location": "52%, 46%",
+  "state": "Поднять ценность",
+  "feedback": "У задержанного предмет с подписью Framed Painting from the Private Vault и E Pick Up. На панели 1 375 XP и $1 145.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E163"
+ },
+ {
+  "element": "До рапорта",
+  "screen": "Картина",
+  "location": "14%, 95%",
+  "state": "Поднять ценность",
+  "feedback": "У задержанного предмет с подписью Framed Painting from the Private Vault и E Pick Up. На панели 1 375 XP и $1 145.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E163"
+ },
+ {
+  "element": "Точка возврата",
+  "screen": "Перенос",
+  "location": "40%, 34%",
+  "state": "Идти к метке возврата",
+  "feedback": "В руках игрока картина в раме. Впереди Return Money Here.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E164"
+ },
+ {
+  "element": "Банк · 0434",
+  "screen": "Награды дела",
+  "location": "1%, 0%",
+  "state": "Сверить рапорт и автомобиль",
+  "feedback": "Слева рапорт 261201-0434 с +250 XP, справа Unlocked Crown Vic и указание забрать машину в Motor Pool.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E172"
+ },
+ {
+  "element": "Открыт Crown Vic",
+  "screen": "Награды дела",
+  "location": "68%, 1%",
+  "state": "Сверить рапорт и автомобиль",
+  "feedback": "Слева рапорт 261201-0434 с +250 XP, справа Unlocked Crown Vic и указание забрать машину в Motor Pool.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E172"
+ },
+ {
+  "element": "Дело 0434",
+  "screen": "Награды дела",
+  "location": "1%, 4%",
+  "state": "Сверить рапорт и автомобиль",
+  "feedback": "Банк, дело 261201-0434. Один ушёл, двое задержаны, +250 XP. Баннер за белой засветкой.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E173"
+ },
+ {
+  "element": "Рапорт",
+  "screen": "Гараж",
+  "location": "10%, 14%",
+  "state": "Остановиться у Booking",
+  "feedback": "У гаража сохраняется рапорт банка. На панели Police Officer, 1 625 XP, $1 245.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E176"
+ },
+ {
+  "element": "После рапорта",
+  "screen": "Гараж",
+  "location": "21%, 86%",
+  "state": "Остановиться у Booking",
+  "feedback": "У гаража сохраняется рапорт банка. На панели Police Officer, 1 625 XP, $1 245.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E176"
+ },
+ {
+  "element": "Вывести N. Harris",
+  "screen": "После рапорта",
+  "location": "52%, 46%",
+  "state": "Проверить действие у двери",
+  "feedback": "У двери машины рядом с Booking видны N. Harris и E Take Out.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E177"
+ },
+ {
+  "element": "Возврат $38 000",
+  "screen": "Возврат кейса",
+  "location": "40%, 85%",
+  "state": "Прочесть экранное подтверждение",
+  "feedback": "При выходе из банка внизу текст о возврате $38 000. На панели игрока 1 375 XP и $1 145.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E162"
+ },
+ {
+  "element": "После пропуска — 12 000 SWAT XP",
+  "screen": "Внутренняя прогрессия SWAT",
+  "location": "41%, 70%",
+  "state": "Сравнить условия двух предметов",
+  "feedback": "BX-110 .308. Подпись указывает порог 12 000 SWAT XP после доступа по пропуску.",
+  "friction": "",
+  "status": "observed",
+  "evidence": "E192"
+ }
+]

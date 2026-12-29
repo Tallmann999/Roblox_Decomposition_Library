@@ -1,0 +1,74 @@
+[
+ {
+  "item": "Рация",
+  "acquisition": "В руке",
+  "effect": "Колесо служб",
+  "limits": "Часть пунктов затемнена",
+  "status": "observed",
+  "evidence": "E053"
+ },
+ {
+  "item": "Планшет",
+  "acquisition": "Открыт на Calls",
+  "effect": "Показывает статус и расстояние",
+  "limits": "Неизвестны ограничения доступа",
+  "status": "observed",
+  "evidence": "E076"
+ },
+ {
+  "item": "Дубинка",
+  "acquisition": "Duty Gear",
+  "effect": "Remove",
+  "limits": "Действие не проверено",
+  "status": "observed",
+  "evidence": "E146"
+ },
+ {
+  "item": "Фонарь",
+  "acquisition": "Duty Gear",
+  "effect": "Освещение по описанию",
+  "limits": "Радиус неизвестен",
+  "status": "observed",
+  "evidence": "E147"
+ },
+ {
+  "item": "LL-12",
+  "acquisition": "Police Officer",
+  "effect": "Предмет закрыт",
+  "limits": "1 350/1 500 XP",
+  "status": "observed",
+  "evidence": "E148"
+ },
+ {
+  "item": "Наручники",
+  "acquisition": "В руке",
+  "effect": "Взаимодействие с лежащей фигурой",
+  "limits": "Время не установлено",
+  "status": "observed",
+  "evidence": "E153"
+ },
+ {
+  "item": "Кейс",
+  "acquisition": "В руках",
+  "effect": "Видны купюры на подходе к банку",
+  "limits": "Номинал неизвестен",
+  "status": "observed",
+  "evidence": "E161"
+ },
+ {
+  "item": "Картина",
+  "acquisition": "Pick Up",
+  "effect": "Перенос к банку",
+  "limits": "Сам момент сдачи не виден",
+  "status": "observed",
+  "evidence": "E163"
+ },
+ {
+  "item": "BX-110 .308",
+  "acquisition": "S.W.A.T. Pass, затем 12 000 SWAT XP",
+  "effect": "Силуэт в каталоге",
+  "limits": "Выдача не показана",
+  "status": "observed",
+  "evidence": "E192"
+ }
+]

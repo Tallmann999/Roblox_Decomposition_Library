@@ -1,0 +1,281 @@
+[
+ {
+  "metric": "Brickell Residences",
+  "value": "200",
+  "unit": "XP",
+  "condition": "261201-0400",
+  "note": "Два ареста, один погибший",
+  "status": "observed",
+  "evidence": "E035"
+ },
+ {
+  "metric": "Bay Federal Bank",
+  "value": "75",
+  "unit": "XP",
+  "condition": "261201-0421",
+  "note": "Два ареста, один побег",
+  "status": "observed",
+  "evidence": "E114"
+ },
+ {
+  "metric": "Parking Lot",
+  "value": "325",
+  "unit": "XP",
+  "condition": "261201-0429",
+  "note": "Один арест, двое свидетелей отпущены",
+  "status": "observed",
+  "evidence": "E139"
+ },
+ {
+  "metric": "Bay Federal Bank",
+  "value": "250",
+  "unit": "XP",
+  "condition": "261201-0434",
+  "note": "Два ареста, один побег",
+  "status": "observed",
+  "evidence": "E172"
+ },
+ {
+  "metric": "Опыт",
+  "value": "25",
+  "unit": "XP",
+  "condition": "00:25",
+  "note": "Backup Break-in в Brickell Residences, до точки 600 ft. На панели Cadet, 25 XP, $20.",
+  "status": "observed",
+  "evidence": "E007"
+ },
+ {
+  "metric": "Опыт",
+  "value": "25",
+  "unit": "XP",
+  "condition": "01:08",
+  "note": "Задняя дверь предлагает E Seat in Car. У карты уже видны $270 и 25 XP.",
+  "status": "observed",
+  "evidence": "E020"
+ },
+ {
+  "metric": "Опыт",
+  "value": "350",
+  "unit": "XP",
+  "condition": "03:25",
+  "note": "Между двумя машинами появился знак REC. Панель внизу показывает 350 XP и $410.",
+  "status": "observed",
+  "evidence": "E054"
+ },
+ {
+  "metric": "Опыт",
+  "value": "475",
+  "unit": "XP",
+  "condition": "06:49",
+  "note": "У окна банка S. Jackson благодарит за возврат $54 000. Счётчик игрока в том же кадре — $480.",
+  "status": "observed",
+  "evidence": "E107"
+ },
+ {
+  "metric": "Опыт",
+  "value": "500",
+  "unit": "XP",
+  "condition": "07:05",
+  "note": "Unlocked Charger Classic, подсказка о Motor Pool. На панели 500 XP, $500 и Probationary Officer.",
+  "status": "observed",
+  "evidence": "E112"
+ },
+ {
+  "metric": "Опыт",
+  "value": "650",
+  "unit": "XP",
+  "condition": "07:11",
+  "note": "Рапорт 261201-0421. Два ареста, один побег, +75 XP. На панели 650 XP и $685.",
+  "status": "observed",
+  "evidence": "E114"
+ },
+ {
+  "metric": "Опыт",
+  "value": "750",
+  "unit": "XP",
+  "condition": "07:25",
+  "note": "Career File. Ранг 2 из 12, 750 XP всего и 250 из 1 000 внутри ранга.",
+  "status": "observed",
+  "evidence": "E118"
+ },
+ {
+  "metric": "Опыт",
+  "value": "750",
+  "unit": "XP",
+  "condition": "07:55",
+  "note": "У человека подняты руки. Штраф A. Campbell за энергетик на пляже — $75.",
+  "status": "observed",
+  "evidence": "E126"
+ },
+ {
+  "metric": "Опыт",
+  "value": "1025",
+  "unit": "XP",
+  "condition": "08:20",
+  "note": "Fight in Progress, два экипажа. Слева от игрока несколько людей, на HUD 1 025 XP и $995.",
+  "status": "observed",
+  "evidence": "E134"
+ },
+ {
+  "metric": "Опыт",
+  "value": "1350",
+  "unit": "XP",
+  "condition": "09:12",
+  "note": "Силуэт LL-12 Beanbag с требованием Police Officer, 1 350 из 1 500 XP.",
+  "status": "observed",
+  "evidence": "E148"
+ },
+ {
+  "metric": "Опыт",
+  "value": "1375",
+  "unit": "XP",
+  "condition": "10:02",
+  "note": "У задержанного предмет с подписью Framed Painting from the Private Vault и E Pick Up. На панели 1 375 XP и $1 145.",
+  "status": "observed",
+  "evidence": "E163"
+ },
+ {
+  "metric": "Опыт",
+  "value": "1625",
+  "unit": "XP",
+  "condition": "10:30",
+  "note": "У гаража сохраняется рапорт банка. На панели Police Officer, 1 625 XP, $1 245.",
+  "status": "observed",
+  "evidence": "E176"
+ },
+ {
+  "metric": "Деньги",
+  "value": "20",
+  "unit": "$",
+  "condition": "00:25",
+  "note": "Backup Break-in в Brickell Residences, до точки 600 ft. На панели Cadet, 25 XP, $20.",
+  "status": "observed",
+  "evidence": "E007"
+ },
+ {
+  "metric": "Деньги",
+  "value": "270",
+  "unit": "$",
+  "condition": "01:08",
+  "note": "Задняя дверь предлагает E Seat in Car. У карты уже видны $270 и 25 XP.",
+  "status": "observed",
+  "evidence": "E020"
+ },
+ {
+  "metric": "Деньги",
+  "value": "410",
+  "unit": "$",
+  "condition": "03:25",
+  "note": "Между двумя машинами появился знак REC. Панель внизу показывает 350 XP и $410.",
+  "status": "observed",
+  "evidence": "E054"
+ },
+ {
+  "metric": "Деньги",
+  "value": "480",
+  "unit": "$",
+  "condition": "06:49",
+  "note": "У окна банка S. Jackson благодарит за возврат $54 000. Счётчик игрока в том же кадре — $480.",
+  "status": "observed",
+  "evidence": "E107"
+ },
+ {
+  "metric": "Деньги",
+  "value": "500",
+  "unit": "$",
+  "condition": "07:05",
+  "note": "Unlocked Charger Classic, подсказка о Motor Pool. На панели 500 XP, $500 и Probationary Officer.",
+  "status": "observed",
+  "evidence": "E112"
+ },
+ {
+  "metric": "Деньги",
+  "value": "685",
+  "unit": "$",
+  "condition": "07:11",
+  "note": "Рапорт 261201-0421. Два ареста, один побег, +75 XP. На панели 650 XP и $685.",
+  "status": "observed",
+  "evidence": "E114"
+ },
+ {
+  "metric": "Деньги",
+  "value": "875",
+  "unit": "$",
+  "condition": "07:55",
+  "note": "У человека подняты руки. Штраф A. Campbell за энергетик на пляже — $75.",
+  "status": "observed",
+  "evidence": "E126"
+ },
+ {
+  "metric": "Деньги",
+  "value": "995",
+  "unit": "$",
+  "condition": "08:20",
+  "note": "Fight in Progress, два экипажа. Слева от игрока несколько людей, на HUD 1 025 XP и $995.",
+  "status": "observed",
+  "evidence": "E134"
+ },
+ {
+  "metric": "Деньги",
+  "value": "1145",
+  "unit": "$",
+  "condition": "10:02",
+  "note": "У задержанного предмет с подписью Framed Painting from the Private Vault и E Pick Up. На панели 1 375 XP и $1 145.",
+  "status": "observed",
+  "evidence": "E163"
+ },
+ {
+  "metric": "Деньги",
+  "value": "1245",
+  "unit": "$",
+  "condition": "10:30",
+  "note": "У гаража сохраняется рапорт банка. На панели Police Officer, 1 625 XP, $1 245.",
+  "status": "observed",
+  "evidence": "E176"
+ },
+ {
+  "metric": "Штраф",
+  "value": "75",
+  "unit": "$",
+  "condition": "Парковка у гидранта",
+  "note": "Сумма в квитанции",
+  "status": "observed",
+  "evidence": "E090"
+ },
+ {
+  "metric": "Штраф",
+  "value": "75",
+  "unit": "$",
+  "condition": "Энергетик на пляже",
+  "note": "Сумма в квитанции",
+  "status": "observed",
+  "evidence": "E126"
+ },
+ {
+  "metric": "Возврат",
+  "value": "54000",
+  "unit": "$",
+  "condition": "Окно банка",
+  "note": "Сумма в реплике, на HUD игрока $480",
+  "status": "observed",
+  "evidence": "E107"
+ },
+ {
+  "metric": "Возврат",
+  "value": "38000",
+  "unit": "$",
+  "condition": "Выход из банка",
+  "note": "Сумма в экранной реплике, на HUD $1145",
+  "status": "observed",
+  "evidence": "E162"
+ },
+ {
+  "metric": "Порог после S.W.A.T. Pass",
+  "value": "12000",
+  "unit": "SWAT XP",
+  "condition": "BX-110 .308",
+  "note": "Указан в витрине",
+  "status": "observed",
+  "evidence": "E192"
+ }
+]

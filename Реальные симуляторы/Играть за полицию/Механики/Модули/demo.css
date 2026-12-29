@@ -1,0 +1,102 @@
+/* Изолированные стили интерактивной схемы. */
+#demo {
+  --sea:#62ecd1; --gold:#ffc674; --pale:#aac6d6; --frame:#2b4860;
+  background:#0b1c2d; color:#f1f8fe; border:1px solid var(--frame);
+  border-radius:18px; overflow:hidden; font:15px/1.5 "Segoe UI",Arial,sans-serif;
+  container-type:inline-size; min-width:0; text-align:left; color-scheme:dark;
+}
+#demo * { box-sizing:border-box }
+#demo [hidden] {display:none!important}
+#demo button, #demo input {cursor:pointer; touch-action:manipulation; margin:0}
+#demo button {
+  font:650 14px/1.3 "Segoe UI",Arial,sans-serif; text-transform:none; letter-spacing:0;
+  color:#e7f2fc; min-height:42px; padding:9px 14px; border-radius:10px;
+  border:1px solid #36566f; background:#142c42;
+  display:inline-flex; gap:9px; align-items:center; justify-content:center;
+  width:auto; box-shadow:none; white-space:normal;
+}
+#demo button:hover {border-color:var(--sea); color:#fff; background:#1b3c58}
+#demo :focus-visible {outline:3px solid var(--gold); outline-offset:3px}
+#demo button svg {width:17px; height:17px; flex:none}
+#demo .dp-head, #demo .dp-bar, #demo .dp-audio, #demo .dp-volume, #demo .dp-actions, #demo .dp-scrub {
+  display:flex; align-items:center; gap:12px; flex-wrap:wrap
+}
+#demo .dp-head {padding:15px 20px; justify-content:space-between; border-bottom:1px solid var(--frame)}
+#demo .dp-head .dp-index {display:inline-flex; gap:10px; align-items:center; letter-spacing:.08em;
+  text-transform:uppercase; font-size:12px; line-height:1.55; font-weight:750; color:var(--sea)}
+#demo .dp-head .dp-index:before {content:""; width:9px; height:9px; border-radius:50%; background:currentColor; box-shadow:0 0 0 4px #62ecd117}
+#demo .dp-stamp, #demo .dp-clock {font:600 13px/1.3 Consolas,monospace; color:#daecfb; font-variant-numeric:tabular-nums}
+#demo .dp-display {display:grid; grid-template-columns:minmax(0,1.35fr) minmax(320px,1fr)}
+#demo .dp-board {background:#0d2437; display:flex; flex-direction:column; justify-content:center; min-width:0;
+  background-image:radial-gradient(ellipse at 60% 100%,#1b4755,transparent 70%)}
+#demo .dp-stage {display:block; width:100%; min-width:0}
+#demo .dp-stage svg {display:block; width:100%; height:auto; max-height:330px;
+  font-family:"Segoe UI",Arial,sans-serif; font-weight:700; letter-spacing:normal; text-transform:none}
+#demo .dp-status {display:flex; align-items:center; gap:10px; justify-content:center; min-height:46px;
+  padding:7px 12px 13px; font-size:15px; color:var(--gold); font-weight:650; text-align:center}
+#demo[data-phase="after"] .dp-status {color:var(--sea)}
+#demo .dp-copy {padding:20px; display:flex; flex-direction:column; gap:12px; justify-content:center; min-width:0}
+#demo .dp-step {display:grid; grid-template-columns:16px 1fr; gap:12px; align-items:baseline; margin:0;
+  word-break:normal; overflow-wrap:anywhere; color:var(--pale); font-size:15px; line-height:1.5; text-align:left}
+#demo .dp-step:before {content:""; width:10px; height:10px; border:2px solid #5a788f; border-radius:50%;
+  margin-left:2px; box-sizing:border-box}
+#demo .dp-step strong {display:block; color:#a0bacf; font:700 11px/1.5 "Segoe UI",Arial,sans-serif;
+  margin:0 0 2px; letter-spacing:.12em; text-transform:uppercase}
+#demo .dp-step[data-active=true] {color:#f3f8ff}
+#demo .dp-step[data-active=true] strong {color:var(--gold)}
+#demo .dp-step[data-active=true]:before {background:var(--gold); border-color:var(--gold); box-shadow:0 0 0 4px #ffc67419}
+#demo .dp-step:last-of-type[data-active=true] strong {color:var(--sea)}
+#demo .dp-step:last-of-type[data-active=true]:before {background:var(--sea); border-color:var(--sea); box-shadow:0 0 0 4px #62ecd112}
+#demo .dp-actions {padding-top:4px; gap:8px}
+#demo button[data-do=play] {background:var(--sea); color:#072331; border-color:transparent; flex:1 1 152px; font-size:15px}
+#demo button[data-do=play]:hover {background:#adffed}
+#demo button[data-do=reset] {padding-inline:11px}
+#demo .dp-audio {border-top:1px solid var(--frame); padding:12px 20px; justify-content:space-between; gap:8px 18px}
+#demo .dp-marker {display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap;
+  color:var(--pale); padding:10px 20px; font-size:14px; gap:6px; border-top:1px solid var(--frame); background:#10273a}
+#demo .dp-marker span:before {content:""; display:inline-block; width:8px; height:8px; background:var(--gold);
+  transform:rotate(45deg); margin-right:12px; vertical-align:2px}
+#demo .dp-marker a {color:var(--sea); text-decoration:underline; text-underline-offset:3px}
+#demo .dp-marker[data-active=true] {background:#174f51; color:#fff}
+#demo .dp-marker[data-active=true] span:before {box-shadow:0 0 0 4px #ffc67436}
+#demo .dp-scrub {flex:1 1 260px; gap:14px; flex-wrap:nowrap; min-width:0}
+#demo .dp-track {position:relative; flex:1; min-width:50px; display:flex; align-items:center}
+#demo input[type=range] {display:block; width:100%; min-width:10px; height:28px; padding:0;
+  border:none; accent-color:var(--sea); margin:0; background:transparent; appearance:auto}
+#demo .dp-tick {position:absolute; top:-1px; border-top:6px solid var(--gold); border-inline:4px solid transparent;
+  transform:translateX(-50%); pointer-events:none}
+#demo .dp-clock {white-space:nowrap; font-size:12px}
+#demo .dp-volume {flex-wrap:nowrap; gap:10px}
+#demo .dp-volume input {width:86px}
+#demo .dp-volume button {padding:8px; min-height:36px; width:37px}
+#demo button[data-do=mute][aria-pressed=true] {color:var(--gold); border-color:#916b41}
+#demo .dp-foot {padding:0 20px 16px; font-size:13px; color:var(--pale); line-height:1.45}
+#demo .dp-foot a {color:var(--sea); text-decoration:underline; text-underline-offset:3px; margin-right:6px}
+#demo .dp-alert {color:var(--gold); padding:0 20px 12px; font-size:14px}
+#demo .dp-check {margin:0; padding:0; border:0; border-radius:0; border-top:1px solid var(--frame);
+  background:#10273a; color:#e7f2fc; text-align:left}
+#demo .dp-check summary {padding:13px 20px; font-size:15px; font-weight:650; color:var(--sea); cursor:pointer}
+#demo .dp-check summary:focus-visible {outline-offset:-4px}
+#demo .dp-exercise {padding:0 20px 18px; font-size:15px; line-height:1.55}
+#demo .dp-exercise p {margin:0 0 4px; color:var(--pale); font-size:14px; text-align:left}
+#demo .dp-question {font-weight:650; font-size:16px; color:#fff}
+#demo .dp-replies {margin-top:13px; display:flex; flex-wrap:wrap; gap:8px}
+#demo .dp-replies button {background:#0b1c2d}
+#demo .dp-replies button[aria-pressed=true] {border-color:var(--sea); color:var(--sea); background:#143842}
+#demo .dp-verdict:not(:empty) {margin-top:16px; border-left:3px solid var(--gold); padding-left:13px}
+#demo .dp-verdict[data-correct=true] {border-left-color:var(--sea)}
+@container (max-width:780px) {
+  #demo .dp-display {grid-template-columns:1fr}
+  #demo .dp-stage svg {max-height:270px}
+  #demo .dp-copy {padding:16px}
+  #demo .dp-head {gap:8px; padding:12px 16px}
+  #demo .dp-audio {padding:10px 16px}
+  #demo .dp-foot {padding:0 16px 14px}
+}
+@container (max-width:500px) {
+  #demo .dp-volume, #demo .dp-scrub {width:100%; flex-basis:100%}
+  #demo .dp-volume input {flex:1}
+  #demo .dp-status {font-size:14px}
+  #demo .dp-step {font-size:14px; gap:8px}
+  #demo .dp-head .dp-index {font-size:11px}
+}

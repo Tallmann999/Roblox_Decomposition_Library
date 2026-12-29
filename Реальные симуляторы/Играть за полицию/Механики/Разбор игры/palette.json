@@ -1,0 +1,103 @@
+{
+  "kind": "palette",
+  "title": "Цвет города и подсказок",
+  "note": "Медианы RGB в квадратах 9 × 9 пикселей из кадров 1280 × 720. Освещение и сжатие входят в замер. Координаты приведены в таблице palette.csv.",
+  "swatches": [
+    {
+      "label": "Небо над участком",
+      "x": 755,
+      "y": 35,
+      "radius": 4,
+      "frame_file": "keyframes/F000015000.png",
+      "evidence": "E015"
+    },
+    {
+      "label": "Кремовый фасад",
+      "x": 1020,
+      "y": 311,
+      "radius": 4,
+      "frame_file": "keyframes/F000015000.png",
+      "evidence": "E015"
+    },
+    {
+      "label": "Верх стены",
+      "x": 265,
+      "y": 241,
+      "radius": 4,
+      "frame_file": "keyframes/F000090000.png",
+      "evidence": "E090"
+    },
+    {
+      "label": "Синий цоколь",
+      "x": 207,
+      "y": 364,
+      "radius": 4,
+      "frame_file": "keyframes/F000090000.png",
+      "evidence": "E090"
+    },
+    {
+      "label": "Одежда у ростомера",
+      "x": 638,
+      "y": 392,
+      "radius": 4,
+      "frame_file": "keyframes/F000090000.png",
+      "evidence": "E090"
+    },
+    {
+      "label": "Плитка променада",
+      "x": 804,
+      "y": 667,
+      "radius": 4,
+      "frame_file": "keyframes/F000480000.png",
+      "evidence": "E480"
+    },
+    {
+      "label": "Маршрут на перекрёстке",
+      "x": 682,
+      "y": 350,
+      "radius": 4,
+      "frame_file": "keyframes/F000030000.png",
+      "evidence": "E030"
+    },
+    {
+      "label": "Асфальт перекрёстка",
+      "x": 745,
+      "y": 350,
+      "radius": 4,
+      "frame_file": "keyframes/F000030000.png",
+      "evidence": "E030"
+    },
+    {
+      "label": "Маршрут в свете фар",
+      "x": 686,
+      "y": 306,
+      "radius": 4,
+      "frame_file": "keyframes/F000425000.png",
+      "evidence": "E425"
+    },
+    {
+      "label": "Дорога рядом с лентой",
+      "x": 783,
+      "y": 306,
+      "radius": 4,
+      "frame_file": "keyframes/F000425000.png",
+      "evidence": "E425"
+    },
+    {
+      "label": "Маршрут на газоне",
+      "x": 937,
+      "y": 468,
+      "radius": 4,
+      "frame_file": "keyframes/F000490000.png",
+      "evidence": "E490"
+    },
+    {
+      "label": "Газон рядом с лентой",
+      "x": 1070,
+      "y": 468,
+      "radius": 4,
+      "frame_file": "keyframes/F000490000.png",
+      "evidence": "E490"
+    }
+  ]
+}

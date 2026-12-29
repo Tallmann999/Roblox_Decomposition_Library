@@ -1,0 +1,252 @@
+[
+ {
+  "mechanic": "Автопарк",
+  "input_state": "Офицер в кольце Spawn Car",
+  "action": "Открыть терминал",
+  "result_state": "Сетка моделей, условия, текущая машина",
+  "feedback": "Motor Pool. У Caprice команда Bring It Here, у Charger Classic остаток 475 XP и Unlock 49.",
+  "edge_case": "Связано ли кольцо с дистанцией",
+  "status": "derived",
+  "evidence": "E005, E006"
+ },
+ {
+  "mechanic": "Вызов",
+  "input_state": "Другой экипаж запросил помощь",
+  "action": "Откликнуться и ехать",
+  "result_state": "Маршрут и On Scene",
+  "feedback": "Человек поднимает руки. В списке G Get Down, On Your Knees и Turn Around.",
+  "edge_case": "Что произойдёт при отказе",
+  "status": "derived",
+  "evidence": "E007, E010"
+ },
+ {
+  "mechanic": "Приказ",
+  "input_state": "Цель в поле зрения",
+  "action": "Перевести прицел",
+  "result_state": "Вместо требования лечь доступно требование бросить оружие",
+  "feedback": "За стойкой видна вооружённая фигура. Команда G сменилась на Drop the Gun.",
+  "edge_case": "Можно ли обратиться к человеку без оружия в руке игрока",
+  "status": "derived",
+  "evidence": "E010, E011"
+ },
+ {
+  "mechanic": "Арест",
+  "input_state": "Человек лежит на тротуаре",
+  "action": "Сравнить EMS, Arrest и Let Go",
+  "result_state": "Игрок начинает сопровождение",
+  "feedback": "Игрок движется с задержанной к перекрёстку. Впереди эвакуатор.",
+  "edge_case": "Условия вызова медика",
+  "status": "derived",
+  "evidence": "E016, E018"
+ },
+ {
+  "mechanic": "Посадка",
+  "input_state": "Свободное место у задней двери",
+  "action": "Воспользоваться Seat in Car",
+  "result_state": "Появляются пассажир, имя и Take Out",
+  "feedback": "А. Браун видна в салоне, у той же двери теперь E Take Out.",
+  "edge_case": "Граничная дистанция и повторный ввод",
+  "status": "derived",
+  "evidence": "E020, E021"
+ },
+ {
+  "mechanic": "Оформление",
+  "input_state": "Задержанная в участке",
+  "action": "Привести к ростомеру",
+  "result_state": "Форма, табличка и поза меняются",
+  "feedback": "А. Браун уже в оранжевом у ростомера. В руках табличка с именем.",
+  "edge_case": "Триггер в полу или отдельное действие",
+  "status": "derived",
+  "evidence": "E025, E026"
+ },
+ {
+  "mechanic": "Погоня пешком",
+  "input_state": "Фигура у витрины",
+  "action": "Следовать за ней и отдать приказ",
+  "result_state": "На земле появляется меню действий",
+  "feedback": "Крупный план персонажа с текстом о требовании адвоката.",
+  "edge_case": "Утрата цели за углом",
+  "status": "derived",
+  "evidence": "E030, E033"
+ },
+ {
+  "mechanic": "Видеорегистратор",
+  "input_state": "Игрок в гараже",
+  "action": "Переключить нагрудную камеру",
+  "result_state": "Виден знак REC",
+  "feedback": "Между двумя машинами появился знак REC. Панель внизу показывает 350 XP и $410.",
+  "edge_case": "Возможность просмотра и срок хранения",
+  "status": "derived",
+  "evidence": "E053, E054"
+ },
+ {
+  "mechanic": "Проверка водителя",
+  "input_state": "Контакт через окно",
+  "action": "Опросить водителя",
+  "result_state": "Появляются ответ и Ask for ID",
+  "feedback": "У окна водителя выделено Ask for ID. Выше текст ответа о принадлежности.",
+  "edge_case": "Возможен ли отказ показать документ",
+  "status": "derived",
+  "evidence": "E064, E065"
+ },
+ {
+  "mechanic": "Извлечение",
+  "input_state": "Игрок у машины",
+  "action": "Выбрать Pull Out",
+  "result_state": "Фигура лежит у борта",
+  "feedback": "У машины на асфальте лежит человек. Слева видна передняя часть автомобиля.",
+  "edge_case": "Причина состояния неизвестна",
+  "status": "derived",
+  "evidence": "E070, E071"
+ },
+ {
+  "mechanic": "Ожидание медиков",
+  "input_state": "Есть время между действиями",
+  "action": "Открыть Calls и BOLO",
+  "result_state": "Доступны занятость, машины и люди в розыске",
+  "feedback": "BOLO. Счётчик 5, четыре автомобиля и один человек. У записей есть Run.",
+  "edge_case": "Можно ли пользоваться за рулём безопасно",
+  "status": "derived",
+  "evidence": "E076, E077"
+ },
+ {
+  "mechanic": "Работа EMS",
+  "input_state": "Медик у машины",
+  "action": "Прочитать итог",
+  "result_state": "Бригада отъезжает",
+  "feedback": "Скорая удаляется по прямой дороге.",
+  "edge_case": "Исход при более раннем вызове",
+  "status": "derived",
+  "evidence": "E078, E082"
+ },
+ {
+  "mechanic": "Дорожный штраф",
+  "input_state": "Белая машина у Pawn",
+  "action": "Проверить основание штрафа",
+  "result_state": "Квитанция на номер YEF C60",
+  "feedback": "Квитанция YEF C60. Парковка у гидранта, $75.",
+  "edge_case": "Связан ли эвакуатор с квитанцией",
+  "status": "derived",
+  "evidence": "E089, E090"
+ },
+ {
+  "mechanic": "Подкрепление",
+  "input_state": "Банк уже назначен нескольким экипажам",
+  "action": "Подойти от машины к фасаду",
+  "result_state": "Патруль ведёт контакт у входа",
+  "feedback": "Вид через прицел на вход в Bay Federal Bank и зелёный автомобиль.",
+  "edge_case": "Что делят игроки и службы",
+  "status": "derived",
+  "evidence": "E097, E099"
+ },
+ {
+  "mechanic": "Службы",
+  "input_state": "Есть пострадавшие",
+  "action": "Выбрать сектор EMS",
+  "result_state": "Позже виден EMS Requested",
+  "feedback": "Сопровождаемый человек в зелёном жилете у двери. Видны Seat in Car, EMS Requested, 475 XP и $480.",
+  "edge_case": "Кому принадлежит запрос и где адресат",
+  "status": "derived",
+  "evidence": "E103, E109"
+ },
+ {
+  "mechanic": "Возврат имущества",
+  "input_state": "Ночной вызов у банка",
+  "action": "Вернуться к окну",
+  "result_state": "S. Jackson подтверждает $54 000",
+  "feedback": "У окна банка S. Jackson благодарит за возврат $54 000. Счётчик игрока в том же кадре — $480.",
+  "edge_case": "Условия личной награды",
+  "status": "derived",
+  "evidence": "E106, E107"
+ },
+ {
+  "mechanic": "Повышение",
+  "input_state": "На панели было 475 XP",
+  "action": "Продолжить выезд",
+  "result_state": "При 500 XP доступен Charger Classic",
+  "feedback": "Unlocked Charger Classic, подсказка о Motor Pool. На панели 500 XP, $500 и Probationary Officer.",
+  "edge_case": "Как и когда его выдают",
+  "status": "derived",
+  "evidence": "E109, E112"
+ },
+ {
+  "mechanic": "Форма",
+  "input_state": "Участок",
+  "action": "Открыть внешность",
+  "result_state": "Видны элементы, модель и Save Outfit",
+  "feedback": "Меню внешности. Рядом с моделью офицера перечислены форма, жилет, пояс, голова, волосы, лицо.",
+  "edge_case": "Сохранение при повторном входе",
+  "status": "derived",
+  "evidence": "E116, E117"
+ },
+ {
+  "mechanic": "Свидетель",
+  "input_state": "Спасатель указал цель",
+  "action": "Найти человека на дорожке",
+  "result_state": "Видны руки и квитанция на имя A. Campbell",
+  "feedback": "У человека подняты руки. Штраф A. Campbell за энергетик на пляже — $75.",
+  "edge_case": "Была ли обязательна команда Hands Up",
+  "status": "derived",
+  "evidence": "E125, E126"
+ },
+ {
+  "mechanic": "Установление личности",
+  "input_state": "Человек в жилете поднял руки",
+  "action": "Сверить CLEAR с именем",
+  "result_state": "В итогах дела другое имя",
+  "feedback": "Рапорт 261201-0429. Задержан Kevin Wilson, двое свидетелей отпущены, +325 XP.",
+  "edge_case": "Последствия задержания невиновного",
+  "status": "derived",
+  "evidence": "E136, E139"
+ },
+ {
+  "mechanic": "Снаряжение",
+  "input_state": "Открыт Duty Gear",
+  "action": "Просмотреть вкладки",
+  "result_state": "У одного предмета нужен ранг, у другого пропуск",
+  "feedback": "Вкладка SWAT. На витрине S.W.A.T. Pass за 999 со значком Robux.",
+  "edge_case": "Реальная выдача после достижения ранга",
+  "status": "derived",
+  "evidence": "E148, E149"
+ },
+ {
+  "mechanic": "Наручники",
+  "input_state": "Игрок преследует фигуру с жёлтым устройством",
+  "action": "Приблизиться к лежащему",
+  "result_state": "В кадре раскрытые наручники",
+  "feedback": "В руке раскрытые наручники над лежащим человеком.",
+  "edge_case": "Роль разряда и дистанция взаимодействия",
+  "status": "derived",
+  "evidence": "E152, E153"
+ },
+ {
+  "mechanic": "Фургон",
+  "input_state": "Второй вызов к банку",
+  "action": "Двигаться за белым фургоном",
+  "result_state": "У открытой двери доступны действия с человеком",
+  "feedback": "У открытой двери фургона видны другой офицер, человек с поднятыми руками и Arrest.",
+  "edge_case": "Как меняется сценарий, если фургон уедет",
+  "status": "derived",
+  "evidence": "E158, E159"
+ },
+ {
+  "mechanic": "Перенос картины",
+  "input_state": "Вещь у человека на дороге",
+  "action": "Выбрать Pick Up",
+  "result_state": "Рама видна перед игроком, метка ведёт к банку",
+  "feedback": "Картина заслоняет нижнюю часть входа в банк. Над ней остаётся метка Return Money Here.",
+  "edge_case": "Сдача и повторное начисление",
+  "status": "derived",
+  "evidence": "E163, E166"
+ },
+ {
+  "mechanic": "Закрытие и конвой",
+  "input_state": "На экране рапорт о банке",
+  "action": "Доехать к гаражу",
+  "result_state": "Предложение вывести N. Harris всё ещё есть",
+  "feedback": "У двери машины рядом с Booking видны N. Harris и E Take Out.",
+  "edge_case": "Что остаётся после ухода из игры",
+  "status": "derived",
+  "evidence": "E172, E177"
+ }
+]

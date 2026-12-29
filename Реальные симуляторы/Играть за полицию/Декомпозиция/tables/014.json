@@ -1,0 +1,62 @@
+[
+ {
+  "event": "Вызов",
+  "category": "Мир",
+  "observed_trigger": "Другой экипаж запросил помощь",
+  "effect": "Маршрут и On Scene",
+  "reward": "",
+  "limits": "Что произойдёт при отказе",
+  "status": "derived",
+  "evidence": "E007, E010"
+ },
+ {
+  "event": "Работа EMS",
+  "category": "Мир",
+  "observed_trigger": "Медик у машины",
+  "effect": "Бригада отъезжает",
+  "reward": "",
+  "limits": "Исход при более раннем вызове",
+  "status": "derived",
+  "evidence": "E078, E082"
+ },
+ {
+  "event": "Повышение",
+  "category": "Личное",
+  "observed_trigger": "На панели было 475 XP",
+  "effect": "При 500 XP доступен Charger Classic",
+  "reward": "Charger Classic",
+  "limits": "Как и когда его выдают",
+  "status": "derived",
+  "evidence": "E109, E112"
+ },
+ {
+  "event": "Установление личности",
+  "category": "Личное",
+  "observed_trigger": "Человек в жилете поднял руки",
+  "effect": "В итогах дела другое имя",
+  "reward": "325 XP в рапорте",
+  "limits": "Последствия задержания невиновного",
+  "status": "derived",
+  "evidence": "E136, E139"
+ },
+ {
+  "event": "Закрытие и конвой",
+  "category": "Личное",
+  "observed_trigger": "На экране рапорт о банке",
+  "effect": "Предложение вывести N. Harris всё ещё есть",
+  "reward": "250 XP в рапорте",
+  "limits": "Что остаётся после ухода из игры",
+  "status": "derived",
+  "evidence": "E172, E177"
+ },
+ {
+  "event": "Передача человека",
+  "category": "Другой игрок",
+  "observed_trigger": "Уведомление Prisoner…",
+  "effect": "Accept",
+  "reward": "",
+  "limits": "Активность человека или бота не доказана",
+  "status": "unknown",
+  "evidence": "E168, E173"
+ }
+]
