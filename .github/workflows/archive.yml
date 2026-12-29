@@ -1,0 +1,55 @@
+name: Обновление архива
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: archive-main
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Получить свежую main без видео и аудио
+        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          ref: main
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !*.mp4
+            !*.webm
+            !*.mov
+            !*.mp3
+            !*.wav
+            !*.ogg
+            !*.png
+            !*.jpg
+            !*.webp
+            !*.zip
+            !*.js
+      - name: Проверить импорт, теги и защиту исходников
+        run: python3 -I tools/test_archive.py
+      - name: Обновить карту и проверить ссылки
+        run: |
+          python3 -I tools/archive.py build
+          python3 -I tools/archive.py check
+      - name: Сохранить только изменения в Архив
+        run: |
+          git add -A -- Архив/
+          if git diff --cached --quiet; then
+            echo 'Карта уже актуальна.' >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Обновить карту игр, теги и связи'
+          git push origin HEAD:refs/heads/main
+          head -n 4 Архив/README.md >> "$GITHUB_STEP_SUMMARY"

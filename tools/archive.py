@@ -8,6 +8,9 @@ import unicodedata
 from collections import defaultdict
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from discover import discover, suggest
+
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'Архив'
@@ -49,15 +52,16 @@ def link(label, target, page):
 
 def load():
     games, cards, tags = {}, {}, defaultdict(list)
-    files = sorted(ROOT.glob('*/*/game.json'))
-    for f in files:
-        g = read(f)
+    for folder, g in discover(ROOT):
+        f = folder / 'game.json'
         gid = g['id']
         check(re.fullmatch('[a-z0-9]+(?:-[a-z0-9]+)*', gid) and gid not in games, f'Дубликат или ошибка ID {gid}')
         check(f.resolve().is_relative_to(ROOT), f'Внешний путь {f}')
         for k in ['title', 'concept', 'loop', 'meta', 'source']:
             check(isinstance(g[k], str) and g[k].strip(), f'{gid} · заполните {k}')
-        g['home'] = local(f.parent, 'README.md')
+        g.pop('interactive', None)
+        g.pop('key', None)
+        g['home'] = local(folder, 'README.md' if (folder/'README.md').is_file() else g['report'])
         g['report'] = local(f.parent, g['report'])
         g['page'] = f'Архив/Игры/{gid}.md'
         g['section'] = f.parent.parent.name
@@ -72,6 +76,7 @@ def load():
             for k in ['title', 'action', 'result', 'time']:
                 check(isinstance(c[k], str) and c[k].strip(), f'{cid} · заполните {k}')
             c['card'] = local(f.parent, c['card'])
+            c.pop('replay', None)
             replay = (ROOT / c['card']).with_name('index.html')
             if replay.is_file():
                 c['replay'] = local(f.parent, replay.relative_to(f.parent).as_posix())
@@ -92,6 +97,7 @@ def load():
         check(len(pair) == 2 and pair <= cards.keys() and pair not in seen and
               e['title'].strip() and e['idea'].strip(), f'Проверьте связь {e}')
         seen.add(pair)
+    edges.extend(suggest(cards, tags, seen))
     return games, cards, tags, edges
 
 
@@ -118,7 +124,9 @@ def outputs(games, cards, tags, edges):
     def bridge(e, page):
         return f"### {e['title']}\n\n{ref(e['a'], page)} ↔ {ref(e['b'], page)}\n\n{e['idea']}\n"
 
-    intro = ['# Карта архива', '', f"Игр — {len(games)} · Механик — {len(cards)} · Связей — {len(edges)}",
+    manual = [e for e in edges if e.get('kind') != 'auto']
+    auto = [e for e in edges if e.get('kind') == 'auto']
+    intro = ['# Карта архива', '', f"Игр — {len(games)} · Механик — {len(cards)} · Авторских связей — {len(manual)} · Автоподсказок — {len(auto)}",
              '', '[Связи между механиками](Связи.md) · [Поиск на компьютере](Поиск.html) · [Как пополнять](../GUIDE.md) · [Данные](index.json)', '']
     for section in sorted({g['section'] for g in games.values()}):
         intro += ['## ' + section, '']
@@ -131,7 +139,9 @@ def outputs(games, cards, tags, edges):
     note(home, intro)
     note(joins, ['# Связи между механиками', '', '[Карта архива](README.md)', '',
                  'Здесь собраны идеи переноса. По ссылкам с обеих сторон можно проверить исходные эпизоды.', '']
-                 + [bridge(e, joins) for e in edges])
+                 + [bridge(e, joins) for e in manual]
+                 + ['## Автоматические совпадения', '', 'Проверьте сходство по исходным карточкам. Подсказки пересчитываются при обновлении.', '']
+                 + [bridge(e, joins) for e in auto])
     for gid, g in games.items():
         p = g['page']
         text = ['# ' + g['title'], '', '[Карта архива](../README.md) · ' +
@@ -141,9 +151,10 @@ def outputs(games, cards, tags, edges):
         for axis, title in AXES.items():
             if axis != 'tags':
                 text += [f"**{title}** · " + ' · '.join(badge(axis,t,p) for t in g[axis]), '']
-        matches = [bridge(e,p) for e in edges if any(e[k].startswith(gid+':') for k in ('a','b'))]
-        if matches:
-            text += ['## Что можно перенести', ''] + matches
+        for heading, group_edges in [('Что можно перенести', manual), ('Похожие механики по тегам', auto)]:
+            matches = [bridge(e,p) for e in group_edges if any(e[k].startswith(gid+':') for k in ('a','b'))]
+            if matches:
+                text += ['## ' + heading, ''] + matches
         for group in dict.fromkeys(c.get('group','Действия') for c in g['mechanics']):
             text += ['## ' + group, '']
             for c in g['mechanics']:
@@ -168,8 +179,20 @@ def outputs(games, cards, tags, edges):
 
 
 def build(check_only=False):
+    check(not OUT.is_symlink() and not any(p.is_symlink() for p in OUT.rglob('*')), 'Ссылка внутри Архив')
     data = load()
     files = outputs(*data)
+    previous = OUT / 'index.json'
+    if previous.is_file():
+        old = read(previous)
+        for g in old['games']:
+            check(g['id'] in data[0], 'Пропала игра ' + g['id'] + '. Проверьте полноту загрузки.')
+            for c in g['mechanics']:
+                check(c['key'] in data[1], 'Пропала механика ' + c['key'] + '. Проверьте исходники.')
+        pairs = {frozenset((e['a'], e['b'])) for e in data[3] if e.get('kind') != 'auto'}
+        for e in old['links']:
+            if e.get('kind') != 'auto':
+                check(frozenset((e['a'], e['b'])) in pairs, 'Пропала авторская связь ' + e['title'])
     dirty = []
     for rel, text in files.items():
         path = ROOT / rel
