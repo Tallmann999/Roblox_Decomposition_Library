@@ -1,0 +1,9 @@
+﻿location,connects_to,landmark,access,object_role,status,evidence,frame,source
+Спальня,Верхний этаж,Белая корзина у двери,Письмо,Разгрузка и ориентир,observed,E015,F000270000,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=270s
+Верхний этаж,Нижний этаж,Сундук за дверью,После этапа «Спальня»,Разгрузка и ориентир,observed,E027,F000520000,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=520s
+Нижний этаж,Гараж,Зелёный бак под окном,После этапа «Верхний этаж»,Разгрузка и ориентир,observed,E035,F000690000,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=690s
+Гараж,Задний двор,Контейнер у машины,После этапа «Нижний этаж»,Разгрузка и ориентир,observed,E040,F000765000,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=765s
+Задний двор,Передний двор,Бак рядом с гирляндой,После этапа «Гараж»,Разгрузка и ориентир,observed,E052,F001050000,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1050s
+Передний двор,Улица,Синий контейнер,После этапа «Задний двор»,Разгрузка и ориентир,observed,E060,F001200000,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1200s
+Улица,Парк,Синий мусоровоз,После этапа «Передний двор»,Разгрузка и ориентир,observed,E065,F001320000,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1320s
+Парк,Сводка,Горки и лавочки,После этапа «Улица»,Поиск остатков,observed,E069,,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1519s

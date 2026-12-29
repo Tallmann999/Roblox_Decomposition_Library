@@ -1,0 +1,92 @@
+﻿id,start,end,frame,kind,statement,source
+E001,00:00:45.000,00:00:45.000,F000045000,screen,Письмо от мамы. Появляется вид из спальни и задание.,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=45s
+E002,00:01:05.000,00:01:05.000,F000065000,screen,Первые десять шаров. Счётчик Grab 10 balls начинается с 0/10.,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=65s
+E003,00:01:30.000,00:01:30.000,F000090000,screen,"Помощь на чужой карте. Helping, Leave и H у второго игрока.",https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=90s
+E004,00:02:15.000,00:02:15.000,F000135000,screen,"Ручной подбор. Выделяется гранёный контур, предмет исчезает.",https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=135s
+E005,00:02:20.000,00:02:20.000,F000140000,screen,"Маркер первой сдачи. Стрелка над Sell here, задача Throw the balls in the basket.",https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=140s
+E006,00:02:35.000,00:02:35.000,F000155000,screen,Предел рук. Красный FULL и просьба нажать на корзину.,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=155s
+E007,00:02:40.000,00:02:40.000,F000160000,screen,"Продажа в корзину. Шары летят внутрь, всплывают купюры и +$3,10.",https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=160s
+E008,00:02:45.000,00:02:45.000,F000165000,screen,"Два баланса помощника. Одновременно видны $6,40 и +$1,60.",https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=165s
+E009,00:02:55.000,00:02:55.000,F000175000,screen,"Подсветка улучшений. Затемнение оставляет светлой строку Bag, далее карточку захвата.",https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=175s
+E010,00:03:00.000,00:03:00.000,F000180000,screen,Быстрые слоты. Нижняя черта отмечает активный инструмент.,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=180s
+E011,00:03:10.000,00:03:10.000,F000190000,screen,"Захват Grabber Claw. В кадре жёлтые клещи, в дневнике характеристика 4 за раз.",https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=190s
+E012,00:03:40.000,00:03:40.000,F000220000,screen,"Покупка вместимости. Следующая ячейка подсвечена, остальные под замком.",https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=220s
+E013,00:03:55.000,00:03:55.000,F000235000,screen,"Рост тары. Рука сменяется ведром, позже рюкзаком и тележкой.",https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=235s
+E014,00:04:10.000,00:04:10.000,F000250000,screen,Широкий совок. У второго игрока появляется жёлтое полотно.,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=250s
+E015,00:04:30.000,00:04:30.000,F000270000,screen,"Завершение спальни. Медаль, +$16,80 и подпись о партнёре.",https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=270s
+E016,00:04:30.000,00:04:30.000,F000270000,screen,Ролик за удвоение. Указано 2× денег на 5 минут.,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=270s
+E017,00:04:55.000,00:04:55.000,F000295000,screen,"Новый тариф на этаже. За дверью у сундука указано $0,77 за шар.",https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=295s
+E018,00:05:50.000,00:05:50.000,F000350000,screen,Сравнение с NEXT. Справа Ball Rake на 36 за $250.,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=350s
+E019,00:05:55.000,00:05:55.000,F000355000,screen,Смена единицы мощности. Mini Vacuum за $900 подписан 280 в секунду.,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=355s
+E020,00:06:10.000,00:06:10.000,F000370000,screen,"Разгрузка в сундук. Крышка поднята, цветные шары летят в проём.",https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=370s
+E021,00:06:35.000,00:06:35.000,F000395000,screen,Покупка у предмета. Рядом с предметом появляется $250.,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=395s
+E022,00:06:40.000,00:06:40.000,F000400000,screen,"Приглашение друзей. Появляются E, портрет и два плюса, сбоку H и 2×.",https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=400s
+E023,00:06:50.000,00:06:50.000,F000410000,screen,"Мини-пылесос. К 06:55 в руке появляется цилиндр, открывается пол.",https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=410s
+E024,00:07:05.000,00:07:05.000,F000425000,screen,"Увеличение рюкзака. У помощника уже 120/330, позже у хозяйки 330/330.",https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=425s
+E025,00:08:05.000,00:08:05.000,F000485000,screen,"Скорость перемещения. 13 стоит $23, рядом отдельная кнопка +50%.",https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=485s
+E026,00:08:10.000,00:08:10.000,F000490000,screen,"Усиление захвата. ×1,3 предложено за $88.",https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=490s
+E027,00:08:40.000,00:08:40.000,F000520000,screen,"Общая цель нескольких комнат. Появляется +$409,90 и медаль за этаж.",https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=520s
+E028,00:08:50.000,00:08:50.000,F000530000,screen,Барьер на лестнице. Сообщение The stair gate is open.,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=530s
+E029,00:10:00.000,00:10:00.000,F000600000,screen,"Редкий теннисный мяч. Появляются НОВОЕ, изображение мяча и редкость.",https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=600s
+E030,00:10:00.000,00:10:00.000,F000600000,screen,"Бак на колёсах. Поднимается крышка и всплывает +$325,90.",https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=600s
+E031,00:10:00.000,00:10:00.000,F000600000,screen,Бесплатный подарок. Видны значок подарка и FREE 16:04 в другом углу.,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=600s
+E032,00:10:05.000,00:10:05.000,F000605000,screen,Турбопылесос. К 10:45 дневник показывает 340 шаров/с.,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=605s
+E033,00:10:45.000,00:10:45.000,F000645000,screen,"Дальность захвата. +1 стоит $45, к 15:45 видны +2 и предложение +3 за $500.",https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=645s
+E034,00:10:55.000,00:10:55.000,F000655000,screen,"Бесконечная сумка. В кадре помощника цена 19, у хозяйки встречается 14.",https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=655s
+E035,00:11:30.000,00:11:30.000,F000690000,screen,"Нижний этаж и гараж. Медаль, +$1 700 и Garage.",https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=690s
+E036,00:11:40.000,00:11:40.000,F000700000,screen,Дорожка до выхода. Цепочка жёлтых точек ведёт через гостиную.,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=700s
+E037,00:12:05.000,00:12:05.000,F000725000,screen,"Расчистка вокруг машины. Открываются кузов, пол и предмет на коврике.",https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=725s
+E038,00:12:22.500,00:12:22.500,F000742500,screen,"Неполная партия. Контейнер открыт, видны +$298,60 и купюры.",https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=742s
+E039,00:12:22.500,00:12:22.500,F000742500,screen,"Стартовый комплект. Цена 14 со значком Robux, +$12,4K, 3× на 30 минут и 2× на 15 минут.",https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=742s
+E040,00:12:45.000,00:12:45.000,F000765000,screen,"Выход на задний двор. Медаль и +$1 364, в 12:55 сообщение об открытии задней двери.",https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=765s
+E041,00:12:55.000,00:12:55.000,F000775000,screen,Управление питомцем. У кота возникает F Manage.,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=775s
+E042,00:13:15.000,00:13:15.000,F000795000,screen,"Состав команды питомцев. Отметка In team, ещё два плюса, 1/13 met.",https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=795s
+E043,00:13:15.000,00:13:15.000,F000795000,screen,"Прыжок на кучу. Текст описывает прыжки, в 16:43 автор говорит о помощи.",https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=795s
+E044,00:13:30.000,00:13:30.000,F000810000,screen,Переключение курсора. Подсказки use the mouse и look around меняются местами.,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=810s
+E045,00:13:55.000,00:13:55.000,F000835000,screen,"Уличная точка продажи. Над ориентиром указано $3,60 за шар.",https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=835s
+E046,00:13:55.000,00:13:55.000,F000835000,screen,"Витрина ускорителей. Читаются Auto Sell, бесконечная сумка, Комета и отдельные цены.",https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=835s
+E047,00:14:45.000,00:14:45.000,F000885000,screen,"Возврат потерянной вещи. Записка от Mom с рисунком и +$171,70.",https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=885s
+E048,00:15:10.000,00:15:10.000,F000910000,screen,Уборка чаши бассейна. В 16:25 становятся видны синие ступени и отдельные группы.,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=910s
+E049,00:15:30.000,00:15:30.000,F000930000,screen,"Подсказка по типу тары. В 15:10 упомянут recycle bin, в 15:30 dumpster.",https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=930s
+E050,00:15:45.000,00:15:45.000,F000945000,screen,Оценка времени накопления. Рядом с $40 000 указано 1:26 и 0:43 при 2×.,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=945s
+E051,00:16:40.000,00:16:40.000,F001000000,screen,"Проверка за сараем. Становятся видны шары, скрытые за постройкой.",https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1000s
+E052,00:17:30.000,00:17:30.000,F001050000,screen,"Общая сдача двора. Плашка Backyard и +$16 555, у помощника свой экран.",https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1050s
+E053,00:18:13.500,00:18:13.500,F001093500,screen,"Разгрузка перед домом. Шары летят над стенкой, ставка $4,66 за шар.",https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1093s
+E054,00:18:25.000,00:18:25.000,F001105000,screen,"Рост питомца. Уже два деления, ×1,3 и цена следующего шага $10 800.",https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1105s
+E055,00:18:30.000,00:18:30.000,F001110000,screen,Доступность по балансу. На том же уровне цена становится зелёной.,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1110s
+E056,00:18:40.000,00:18:40.000,F001120000,screen,"Находка напарника. В сообщении указан нашедший filktop, текст от Mom и +$222,20.",https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1120s
+E057,00:19:06.500,00:19:06.500,F001146500,screen,Указатель оставшихся шаров. Появляется Some balls are left over here.,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1146s
+E058,00:19:07.500,00:19:07.500,F001147500,screen,Покупка через нижнюю панель. Появляется новая модель и баланс $102 606.,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1147s
+E059,00:19:30.000,00:19:30.000,F001170000,screen,"Возврат за Mega Vacuum. На стойке $40 000, к 19:40 в руках фиолетовая модель.",https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1170s
+E060,00:20:00.000,00:20:00.000,F001200000,screen,"Открытие улицы. +$25 082 и The Street, к 20:15 открыты ворота.",https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1200s
+E061,00:20:05.000,00:20:05.000,F001205000,screen,Обратная связь авторам. После финала похожая кнопка есть в сводке.,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1205s
+E062,00:20:30.000,00:20:30.000,F001230000,screen,"Предпросмотр Black Hole. На слоте замок и $400K, в 12:00 на стенде $400 000.",https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1230s
+E063,00:20:41.500,00:20:41.500,F001241500,screen,"Мусоровоз как приёмник. Внутри видны шары, тариф $10,20 за штуку.",https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1241s
+E064,00:21:13.500,00:21:13.500,F001273500,screen,Проверка полной продажи. Всплывает +$27 023.,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1273s
+E065,00:22:00.000,00:22:00.000,F001320000,screen,Переход в парк. У помощника +$60 и Unlocked The Park.,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1320s
+E066,00:22:20.000,00:22:20.000,F001340000,screen,"Поиск дорожек в парке. К 23:59 видны лестницы, к 24:02 дорожка вдоль скамьи.",https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1340s
+E067,00:23:37.000,00:23:37.000,,inference,По журналу плеера B67. Семейная фотография. Плашка о фотографии бабушки с именем помощника. https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1417s,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1417s
+E068,00:24:47.000,00:24:47.000,,inference,"По журналу плеера B68. Последний инструмент. Black Hole, 600 шаров/с и сообщение о наличии всех местных инструментов. https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1487s",https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1487s
+E069,00:25:19.000,00:25:19.000,,inference,"По журналу плеера B69. Полная уборка карты. Everything is clean 100%, +$144 018 и поздравление. https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1519s",https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1519s
+E070,00:25:22.000,00:25:22.000,,inference,По журналу плеера B70. Пролёт по результату. Камера показывает пустой интерьер и улицу с высоты. https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1522s,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1522s
+E071,00:25:32.000,00:25:32.000,,inference,"По журналу плеера B71. Досбор после победы. Редкие шары 3/10, потерянные вещи 7/8. https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1532s",https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1532s
+E072,00:25:32.000,00:25:32.000,,inference,"По журналу плеера B72. Время команды и рекорд. Сводка показывает 33:41, соседняя строка 6:53, есть отметка о таблице друзей. https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1532s",https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1532s
+E073,00:25:32.000,00:25:32.000,,inference,По журналу плеера B73. Следующая карта BloxMart. На центральной карточке пометка NEW и название BloxMart. https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1532s,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1532s
+E074,00:25:36.000,00:25:36.000,,inference,"По журналу плеера B74. Бонус и ожидание хозяина. +$60 для собственного дома, ожидание RobloxQueen, продолжить исследование или вернуться. https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1536s",https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1536s
+E174,00:02:16.000,00:02:16.000,F000136000,screen,У шкафа собраны 6 из 30,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=136s
+E175,00:12:21.500,00:12:21.500,F000741500,screen,В мешке 256/580,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=741s
+E176,00:12:23.500,00:12:23.500,F000743500,screen,Новая партия 34/580,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=743s
+E177,00:21:12.500,00:21:12.500,F001272500,screen,Мусоровоз подсвечен жёлтым,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1272s
+E178,00:19:05.000,00:19:05.000,F001145000,screen,Баланс $142 603,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1145s
+E179,00:02:57.000,00:02:57.000,F000177000,screen,Теперь выделены клещи за $4,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=177s
+E081,00:02:28.000,00:02:40.000,,voice,"Автосубтитры 02:28–02:40. Неясно, куда деть содержимое инвентаря. E006. В 02:35 видны стрелка и текст о корзине",https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=148s
+E082,00:05:37.000,00:05:51.000,,voice,"Автосубтитры 05:37–05:51. Один игрок ограничен 30, второй называет 170. E024. Разные перспективы. В 05:50 и 06:40 видны оба предела",https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=337s
+E083,00:10:56.000,00:11:02.000,,voice,Автосубтитры 10:56–11:02. Названа цена 19 Robux за снятие лимита. E034. На другом экране встречается 14,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=656s
+E084,00:13:03.000,00:13:18.000,,voice,"Автосубтитры 13:03–13:18. Сначала предполагают покупку кота за 2700, затем уточняют, что он уже в команде. E042. В Pets галочка In team. Речь идёт об улучшении",https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=783s
+E085,00:19:02.000,00:19:36.000,,voice,"Автосубтитры 19:02–19:36. В субтитрах 40 и 50, затем 40 тысяч. E059. E059 и E050 указывают $40 000 за Mega",https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1142s
+E086,00:24:22.000,00:24:38.000,,voice,"Автосубтитры 24:22–24:38. Участник говорит, что взял пушку через инвентарь. E068. В плеере позже виден Black Hole",https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1462s
+E087,00:25:16.000,00:25:22.000,,voice,"Автосубтитры 25:16–25:22. Ведущие обсуждают два последних шара и завершение. E069. Плеер подтверждает 100%, точное число остатков не считывается",https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1516s
+E091,00:02:35.000,00:02:40.000,,calculation,"E006, E007. 30 × $0,10 = $3,00 против +$3,10. Разница $0,10.",https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=155s
+E092,00:19:05.000,00:19:30.000,,calculation,E058 и E059. $142 603 − $102 606 = $39 997. На $3 меньше ценника.,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1145s
+E093,00:21:12.500,00:21:13.500,,calculation,"E063 и E064. 2650 × $10,20 = $27 030 против +$27 023 при округлённом HUD.",https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1272s
+E094,00:25:19.000,00:25:32.000,,inference,E069 и E071. Основная победа совместима с отсутствием семи редких шаров и одной вещи.,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1519s

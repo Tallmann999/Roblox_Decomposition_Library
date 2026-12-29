@@ -1,0 +1,27 @@
+﻿metric,value,unit,condition,note,status,evidence,frame,source
+Захват,4,шаров/действие,Предложение за $4,"Интерфейс, без замера",observed,E011,F000190000,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=190s
+Совок,24,шаров/действие,Предложение за $20,"Интерфейс, без замера",observed,E014,F000250000,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=250s
+Грабли,36,шаров/действие,Предложение за $250,"Интерфейс, без замера",observed,E018,F000350000,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=350s
+Mini Vacuum,280,шаров/с,Предложение за $900,"Интерфейс, без замера",observed,E019,F000355000,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=355s
+Turbo Vacuum,340,шаров/с,Предложение за $6000,"Интерфейс, без замера",observed,E032,F000605000,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=605s
+Mega Vacuum,440,шаров/с,Предложение за $40000,"Интерфейс, без замера",observed,E050,F000945000,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=945s
+Black Hole,600,шаров/с · E068,Предложение за $400000,"Интерфейс, без замера",observed,E062,F001230000,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1230s
+Bag,120,шаров,Предложение за $18,"Интерфейс, без замера",observed,E012,F000220000,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=220s
+Speed,13,ступень,Предложение за $23,"Интерфейс, без замера",observed,E025,F000485000,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=485s
+Reach,+1,ступень,Предложение за $45,"Интерфейс, без замера",observed,E033,F000645000,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=645s
+Power,"×1,3",множитель,Предложение за $88,"Интерфейс, без замера",observed,E026,F000490000,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=490s
+Bag,1975,шаров,Предложение за $63000,"Интерфейс, без замера",observed,E055,F001110000,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1110s
+Питомец,"после ×1,3",следующая ступень,Предложение за $10800,"Интерфейс, без замера",observed,E054,F001105000,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1105s
+Тариф,"0,10",$/шар,Спальня,Видимая ставка,observed,E007,F000160000,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=160s
+Тариф,"0,77",$/шар,Этаж,Видимая ставка,observed,E017,F000295000,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=295s
+Тариф,"3,60",$/шар,Задний двор,Видимая ставка,observed,E045,F000835000,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=835s
+Тариф,"4,66",$/шар,Передний двор,Видимая ставка,observed,E053,F001093500,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1093s
+Тариф,"10,20",$/шар,Улица,Видимая ставка,observed,E063,F001241500,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1241s
+Экран завершения,"16,80",$,Спальня,Всплытие в кадре,observed,E015,F000270000,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=270s
+Экран завершения,"409,90",$,Верхний этаж,Всплытие в кадре,observed,E027,F000520000,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=520s
+Экран завершения,1 700,$,Нижний этаж,Всплытие в кадре,observed,E035,F000690000,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=690s
+Экран завершения,1 364,$,Гараж,Всплытие в кадре,observed,E040,F000765000,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=765s
+Экран завершения,16 555,$,Задний двор,Всплытие в кадре,observed,E052,F001050000,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1050s
+Экран завершения,25 082,$,Передний двор,Всплытие в кадре,observed,E060,F001200000,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1200s
+Экран завершения,60,$,Улица,Ракурс помощника,observed,E065,F001320000,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1320s
+Экран завершения,144 018,$,Парк,Всплытие в кадре,observed,E069,,https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1519s
