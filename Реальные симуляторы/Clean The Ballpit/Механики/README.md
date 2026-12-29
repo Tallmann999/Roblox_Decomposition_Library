@@ -1,163 +1,101 @@
 # Clean The Ballpit! · The House
 
-[Ролик](https://www.youtube.com/watch?v=IEa6jYaDRPQ) · [Поиск и повторы](index.html) · [Реестр и соответствие звуков](catalog.csv)
+[Ролик](https://www.youtube.com/watch?v=IEa6jYaDRPQ) · [Плеер и поиск](index.html) · [Реестр](catalog.csv)
 
-Откройте index.html локально вместе с папками. Время ведёт к оригиналу. Повторы — авторские схемы, звук действия синтезирован, миниатюра создана в Sound.
+Нажмите на время или превью, чтобы открыть оригинал на YouTube. Включите звук в плеере. В таблице указана граница просмотра, на YouTube ролик продолжится. В [локальном каталоге](index.html) можно один раз выбрать полную запись со звуком и повторять отрывки с автоматической остановкой.
 
-Проверены 27 минутных интервалов с разной полнотой. До 22:37 — локальные кадры 1280×720 с шагом 5 с и дополнительными точками. Далее — выборочные наблюдения в плеере до 25:36 с приблизительными отметками и автосубтитры до прощания. Аудиодорожка не анализировалась.
+У 74 из 74 карточек есть анимированное превью из записи без аудио. Общий звук записи доступен в исходном ролике. Реплики авторов и игровые эффекты не разделены. Аудиодорожка ролика в репозиторий не входит.
 
 ## Первый сбор
 
-- [01 · Письмо от мамы](01%20%D0%9F%D0%B8%D1%81%D1%8C%D0%BC%D0%BE%20%D0%BE%D1%82%20%D0%BC%D0%B0%D0%BC%D1%8B/card.md) · [00:45](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=45s) · [Повтор](01%20%D0%9F%D0%B8%D1%81%D1%8C%D0%BC%D0%BE%20%D0%BE%D1%82%20%D0%BC%D0%B0%D0%BC%D1%8B/index.html)
-
-- [02 · Первые десять шаров](02%20%D0%9F%D0%B5%D1%80%D0%B2%D1%8B%D0%B5%20%D0%B4%D0%B5%D1%81%D1%8F%D1%82%D1%8C%20%D1%88%D0%B0%D1%80%D0%BE%D0%B2/card.md) · [01:05](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=65s) · [Повтор](02%20%D0%9F%D0%B5%D1%80%D0%B2%D1%8B%D0%B5%20%D0%B4%D0%B5%D1%81%D1%8F%D1%82%D1%8C%20%D1%88%D0%B0%D1%80%D0%BE%D0%B2/index.html)
-
-- [03 · Помощь на чужой карте](03%20%D0%9F%D0%BE%D0%BC%D0%BE%D1%89%D1%8C%20%D0%BD%D0%B0%20%D1%87%D1%83%D0%B6%D0%BE%D0%B9%20%D0%BA%D0%B0%D1%80%D1%82%D0%B5/card.md) · [01:30](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=90s) · [Повтор](03%20%D0%9F%D0%BE%D0%BC%D0%BE%D1%89%D1%8C%20%D0%BD%D0%B0%20%D1%87%D1%83%D0%B6%D0%BE%D0%B9%20%D0%BA%D0%B0%D1%80%D1%82%D0%B5/index.html)
-
-- [04 · Ручной подбор](04%20%D0%A0%D1%83%D1%87%D0%BD%D0%BE%D0%B9%20%D0%BF%D0%BE%D0%B4%D0%B1%D0%BE%D1%80/card.md) · [02:15](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=135s) · [Повтор](04%20%D0%A0%D1%83%D1%87%D0%BD%D0%BE%D0%B9%20%D0%BF%D0%BE%D0%B4%D0%B1%D0%BE%D1%80/index.html)
-
-- [05 · Маркер первой сдачи](05%20%D0%9C%D0%B0%D1%80%D0%BA%D0%B5%D1%80%20%D0%BF%D0%B5%D1%80%D0%B2%D0%BE%D0%B9%20%D1%81%D0%B4%D0%B0%D1%87%D0%B8/card.md) · [02:20](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=140s) · [Повтор](05%20%D0%9C%D0%B0%D1%80%D0%BA%D0%B5%D1%80%20%D0%BF%D0%B5%D1%80%D0%B2%D0%BE%D0%B9%20%D1%81%D0%B4%D0%B0%D1%87%D0%B8/index.html)
-
-- [06 · Предел рук](06%20%D0%9F%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%20%D1%80%D1%83%D0%BA/card.md) · [02:35](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=155s) · [Повтор](06%20%D0%9F%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%20%D1%80%D1%83%D0%BA/index.html)
-
-- [07 · Продажа в корзину](07%20%D0%9F%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B0%20%D0%B2%20%D0%BA%D0%BE%D1%80%D0%B7%D0%B8%D0%BD%D1%83/card.md) · [02:40](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=160s) · [Повтор](07%20%D0%9F%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B0%20%D0%B2%20%D0%BA%D0%BE%D1%80%D0%B7%D0%B8%D0%BD%D1%83/index.html)
-
-- [08 · Два баланса помощника](08%20%D0%94%D0%B2%D0%B0%20%D0%B1%D0%B0%D0%BB%D0%B0%D0%BD%D1%81%D0%B0%20%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%BD%D0%B8%D0%BA%D0%B0/card.md) · [02:45](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=165s) · [Повтор](08%20%D0%94%D0%B2%D0%B0%20%D0%B1%D0%B0%D0%BB%D0%B0%D0%BD%D1%81%D0%B0%20%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%BD%D0%B8%D0%BA%D0%B0/index.html)
-
-- [09 · Подсветка улучшений](09%20%D0%9F%D0%BE%D0%B4%D1%81%D0%B2%D0%B5%D1%82%D0%BA%D0%B0%20%D1%83%D0%BB%D1%83%D1%87%D1%88%D0%B5%D0%BD%D0%B8%D0%B9/card.md) · [02:55](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=175s) · [Повтор](09%20%D0%9F%D0%BE%D0%B4%D1%81%D0%B2%D0%B5%D1%82%D0%BA%D0%B0%20%D1%83%D0%BB%D1%83%D1%87%D1%88%D0%B5%D0%BD%D0%B8%D0%B9/index.html)
-
-- [10 · Быстрые слоты](10%20%D0%91%D1%8B%D1%81%D1%82%D1%80%D1%8B%D0%B5%20%D1%81%D0%BB%D0%BE%D1%82%D1%8B/card.md) · [03:00](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=180s) · [Повтор](10%20%D0%91%D1%8B%D1%81%D1%82%D1%80%D1%8B%D0%B5%20%D1%81%D0%BB%D0%BE%D1%82%D1%8B/index.html)
-
-- [11 · Захват Grabber Claw](11%20%D0%97%D0%B0%D1%85%D0%B2%D0%B0%D1%82%20Grabber%20Claw/card.md) · [03:10](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=190s) · [Повтор](11%20%D0%97%D0%B0%D1%85%D0%B2%D0%B0%D1%82%20Grabber%20Claw/index.html)
-
-- [12 · Покупка вместимости](12%20%D0%9F%D0%BE%D0%BA%D1%83%D0%BF%D0%BA%D0%B0%20%D0%B2%D0%BC%D0%B5%D1%81%D1%82%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D0%B8/card.md) · [03:40](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=220s) · [Повтор](12%20%D0%9F%D0%BE%D0%BA%D1%83%D0%BF%D0%BA%D0%B0%20%D0%B2%D0%BC%D0%B5%D1%81%D1%82%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D0%B8/index.html)
-
-- [13 · Рост тары](13%20%D0%A0%D0%BE%D1%81%D1%82%20%D1%82%D0%B0%D1%80%D1%8B/card.md) · [03:55](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=235s) · [Повтор](13%20%D0%A0%D0%BE%D1%81%D1%82%20%D1%82%D0%B0%D1%80%D1%8B/index.html)
-
-- [14 · Широкий совок](14%20%D0%A8%D0%B8%D1%80%D0%BE%D0%BA%D0%B8%D0%B9%20%D1%81%D0%BE%D0%B2%D0%BE%D0%BA/card.md) · [04:10](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=250s) · [Повтор](14%20%D0%A8%D0%B8%D1%80%D0%BE%D0%BA%D0%B8%D0%B9%20%D1%81%D0%BE%D0%B2%D0%BE%D0%BA/index.html)
-
-- [15 · Завершение спальни](15%20%D0%97%D0%B0%D0%B2%D0%B5%D1%80%D1%88%D0%B5%D0%BD%D0%B8%D0%B5%20%D1%81%D0%BF%D0%B0%D0%BB%D1%8C%D0%BD%D0%B8/card.md) · [04:30](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=270s) · [Повтор](15%20%D0%97%D0%B0%D0%B2%D0%B5%D1%80%D1%88%D0%B5%D0%BD%D0%B8%D0%B5%20%D1%81%D0%BF%D0%B0%D0%BB%D1%8C%D0%BD%D0%B8/index.html)
-
-- [16 · Ролик за удвоение](16%20%D0%A0%D0%BE%D0%BB%D0%B8%D0%BA%20%D0%B7%D0%B0%20%D1%83%D0%B4%D0%B2%D0%BE%D0%B5%D0%BD%D0%B8%D0%B5/card.md) · [04:30](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=270s) · [Повтор](16%20%D0%A0%D0%BE%D0%BB%D0%B8%D0%BA%20%D0%B7%D0%B0%20%D1%83%D0%B4%D0%B2%D0%BE%D0%B5%D0%BD%D0%B8%D0%B5/index.html)
+| Механика | Оригинал со звуком ↗ | Для сравнения ↗ |
+|---|---|---|
+| [01 · Письмо от мамы](01%20%D0%9F%D0%B8%D1%81%D1%8C%D0%BC%D0%BE%20%D0%BE%D1%82%20%D0%BC%D0%B0%D0%BC%D1%8B/card.md) | [00:42–00:49 · 7 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=42s) | [01:00–01:07 · 7 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=60s) |
+| [02 · Первые десять шаров](02%20%D0%9F%D0%B5%D1%80%D0%B2%D1%8B%D0%B5%20%D0%B4%D0%B5%D1%81%D1%8F%D1%82%D1%8C%20%D1%88%D0%B0%D1%80%D0%BE%D0%B2/card.md) | [01:02–01:09 · 7 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=62s) | [02:14–02:21 · 7 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=134s) |
+| [03 · Помощь на чужой карте](03%20%D0%9F%D0%BE%D0%BC%D0%BE%D1%89%D1%8C%20%D0%BD%D0%B0%20%D1%87%D1%83%D0%B6%D0%BE%D0%B9%20%D0%BA%D0%B0%D1%80%D1%82%D0%B5/card.md) | [01:27–01:34 · 7 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=87s) | — |
+| [04 · Ручной подбор](04%20%D0%A0%D1%83%D1%87%D0%BD%D0%BE%D0%B9%20%D0%BF%D0%BE%D0%B4%D0%B1%D0%BE%D1%80/card.md) | [02:13–02:18 · 5 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=133s) | — |
+| [05 · Маркер первой сдачи](05%20%D0%9C%D0%B0%D1%80%D0%BA%D0%B5%D1%80%20%D0%BF%D0%B5%D1%80%D0%B2%D0%BE%D0%B9%20%D1%81%D0%B4%D0%B0%D1%87%D0%B8/card.md) | [02:18–02:24 · 6 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=138s) | — |
+| [06 · Предел рук](06%20%D0%9F%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%20%D1%80%D1%83%D0%BA/card.md) | [02:32–02:38 · 6 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=152s) | — |
+| [07 · Продажа в корзину](07%20%D0%9F%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B0%20%D0%B2%20%D0%BA%D0%BE%D1%80%D0%B7%D0%B8%D0%BD%D1%83/card.md) | [02:35–02:42 · 7 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=155s) | — |
+| [08 · Два баланса помощника](08%20%D0%94%D0%B2%D0%B0%20%D0%B1%D0%B0%D0%BB%D0%B0%D0%BD%D1%81%D0%B0%20%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%BD%D0%B8%D0%BA%D0%B0/card.md) | [02:42–02:48 · 6 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=162s) | [25:32–25:39 · 7 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1532s) |
+| [09 · Подсветка улучшений](09%20%D0%9F%D0%BE%D0%B4%D1%81%D0%B2%D0%B5%D1%82%D0%BA%D0%B0%20%D1%83%D0%BB%D1%83%D1%87%D1%88%D0%B5%D0%BD%D0%B8%D0%B9/card.md) | [02:39–02:44 · 5 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=159s) | [02:53–02:59 · 6 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=173s) |
+| [10 · Быстрые слоты](10%20%D0%91%D1%8B%D1%81%D1%82%D1%80%D1%8B%D0%B5%20%D1%81%D0%BB%D0%BE%D1%82%D1%8B/card.md) | [02:58–03:04 · 6 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=178s) | [04:08–04:14 · 6 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=248s) |
+| [11 · Захват Grabber Claw](11%20%D0%97%D0%B0%D1%85%D0%B2%D0%B0%D1%82%20Grabber%20Claw/card.md) | [03:07–03:14 · 7 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=187s) | [03:38–03:42 · 4 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=218s) |
+| [12 · Покупка вместимости](12%20%D0%9F%D0%BE%D0%BA%D1%83%D0%BF%D0%BA%D0%B0%20%D0%B2%D0%BC%D0%B5%D1%81%D1%82%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D0%B8/card.md) | [03:37–03:44 · 7 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=217s) | [03:53–03:58 · 5 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=233s) |
+| [13 · Рост тары](13%20%D0%A0%D0%BE%D1%81%D1%82%20%D1%82%D0%B0%D1%80%D1%8B/card.md) | [03:52–03:58 · 6 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=232s) | [21:11–21:16 · 5 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1271s) |
+| [14 · Широкий совок](14%20%D0%A8%D0%B8%D1%80%D0%BE%D0%BA%D0%B8%D0%B9%20%D1%81%D0%BE%D0%B2%D0%BE%D0%BA/card.md) | [04:07–04:14 · 7 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=247s) | [05:48–05:53 · 5 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=348s) |
+| [15 · Завершение спальни](15%20%D0%97%D0%B0%D0%B2%D0%B5%D1%80%D1%88%D0%B5%D0%BD%D0%B8%D0%B5%20%D1%81%D0%BF%D0%B0%D0%BB%D1%8C%D0%BD%D0%B8/card.md) | [04:27–04:34 · 7 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=267s) | [04:52–04:58 · 6 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=292s) |
+| [16 · Ролик за удвоение](16%20%D0%A0%D0%BE%D0%BB%D0%B8%D0%BA%20%D0%B7%D0%B0%20%D1%83%D0%B4%D0%B2%D0%BE%D0%B5%D0%BD%D0%B8%D0%B5/card.md) | [04:29–04:34 · 5 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=269s) | [08:38–08:44 · 6 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=518s) |
 
 ## Выбор оборудования
 
-- [17 · Новый тариф на этаже](17%20%D0%9D%D0%BE%D0%B2%D1%8B%D0%B9%20%D1%82%D0%B0%D1%80%D0%B8%D1%84%20%D0%BD%D0%B0%20%D1%8D%D1%82%D0%B0%D0%B6%D0%B5/card.md) · [04:55](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=295s) · [Повтор](17%20%D0%9D%D0%BE%D0%B2%D1%8B%D0%B9%20%D1%82%D0%B0%D1%80%D0%B8%D1%84%20%D0%BD%D0%B0%20%D1%8D%D1%82%D0%B0%D0%B6%D0%B5/index.html)
-
-- [18 · Сравнение с NEXT](18%20%D0%A1%D1%80%D0%B0%D0%B2%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5%20%D1%81%20NEXT/card.md) · [05:50](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=350s) · [Повтор](18%20%D0%A1%D1%80%D0%B0%D0%B2%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5%20%D1%81%20NEXT/index.html)
-
-- [19 · Смена единицы мощности](19%20%D0%A1%D0%BC%D0%B5%D0%BD%D0%B0%20%D0%B5%D0%B4%D0%B8%D0%BD%D0%B8%D1%86%D1%8B%20%D0%BC%D0%BE%D1%89%D0%BD%D0%BE%D1%81%D1%82%D0%B8/card.md) · [05:55](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=355s) · [Повтор](19%20%D0%A1%D0%BC%D0%B5%D0%BD%D0%B0%20%D0%B5%D0%B4%D0%B8%D0%BD%D0%B8%D1%86%D1%8B%20%D0%BC%D0%BE%D1%89%D0%BD%D0%BE%D1%81%D1%82%D0%B8/index.html)
-
-- [20 · Разгрузка в сундук](20%20%D0%A0%D0%B0%D0%B7%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B0%20%D0%B2%20%D1%81%D1%83%D0%BD%D0%B4%D1%83%D0%BA/card.md) · [06:10](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=370s) · [Повтор](20%20%D0%A0%D0%B0%D0%B7%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B0%20%D0%B2%20%D1%81%D1%83%D0%BD%D0%B4%D1%83%D0%BA/index.html)
-
-- [21 · Покупка у предмета](21%20%D0%9F%D0%BE%D0%BA%D1%83%D0%BF%D0%BA%D0%B0%20%D1%83%20%D0%BF%D1%80%D0%B5%D0%B4%D0%BC%D0%B5%D1%82%D0%B0/card.md) · [06:35](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=395s) · [Повтор](21%20%D0%9F%D0%BE%D0%BA%D1%83%D0%BF%D0%BA%D0%B0%20%D1%83%20%D0%BF%D1%80%D0%B5%D0%B4%D0%BC%D0%B5%D1%82%D0%B0/index.html)
-
-- [22 · Приглашение друзей](22%20%D0%9F%D1%80%D0%B8%D0%B3%D0%BB%D0%B0%D1%88%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B4%D1%80%D1%83%D0%B7%D0%B5%D0%B9/card.md) · [06:40](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=400s) · [Повтор](22%20%D0%9F%D1%80%D0%B8%D0%B3%D0%BB%D0%B0%D1%88%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B4%D1%80%D1%83%D0%B7%D0%B5%D0%B9/index.html)
-
-- [23 · Мини-пылесос](23%20%D0%9C%D0%B8%D0%BD%D0%B8-%D0%BF%D1%8B%D0%BB%D0%B5%D1%81%D0%BE%D1%81/card.md) · [06:50](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=410s) · [Повтор](23%20%D0%9C%D0%B8%D0%BD%D0%B8-%D0%BF%D1%8B%D0%BB%D0%B5%D1%81%D0%BE%D1%81/index.html)
-
-- [24 · Увеличение рюкзака](24%20%D0%A3%D0%B2%D0%B5%D0%BB%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D0%B5%20%D1%80%D1%8E%D0%BA%D0%B7%D0%B0%D0%BA%D0%B0/card.md) · [07:05](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=425s) · [Повтор](24%20%D0%A3%D0%B2%D0%B5%D0%BB%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D0%B5%20%D1%80%D1%8E%D0%BA%D0%B7%D0%B0%D0%BA%D0%B0/index.html)
-
-- [25 · Скорость перемещения](25%20%D0%A1%D0%BA%D0%BE%D1%80%D0%BE%D1%81%D1%82%D1%8C%20%D0%BF%D0%B5%D1%80%D0%B5%D0%BC%D0%B5%D1%89%D0%B5%D0%BD%D0%B8%D1%8F/card.md) · [08:05](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=485s) · [Повтор](25%20%D0%A1%D0%BA%D0%BE%D1%80%D0%BE%D1%81%D1%82%D1%8C%20%D0%BF%D0%B5%D1%80%D0%B5%D0%BC%D0%B5%D1%89%D0%B5%D0%BD%D0%B8%D1%8F/index.html)
-
-- [26 · Усиление захвата](26%20%D0%A3%D1%81%D0%B8%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B7%D0%B0%D1%85%D0%B2%D0%B0%D1%82%D0%B0/card.md) · [08:10](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=490s) · [Повтор](26%20%D0%A3%D1%81%D0%B8%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B7%D0%B0%D1%85%D0%B2%D0%B0%D1%82%D0%B0/index.html)
-
-- [27 · Общая цель нескольких комнат](27%20%D0%9E%D0%B1%D1%89%D0%B0%D1%8F%20%D1%86%D0%B5%D0%BB%D1%8C%20%D0%BD%D0%B5%D1%81%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D0%B8%D1%85%20%D0%BA%D0%BE%D0%BC%D0%BD%D0%B0%D1%82/card.md) · [08:40](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=520s) · [Повтор](27%20%D0%9E%D0%B1%D1%89%D0%B0%D1%8F%20%D1%86%D0%B5%D0%BB%D1%8C%20%D0%BD%D0%B5%D1%81%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D0%B8%D1%85%20%D0%BA%D0%BE%D0%BC%D0%BD%D0%B0%D1%82/index.html)
-
-- [28 · Барьер на лестнице](28%20%D0%91%D0%B0%D1%80%D1%8C%D0%B5%D1%80%20%D0%BD%D0%B0%20%D0%BB%D0%B5%D1%81%D1%82%D0%BD%D0%B8%D1%86%D0%B5/card.md) · [08:50](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=530s) · [Повтор](28%20%D0%91%D0%B0%D1%80%D1%8C%D0%B5%D1%80%20%D0%BD%D0%B0%20%D0%BB%D0%B5%D1%81%D1%82%D0%BD%D0%B8%D1%86%D0%B5/index.html)
-
-- [29 · Редкий теннисный мяч](29%20%D0%A0%D0%B5%D0%B4%D0%BA%D0%B8%D0%B9%20%D1%82%D0%B5%D0%BD%D0%BD%D0%B8%D1%81%D0%BD%D1%8B%D0%B9%20%D0%BC%D1%8F%D1%87/card.md) · [10:00](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=600s) · [Повтор](29%20%D0%A0%D0%B5%D0%B4%D0%BA%D0%B8%D0%B9%20%D1%82%D0%B5%D0%BD%D0%BD%D0%B8%D1%81%D0%BD%D1%8B%D0%B9%20%D0%BC%D1%8F%D1%87/index.html)
-
-- [30 · Бак на колёсах](30%20%D0%91%D0%B0%D0%BA%20%D0%BD%D0%B0%20%D0%BA%D0%BE%D0%BB%D1%91%D1%81%D0%B0%D1%85/card.md) · [10:00](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=600s) · [Повтор](30%20%D0%91%D0%B0%D0%BA%20%D0%BD%D0%B0%20%D0%BA%D0%BE%D0%BB%D1%91%D1%81%D0%B0%D1%85/index.html)
-
-- [31 · Бесплатный подарок](31%20%D0%91%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%8B%D0%B9%20%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D0%BE%D0%BA/card.md) · [10:00](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=600s) · [Повтор](31%20%D0%91%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%8B%D0%B9%20%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D0%BE%D0%BA/index.html)
-
-- [32 · Турбопылесос](32%20%D0%A2%D1%83%D1%80%D0%B1%D0%BE%D0%BF%D1%8B%D0%BB%D0%B5%D1%81%D0%BE%D1%81/card.md) · [10:05](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=605s) · [Повтор](32%20%D0%A2%D1%83%D1%80%D0%B1%D0%BE%D0%BF%D1%8B%D0%BB%D0%B5%D1%81%D0%BE%D1%81/index.html)
-
-- [33 · Дальность захвата](33%20%D0%94%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C%20%D0%B7%D0%B0%D1%85%D0%B2%D0%B0%D1%82%D0%B0/card.md) · [10:45](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=645s) · [Повтор](33%20%D0%94%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C%20%D0%B7%D0%B0%D1%85%D0%B2%D0%B0%D1%82%D0%B0/index.html)
-
-- [34 · Бесконечная сумка](34%20%D0%91%D0%B5%D1%81%D0%BA%D0%BE%D0%BD%D0%B5%D1%87%D0%BD%D0%B0%D1%8F%20%D1%81%D1%83%D0%BC%D0%BA%D0%B0/card.md) · [10:55](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=655s) · [Повтор](34%20%D0%91%D0%B5%D1%81%D0%BA%D0%BE%D0%BD%D0%B5%D1%87%D0%BD%D0%B0%D1%8F%20%D1%81%D1%83%D0%BC%D0%BA%D0%B0/index.html)
-
-- [35 · Нижний этаж и гараж](35%20%D0%9D%D0%B8%D0%B6%D0%BD%D0%B8%D0%B9%20%D1%8D%D1%82%D0%B0%D0%B6%20%D0%B8%20%D0%B3%D0%B0%D1%80%D0%B0%D0%B6/card.md) · [11:30](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=690s) · [Повтор](35%20%D0%9D%D0%B8%D0%B6%D0%BD%D0%B8%D0%B9%20%D1%8D%D1%82%D0%B0%D0%B6%20%D0%B8%20%D0%B3%D0%B0%D1%80%D0%B0%D0%B6/index.html)
-
-- [36 · Дорожка до выхода](36%20%D0%94%D0%BE%D1%80%D0%BE%D0%B6%D0%BA%D0%B0%20%D0%B4%D0%BE%20%D0%B2%D1%8B%D1%85%D0%BE%D0%B4%D0%B0/card.md) · [11:40](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=700s) · [Повтор](36%20%D0%94%D0%BE%D1%80%D0%BE%D0%B6%D0%BA%D0%B0%20%D0%B4%D0%BE%20%D0%B2%D1%8B%D1%85%D0%BE%D0%B4%D0%B0/index.html)
+| Механика | Оригинал со звуком ↗ | Для сравнения ↗ |
+|---|---|---|
+| [17 · Новый тариф на этаже](17%20%D0%9D%D0%BE%D0%B2%D1%8B%D0%B9%20%D1%82%D0%B0%D1%80%D0%B8%D1%84%20%D0%BD%D0%B0%20%D1%8D%D1%82%D0%B0%D0%B6%D0%B5/card.md) | [04:52–04:59 · 7 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=292s) | [02:43–02:48 · 5 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=163s) |
+| [18 · Сравнение с NEXT](18%20%D0%A1%D1%80%D0%B0%D0%B2%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5%20%D1%81%20NEXT/card.md) | [05:48–05:53 · 5 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=348s) | [07:18–07:23 · 5 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=438s) |
+| [19 · Смена единицы мощности](19%20%D0%A1%D0%BC%D0%B5%D0%BD%D0%B0%20%D0%B5%D0%B4%D0%B8%D0%BD%D0%B8%D1%86%D1%8B%20%D0%BC%D0%BE%D1%89%D0%BD%D0%BE%D1%81%D1%82%D0%B8/card.md) | [05:52–05:58 · 6 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=352s) | [07:18–07:23 · 5 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=438s) |
+| [20 · Разгрузка в сундук](20%20%D0%A0%D0%B0%D0%B7%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B0%20%D0%B2%20%D1%81%D1%83%D0%BD%D0%B4%D1%83%D0%BA/card.md) | [06:07–06:13 · 6 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=367s) | — |
+| [21 · Покупка у предмета](21%20%D0%9F%D0%BE%D0%BA%D1%83%D0%BF%D0%BA%D0%B0%20%D1%83%20%D0%BF%D1%80%D0%B5%D0%B4%D0%BC%D0%B5%D1%82%D0%B0/card.md) | [06:32–06:39 · 7 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=392s) | [05:48–05:53 · 5 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=348s) |
+| [22 · Приглашение друзей](22%20%D0%9F%D1%80%D0%B8%D0%B3%D0%BB%D0%B0%D1%88%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B4%D1%80%D1%83%D0%B7%D0%B5%D0%B9/card.md) | [06:38–06:43 · 5 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=398s) | — |
+| [23 · Мини-пылесос](23%20%D0%9C%D0%B8%D0%BD%D0%B8-%D0%BF%D1%8B%D0%BB%D0%B5%D1%81%D0%BE%D1%81/card.md) | [06:49–06:57 · 8 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=409s) | [07:18–07:23 · 5 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=438s) |
+| [24 · Увеличение рюкзака](24%20%D0%A3%D0%B2%D0%B5%D0%BB%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D0%B5%20%D1%80%D1%8E%D0%BA%D0%B7%D0%B0%D0%BA%D0%B0/card.md) | [07:02–07:09 · 7 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=422s) | [09:28–09:33 · 5 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=568s) |
+| [25 · Скорость перемещения](25%20%D0%A1%D0%BA%D0%BE%D1%80%D0%BE%D1%81%D1%82%D1%8C%20%D0%BF%D0%B5%D1%80%D0%B5%D0%BC%D0%B5%D1%89%D0%B5%D0%BD%D0%B8%D1%8F/card.md) | [08:02–08:08 · 6 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=482s) | — |
+| [26 · Усиление захвата](26%20%D0%A3%D1%81%D0%B8%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B7%D0%B0%D1%85%D0%B2%D0%B0%D1%82%D0%B0/card.md) | [08:07–08:13 · 6 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=487s) | [15:42–15:48 · 6 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=942s) |
+| [27 · Общая цель нескольких комнат](27%20%D0%9E%D0%B1%D1%89%D0%B0%D1%8F%20%D1%86%D0%B5%D0%BB%D1%8C%20%D0%BD%D0%B5%D1%81%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D0%B8%D1%85%20%D0%BA%D0%BE%D0%BC%D0%BD%D0%B0%D1%82/card.md) | [08:36–08:44 · 8 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=516s) | [08:13–08:18 · 5 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=493s) |
+| [28 · Барьер на лестнице](28%20%D0%91%D0%B0%D1%80%D1%8C%D0%B5%D1%80%20%D0%BD%D0%B0%20%D0%BB%D0%B5%D1%81%D1%82%D0%BD%D0%B8%D1%86%D0%B5/card.md) | [08:47–08:54 · 7 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=527s) | [08:57–09:03 · 6 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=537s) |
+| [29 · Редкий теннисный мяч](29%20%D0%A0%D0%B5%D0%B4%D0%BA%D0%B8%D0%B9%20%D1%82%D0%B5%D0%BD%D0%BD%D0%B8%D1%81%D0%BD%D1%8B%D0%B9%20%D0%BC%D1%8F%D1%87/card.md) | [09:57–10:03 · 6 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=597s) | [25:31–25:37 · 6 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1531s) |
+| [30 · Бак на колёсах](30%20%D0%91%D0%B0%D0%BA%20%D0%BD%D0%B0%20%D0%BA%D0%BE%D0%BB%D1%91%D1%81%D0%B0%D1%85/card.md) | [09:58–10:06 · 8 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=598s) | — |
+| [31 · Бесплатный подарок](31%20%D0%91%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%8B%D0%B9%20%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D0%BE%D0%BA/card.md) | [09:58–10:03 · 5 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=598s) | [13:52–13:58 · 6 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=832s) |
+| [32 · Турбопылесос](32%20%D0%A2%D1%83%D1%80%D0%B1%D0%BE%D0%BF%D1%8B%D0%BB%D0%B5%D1%81%D0%BE%D1%81/card.md) | [10:03–10:09 · 6 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=603s) | [10:42–10:48 · 6 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=642s) |
+| [33 · Дальность захвата](33%20%D0%94%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C%20%D0%B7%D0%B0%D1%85%D0%B2%D0%B0%D1%82%D0%B0/card.md) | [10:42–10:48 · 6 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=642s) | [15:42–15:48 · 6 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=942s) |
+| [34 · Бесконечная сумка](34%20%D0%91%D0%B5%D1%81%D0%BA%D0%BE%D0%BD%D0%B5%D1%87%D0%BD%D0%B0%D1%8F%20%D1%81%D1%83%D0%BC%D0%BA%D0%B0/card.md) | [10:52–10:58 · 6 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=652s) | [10:03–10:08 · 5 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=603s) |
+| [35 · Нижний этаж и гараж](35%20%D0%9D%D0%B8%D0%B6%D0%BD%D0%B8%D0%B9%20%D1%8D%D1%82%D0%B0%D0%B6%20%D0%B8%20%D0%B3%D0%B0%D1%80%D0%B0%D0%B6/card.md) | [11:26–11:34 · 8 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=686s) | [11:57–12:03 · 6 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=717s) |
+| [36 · Дорожка до выхода](36%20%D0%94%D0%BE%D1%80%D0%BE%D0%B6%D0%BA%D0%B0%20%D0%B4%D0%BE%20%D0%B2%D1%8B%D1%85%D0%BE%D0%B4%D0%B0/card.md) | [11:38–11:45 · 7 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=698s) | [11:52–11:58 · 6 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=712s) |
 
 ## Гараж и двор
 
-- [37 · Расчистка вокруг машины](37%20%D0%A0%D0%B0%D1%81%D1%87%D0%B8%D1%81%D1%82%D0%BA%D0%B0%20%D0%B2%D0%BE%D0%BA%D1%80%D1%83%D0%B3%20%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D1%8B/card.md) · [12:05](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=725s) · [Повтор](37%20%D0%A0%D0%B0%D1%81%D1%87%D0%B8%D1%81%D1%82%D0%BA%D0%B0%20%D0%B2%D0%BE%D0%BA%D1%80%D1%83%D0%B3%20%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D1%8B/index.html)
-
-- [38 · Неполная партия](38%20%D0%9D%D0%B5%D0%BF%D0%BE%D0%BB%D0%BD%D0%B0%D1%8F%20%D0%BF%D0%B0%D1%80%D1%82%D0%B8%D1%8F/card.md) · [12:22.5](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=742s) · [Повтор](38%20%D0%9D%D0%B5%D0%BF%D0%BE%D0%BB%D0%BD%D0%B0%D1%8F%20%D0%BF%D0%B0%D1%80%D1%82%D0%B8%D1%8F/index.html)
-
-- [39 · Стартовый комплект](39%20%D0%A1%D1%82%D0%B0%D1%80%D1%82%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%BA%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%82/card.md) · [12:22.5](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=742s) · [Повтор](39%20%D0%A1%D1%82%D0%B0%D1%80%D1%82%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%BA%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%82/index.html)
-
-- [40 · Выход на задний двор](40%20%D0%92%D1%8B%D1%85%D0%BE%D0%B4%20%D0%BD%D0%B0%20%D0%B7%D0%B0%D0%B4%D0%BD%D0%B8%D0%B9%20%D0%B4%D0%B2%D0%BE%D1%80/card.md) · [12:45](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=765s) · [Повтор](40%20%D0%92%D1%8B%D1%85%D0%BE%D0%B4%20%D0%BD%D0%B0%20%D0%B7%D0%B0%D0%B4%D0%BD%D0%B8%D0%B9%20%D0%B4%D0%B2%D0%BE%D1%80/index.html)
-
-- [41 · Управление питомцем](41%20%D0%A3%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BF%D0%B8%D1%82%D0%BE%D0%BC%D1%86%D0%B5%D0%BC/card.md) · [12:55](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=775s) · [Повтор](41%20%D0%A3%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BF%D0%B8%D1%82%D0%BE%D0%BC%D1%86%D0%B5%D0%BC/index.html)
-
-- [42 · Состав команды питомцев](42%20%D0%A1%D0%BE%D1%81%D1%82%D0%B0%D0%B2%20%D0%BA%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D1%8B%20%D0%BF%D0%B8%D1%82%D0%BE%D0%BC%D1%86%D0%B5%D0%B2/card.md) · [13:15](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=795s) · [Повтор](42%20%D0%A1%D0%BE%D1%81%D1%82%D0%B0%D0%B2%20%D0%BA%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D1%8B%20%D0%BF%D0%B8%D1%82%D0%BE%D0%BC%D1%86%D0%B5%D0%B2/index.html)
-
-- [43 · Прыжок на кучу](43%20%D0%9F%D1%80%D1%8B%D0%B6%D0%BE%D0%BA%20%D0%BD%D0%B0%20%D0%BA%D1%83%D1%87%D1%83/card.md) · [13:15](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=795s) · [Повтор](43%20%D0%9F%D1%80%D1%8B%D0%B6%D0%BE%D0%BA%20%D0%BD%D0%B0%20%D0%BA%D1%83%D1%87%D1%83/index.html)
-
-- [44 · Переключение курсора](44%20%D0%9F%D0%B5%D1%80%D0%B5%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BA%D1%83%D1%80%D1%81%D0%BE%D1%80%D0%B0/card.md) · [13:30](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=810s) · [Повтор](44%20%D0%9F%D0%B5%D1%80%D0%B5%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BA%D1%83%D1%80%D1%81%D0%BE%D1%80%D0%B0/index.html)
-
-- [45 · Уличная точка продажи](45%20%D0%A3%D0%BB%D0%B8%D1%87%D0%BD%D0%B0%D1%8F%20%D1%82%D0%BE%D1%87%D0%BA%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B8/card.md) · [13:55](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=835s) · [Повтор](45%20%D0%A3%D0%BB%D0%B8%D1%87%D0%BD%D0%B0%D1%8F%20%D1%82%D0%BE%D1%87%D0%BA%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B8/index.html)
-
-- [46 · Витрина ускорителей](46%20%D0%92%D0%B8%D1%82%D1%80%D0%B8%D0%BD%D0%B0%20%D1%83%D1%81%D0%BA%D0%BE%D1%80%D0%B8%D1%82%D0%B5%D0%BB%D0%B5%D0%B9/card.md) · [13:55](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=835s) · [Повтор](46%20%D0%92%D0%B8%D1%82%D1%80%D0%B8%D0%BD%D0%B0%20%D1%83%D1%81%D0%BA%D0%BE%D1%80%D0%B8%D1%82%D0%B5%D0%BB%D0%B5%D0%B9/index.html)
-
-- [47 · Возврат потерянной вещи](47%20%D0%92%D0%BE%D0%B7%D0%B2%D1%80%D0%B0%D1%82%20%D0%BF%D0%BE%D1%82%D0%B5%D1%80%D1%8F%D0%BD%D0%BD%D0%BE%D0%B9%20%D0%B2%D0%B5%D1%89%D0%B8/card.md) · [14:45](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=885s) · [Повтор](47%20%D0%92%D0%BE%D0%B7%D0%B2%D1%80%D0%B0%D1%82%20%D0%BF%D0%BE%D1%82%D0%B5%D1%80%D1%8F%D0%BD%D0%BD%D0%BE%D0%B9%20%D0%B2%D0%B5%D1%89%D0%B8/index.html)
-
-- [48 · Уборка чаши бассейна](48%20%D0%A3%D0%B1%D0%BE%D1%80%D0%BA%D0%B0%20%D1%87%D0%B0%D1%88%D0%B8%20%D0%B1%D0%B0%D1%81%D1%81%D0%B5%D0%B9%D0%BD%D0%B0/card.md) · [15:10](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=910s) · [Повтор](48%20%D0%A3%D0%B1%D0%BE%D1%80%D0%BA%D0%B0%20%D1%87%D0%B0%D1%88%D0%B8%20%D0%B1%D0%B0%D1%81%D1%81%D0%B5%D0%B9%D0%BD%D0%B0/index.html)
-
-- [49 · Подсказка по типу тары](49%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B7%D0%BA%D0%B0%20%D0%BF%D0%BE%20%D1%82%D0%B8%D0%BF%D1%83%20%D1%82%D0%B0%D1%80%D1%8B/card.md) · [15:30](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=930s) · [Повтор](49%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B7%D0%BA%D0%B0%20%D0%BF%D0%BE%20%D1%82%D0%B8%D0%BF%D1%83%20%D1%82%D0%B0%D1%80%D1%8B/index.html)
-
-- [50 · Оценка времени накопления](50%20%D0%9E%D1%86%D0%B5%D0%BD%D0%BA%D0%B0%20%D0%B2%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%B8%20%D0%BD%D0%B0%D0%BA%D0%BE%D0%BF%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F/card.md) · [15:45](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=945s) · [Повтор](50%20%D0%9E%D1%86%D0%B5%D0%BD%D0%BA%D0%B0%20%D0%B2%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%B8%20%D0%BD%D0%B0%D0%BA%D0%BE%D0%BF%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F/index.html)
-
-- [51 · Проверка за сараем](51%20%D0%9F%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%BA%D0%B0%20%D0%B7%D0%B0%20%D1%81%D0%B0%D1%80%D0%B0%D0%B5%D0%BC/card.md) · [16:40](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1000s) · [Повтор](51%20%D0%9F%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%BA%D0%B0%20%D0%B7%D0%B0%20%D1%81%D0%B0%D1%80%D0%B0%D0%B5%D0%BC/index.html)
-
-- [52 · Общая сдача двора](52%20%D0%9E%D0%B1%D1%89%D0%B0%D1%8F%20%D1%81%D0%B4%D0%B0%D1%87%D0%B0%20%D0%B4%D0%B2%D0%BE%D1%80%D0%B0/card.md) · [17:30](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1050s) · [Повтор](52%20%D0%9E%D0%B1%D1%89%D0%B0%D1%8F%20%D1%81%D0%B4%D0%B0%D1%87%D0%B0%20%D0%B4%D0%B2%D0%BE%D1%80%D0%B0/index.html)
-
-- [53 · Разгрузка перед домом](53%20%D0%A0%D0%B0%D0%B7%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B0%20%D0%BF%D0%B5%D1%80%D0%B5%D0%B4%20%D0%B4%D0%BE%D0%BC%D0%BE%D0%BC/card.md) · [18:13.5](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1093s) · [Повтор](53%20%D0%A0%D0%B0%D0%B7%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B0%20%D0%BF%D0%B5%D1%80%D0%B5%D0%B4%20%D0%B4%D0%BE%D0%BC%D0%BE%D0%BC/index.html)
-
-- [54 · Рост питомца](54%20%D0%A0%D0%BE%D1%81%D1%82%20%D0%BF%D0%B8%D1%82%D0%BE%D0%BC%D1%86%D0%B0/card.md) · [18:25](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1105s) · [Повтор](54%20%D0%A0%D0%BE%D1%81%D1%82%20%D0%BF%D0%B8%D1%82%D0%BE%D0%BC%D1%86%D0%B0/index.html)
-
-- [55 · Доступность по балансу](55%20%D0%94%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BD%D0%BE%D1%81%D1%82%D1%8C%20%D0%BF%D0%BE%20%D0%B1%D0%B0%D0%BB%D0%B0%D0%BD%D1%81%D1%83/card.md) · [18:30](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1110s) · [Повтор](55%20%D0%94%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BD%D0%BE%D1%81%D1%82%D1%8C%20%D0%BF%D0%BE%20%D0%B1%D0%B0%D0%BB%D0%B0%D0%BD%D1%81%D1%83/index.html)
-
-- [56 · Находка напарника](56%20%D0%9D%D0%B0%D1%85%D0%BE%D0%B4%D0%BA%D0%B0%20%D0%BD%D0%B0%D0%BF%D0%B0%D1%80%D0%BD%D0%B8%D0%BA%D0%B0/card.md) · [18:40](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1120s) · [Повтор](56%20%D0%9D%D0%B0%D1%85%D0%BE%D0%B4%D0%BA%D0%B0%20%D0%BD%D0%B0%D0%BF%D0%B0%D1%80%D0%BD%D0%B8%D0%BA%D0%B0/index.html)
-
-- [57 · Указатель оставшихся шаров](57%20%D0%A3%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%20%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D1%88%D0%B8%D1%85%D1%81%D1%8F%20%D1%88%D0%B0%D1%80%D0%BE%D0%B2/card.md) · [19:06.5](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1146s) · [Повтор](57%20%D0%A3%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%20%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D1%88%D0%B8%D1%85%D1%81%D1%8F%20%D1%88%D0%B0%D1%80%D0%BE%D0%B2/index.html)
-
-- [58 · Покупка через нижнюю панель](58%20%D0%9F%D0%BE%D0%BA%D1%83%D0%BF%D0%BA%D0%B0%20%D1%87%D0%B5%D1%80%D0%B5%D0%B7%20%D0%BD%D0%B8%D0%B6%D0%BD%D1%8E%D1%8E%20%D0%BF%D0%B0%D0%BD%D0%B5%D0%BB%D1%8C/card.md) · [19:07.5](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1147s) · [Повтор](58%20%D0%9F%D0%BE%D0%BA%D1%83%D0%BF%D0%BA%D0%B0%20%D1%87%D0%B5%D1%80%D0%B5%D0%B7%20%D0%BD%D0%B8%D0%B6%D0%BD%D1%8E%D1%8E%20%D0%BF%D0%B0%D0%BD%D0%B5%D0%BB%D1%8C/index.html)
-
-- [59 · Возврат за Mega Vacuum](59%20%D0%92%D0%BE%D0%B7%D0%B2%D1%80%D0%B0%D1%82%20%D0%B7%D0%B0%20Mega%20Vacuum/card.md) · [19:30](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1170s) · [Повтор](59%20%D0%92%D0%BE%D0%B7%D0%B2%D1%80%D0%B0%D1%82%20%D0%B7%D0%B0%20Mega%20Vacuum/index.html)
+| Механика | Оригинал со звуком ↗ | Для сравнения ↗ |
+|---|---|---|
+| [37 · Расчистка вокруг машины](37%20%D0%A0%D0%B0%D1%81%D1%87%D0%B8%D1%81%D1%82%D0%BA%D0%B0%20%D0%B2%D0%BE%D0%BA%D1%80%D1%83%D0%B3%20%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D1%8B/card.md) | [12:02–12:09 · 7 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=722s) | [12:22–12:28 · 6 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=742s) |
+| [38 · Неполная партия](38%20%D0%9D%D0%B5%D0%BF%D0%BE%D0%BB%D0%BD%D0%B0%D1%8F%20%D0%BF%D0%B0%D1%80%D1%82%D0%B8%D1%8F/card.md) | [12:20–12:25 · 5 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=740s) | — |
+| [39 · Стартовый комплект](39%20%D0%A1%D1%82%D0%B0%D1%80%D1%82%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%BA%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%82/card.md) | [12:20–12:26 · 6 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=740s) | — |
+| [40 · Выход на задний двор](40%20%D0%92%D1%8B%D1%85%D0%BE%D0%B4%20%D0%BD%D0%B0%20%D0%B7%D0%B0%D0%B4%D0%BD%D0%B8%D0%B9%20%D0%B4%D0%B2%D0%BE%D1%80/card.md) | [12:42–12:49 · 7 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=762s) | [12:52–12:59 · 7 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=772s) |
+| [41 · Управление питомцем](41%20%D0%A3%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BF%D0%B8%D1%82%D0%BE%D0%BC%D1%86%D0%B5%D0%BC/card.md) | [12:52–12:59 · 7 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=772s) | [13:13–13:18 · 5 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=793s) |
+| [42 · Состав команды питомцев](42%20%D0%A1%D0%BE%D1%81%D1%82%D0%B0%D0%B2%20%D0%BA%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D1%8B%20%D0%BF%D0%B8%D1%82%D0%BE%D0%BC%D1%86%D0%B5%D0%B2/card.md) | [13:12–13:19 · 7 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=792s) | [18:22–18:28 · 6 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1102s) |
+| [43 · Прыжок на кучу](43%20%D0%9F%D1%80%D1%8B%D0%B6%D0%BE%D0%BA%20%D0%BD%D0%B0%20%D0%BA%D1%83%D1%87%D1%83/card.md) | [13:13–13:19 · 6 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=793s) | [20:12–20:19 · 7 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1212s) |
+| [44 · Переключение курсора](44%20%D0%9F%D0%B5%D1%80%D0%B5%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BA%D1%83%D1%80%D1%81%D0%BE%D1%80%D0%B0/card.md) | [13:27–13:33 · 6 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=807s) | [13:47–13:53 · 6 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=827s) |
+| [45 · Уличная точка продажи](45%20%D0%A3%D0%BB%D0%B8%D1%87%D0%BD%D0%B0%D1%8F%20%D1%82%D0%BE%D1%87%D0%BA%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B8/card.md) | [13:52–13:59 · 7 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=832s) | [15:27–15:33 · 6 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=927s) |
+| [46 · Витрина ускорителей](46%20%D0%92%D0%B8%D1%82%D1%80%D0%B8%D0%BD%D0%B0%20%D1%83%D1%81%D0%BA%D0%BE%D1%80%D0%B8%D1%82%D0%B5%D0%BB%D0%B5%D0%B9/card.md) | [13:53–13:59 · 6 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=833s) | — |
+| [47 · Возврат потерянной вещи](47%20%D0%92%D0%BE%D0%B7%D0%B2%D1%80%D0%B0%D1%82%20%D0%BF%D0%BE%D1%82%D0%B5%D1%80%D1%8F%D0%BD%D0%BD%D0%BE%D0%B9%20%D0%B2%D0%B5%D1%89%D0%B8/card.md) | [14:42–14:49 · 7 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=882s) | — |
+| [48 · Уборка чаши бассейна](48%20%D0%A3%D0%B1%D0%BE%D1%80%D0%BA%D0%B0%20%D1%87%D0%B0%D1%88%D0%B8%20%D0%B1%D0%B0%D1%81%D1%81%D0%B5%D0%B9%D0%BD%D0%B0/card.md) | [16:21–16:29 · 8 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=981s) | [15:07–15:14 · 7 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=907s) |
+| [49 · Подсказка по типу тары](49%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B7%D0%BA%D0%B0%20%D0%BF%D0%BE%20%D1%82%D0%B8%D0%BF%D1%83%20%D1%82%D0%B0%D1%80%D1%8B/card.md) | [15:27–15:33 · 6 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=927s) | [15:07–15:13 · 6 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=907s) |
+| [50 · Оценка времени накопления](50%20%D0%9E%D1%86%D0%B5%D0%BD%D0%BA%D0%B0%20%D0%B2%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%B8%20%D0%BD%D0%B0%D0%BA%D0%BE%D0%BF%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F/card.md) | [15:42–15:48 · 6 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=942s) | [05:53–05:58 · 5 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=353s) |
+| [51 · Проверка за сараем](51%20%D0%9F%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%BA%D0%B0%20%D0%B7%D0%B0%20%D1%81%D0%B0%D1%80%D0%B0%D0%B5%D0%BC/card.md) | [16:37–16:44 · 7 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=997s) | — |
+| [52 · Общая сдача двора](52%20%D0%9E%D0%B1%D1%89%D0%B0%D1%8F%20%D1%81%D0%B4%D0%B0%D1%87%D0%B0%20%D0%B4%D0%B2%D0%BE%D1%80%D0%B0/card.md) | [17:27–17:36 · 9 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1047s) | — |
+| [53 · Разгрузка перед домом](53%20%D0%A0%D0%B0%D0%B7%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B0%20%D0%BF%D0%B5%D1%80%D0%B5%D0%B4%20%D0%B4%D0%BE%D0%BC%D0%BE%D0%BC/card.md) | [18:11–18:17 · 6 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1091s) | — |
+| [54 · Рост питомца](54%20%D0%A0%D0%BE%D1%81%D1%82%20%D0%BF%D0%B8%D1%82%D0%BE%D0%BC%D1%86%D0%B0/card.md) | [18:22–18:29 · 7 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1102s) | [20:12–20:18 · 6 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1212s) |
+| [55 · Доступность по балансу](55%20%D0%94%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BD%D0%BE%D1%81%D1%82%D1%8C%20%D0%BF%D0%BE%20%D0%B1%D0%B0%D0%BB%D0%B0%D0%BD%D1%81%D1%83/card.md) | [18:27–18:34 · 7 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1107s) | [15:43–15:48 · 5 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=943s) |
+| [56 · Находка напарника](56%20%D0%9D%D0%B0%D1%85%D0%BE%D0%B4%D0%BA%D0%B0%20%D0%BD%D0%B0%D0%BF%D0%B0%D1%80%D0%BD%D0%B8%D0%BA%D0%B0/card.md) | [18:37–18:44 · 7 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1117s) | — |
+| [57 · Указатель оставшихся шаров](57%20%D0%A3%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%20%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D1%88%D0%B8%D1%85%D1%81%D1%8F%20%D1%88%D0%B0%D1%80%D0%BE%D0%B2/card.md) | [19:04–19:09 · 5 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1144s) | [04:07–04:13 · 6 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=247s) |
+| [58 · Покупка через нижнюю панель](58%20%D0%9F%D0%BE%D0%BA%D1%83%D0%BF%D0%BA%D0%B0%20%D1%87%D0%B5%D1%80%D0%B5%D0%B7%20%D0%BD%D0%B8%D0%B6%D0%BD%D1%8E%D1%8E%20%D0%BF%D0%B0%D0%BD%D0%B5%D0%BB%D1%8C/card.md) | [19:05–19:11 · 6 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1145s) | [19:13–19:18 · 5 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1153s) |
+| [59 · Возврат за Mega Vacuum](59%20%D0%92%D0%BE%D0%B7%D0%B2%D1%80%D0%B0%D1%82%20%D0%B7%D0%B0%20Mega%20Vacuum/card.md) | [19:27–19:34 · 7 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1167s) | [19:37–19:43 · 6 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1177s) |
 
 ## Улица и парк
 
-- [60 · Открытие улицы](60%20%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B8%D0%B5%20%D1%83%D0%BB%D0%B8%D1%86%D1%8B/card.md) · [20:00](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1200s) · [Повтор](60%20%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B8%D0%B5%20%D1%83%D0%BB%D0%B8%D1%86%D1%8B/index.html)
-
-- [61 · Обратная связь авторам](61%20%D0%9E%D0%B1%D1%80%D0%B0%D1%82%D0%BD%D0%B0%D1%8F%20%D1%81%D0%B2%D1%8F%D0%B7%D1%8C%20%D0%B0%D0%B2%D1%82%D0%BE%D1%80%D0%B0%D0%BC/card.md) · [20:05](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1205s) · [Повтор](61%20%D0%9E%D0%B1%D1%80%D0%B0%D1%82%D0%BD%D0%B0%D1%8F%20%D1%81%D0%B2%D1%8F%D0%B7%D1%8C%20%D0%B0%D0%B2%D1%82%D0%BE%D1%80%D0%B0%D0%BC/index.html)
-
-- [62 · Предпросмотр Black Hole](62%20%D0%9F%D1%80%D0%B5%D0%B4%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%20Black%20Hole/card.md) · [20:30](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1230s) · [Повтор](62%20%D0%9F%D1%80%D0%B5%D0%B4%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%20Black%20Hole/index.html)
-
-- [63 · Мусоровоз как приёмник](63%20%D0%9C%D1%83%D1%81%D0%BE%D1%80%D0%BE%D0%B2%D0%BE%D0%B7%20%D0%BA%D0%B0%D0%BA%20%D0%BF%D1%80%D0%B8%D1%91%D0%BC%D0%BD%D0%B8%D0%BA/card.md) · [20:41.5](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1241s) · [Повтор](63%20%D0%9C%D1%83%D1%81%D0%BE%D1%80%D0%BE%D0%B2%D0%BE%D0%B7%20%D0%BA%D0%B0%D0%BA%20%D0%BF%D1%80%D0%B8%D1%91%D0%BC%D0%BD%D0%B8%D0%BA/index.html)
-
-- [64 · Проверка полной продажи](64%20%D0%9F%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%BA%D0%B0%20%D0%BF%D0%BE%D0%BB%D0%BD%D0%BE%D0%B9%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B8/card.md) · [21:13.5](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1273s) · [Повтор](64%20%D0%9F%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%BA%D0%B0%20%D0%BF%D0%BE%D0%BB%D0%BD%D0%BE%D0%B9%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B8/index.html)
-
-- [65 · Переход в парк](65%20%D0%9F%D0%B5%D1%80%D0%B5%D1%85%D0%BE%D0%B4%20%D0%B2%20%D0%BF%D0%B0%D1%80%D0%BA/card.md) · [22:00](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1320s) · [Повтор](65%20%D0%9F%D0%B5%D1%80%D0%B5%D1%85%D0%BE%D0%B4%20%D0%B2%20%D0%BF%D0%B0%D1%80%D0%BA/index.html)
-
-- [66 · Поиск дорожек в парке](66%20%D0%9F%D0%BE%D0%B8%D1%81%D0%BA%20%D0%B4%D0%BE%D1%80%D0%BE%D0%B6%D0%B5%D0%BA%20%D0%B2%20%D0%BF%D0%B0%D1%80%D0%BA%D0%B5/card.md) · [22:20](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1340s) · [Повтор](66%20%D0%9F%D0%BE%D0%B8%D1%81%D0%BA%20%D0%B4%D0%BE%D1%80%D0%BE%D0%B6%D0%B5%D0%BA%20%D0%B2%20%D0%BF%D0%B0%D1%80%D0%BA%D0%B5/index.html)
-
-- [67 · Семейная фотография](67%20%D0%A1%D0%B5%D0%BC%D0%B5%D0%B9%D0%BD%D0%B0%D1%8F%20%D1%84%D0%BE%D1%82%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%8F/card.md) · [23:37](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1417s) · [Повтор](67%20%D0%A1%D0%B5%D0%BC%D0%B5%D0%B9%D0%BD%D0%B0%D1%8F%20%D1%84%D0%BE%D1%82%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%8F/index.html)
-
-- [68 · Последний инструмент](68%20%D0%9F%D0%BE%D1%81%D0%BB%D0%B5%D0%B4%D0%BD%D0%B8%D0%B9%20%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82/card.md) · [24:47](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1487s) · [Повтор](68%20%D0%9F%D0%BE%D1%81%D0%BB%D0%B5%D0%B4%D0%BD%D0%B8%D0%B9%20%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82/index.html)
-
-- [69 · Полная уборка карты](69%20%D0%9F%D0%BE%D0%BB%D0%BD%D0%B0%D1%8F%20%D1%83%D0%B1%D0%BE%D1%80%D0%BA%D0%B0%20%D0%BA%D0%B0%D1%80%D1%82%D1%8B/card.md) · [25:19](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1519s) · [Повтор](69%20%D0%9F%D0%BE%D0%BB%D0%BD%D0%B0%D1%8F%20%D1%83%D0%B1%D0%BE%D1%80%D0%BA%D0%B0%20%D0%BA%D0%B0%D1%80%D1%82%D1%8B/index.html)
-
-- [70 · Пролёт по результату](70%20%D0%9F%D1%80%D0%BE%D0%BB%D1%91%D1%82%20%D0%BF%D0%BE%20%D1%80%D0%B5%D0%B7%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%82%D1%83/card.md) · [25:22](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1522s) · [Повтор](70%20%D0%9F%D1%80%D0%BE%D0%BB%D1%91%D1%82%20%D0%BF%D0%BE%20%D1%80%D0%B5%D0%B7%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%82%D1%83/index.html)
-
-- [71 · Досбор после победы](71%20%D0%94%D0%BE%D1%81%D0%B1%D0%BE%D1%80%20%D0%BF%D0%BE%D1%81%D0%BB%D0%B5%20%D0%BF%D0%BE%D0%B1%D0%B5%D0%B4%D1%8B/card.md) · [25:32](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1532s) · [Повтор](71%20%D0%94%D0%BE%D1%81%D0%B1%D0%BE%D1%80%20%D0%BF%D0%BE%D1%81%D0%BB%D0%B5%20%D0%BF%D0%BE%D0%B1%D0%B5%D0%B4%D1%8B/index.html)
-
-- [72 · Время команды и рекорд](72%20%D0%92%D1%80%D0%B5%D0%BC%D1%8F%20%D0%BA%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D1%8B%20%D0%B8%20%D1%80%D0%B5%D0%BA%D0%BE%D1%80%D0%B4/card.md) · [25:32](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1532s) · [Повтор](72%20%D0%92%D1%80%D0%B5%D0%BC%D1%8F%20%D0%BA%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D1%8B%20%D0%B8%20%D1%80%D0%B5%D0%BA%D0%BE%D1%80%D0%B4/index.html)
-
-- [73 · Следующая карта BloxMart](73%20%D0%A1%D0%BB%D0%B5%D0%B4%D1%83%D1%8E%D1%89%D0%B0%D1%8F%20%D0%BA%D0%B0%D1%80%D1%82%D0%B0%20BloxMart/card.md) · [25:32](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1532s) · [Повтор](73%20%D0%A1%D0%BB%D0%B5%D0%B4%D1%83%D1%8E%D1%89%D0%B0%D1%8F%20%D0%BA%D0%B0%D1%80%D1%82%D0%B0%20BloxMart/index.html)
-
-- [74 · Бонус и ожидание хозяина](74%20%D0%91%D0%BE%D0%BD%D1%83%D1%81%20%D0%B8%20%D0%BE%D0%B6%D0%B8%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5%20%D1%85%D0%BE%D0%B7%D1%8F%D0%B8%D0%BD%D0%B0/card.md) · [25:36](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1536s) · [Повтор](74%20%D0%91%D0%BE%D0%BD%D1%83%D1%81%20%D0%B8%20%D0%BE%D0%B6%D0%B8%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5%20%D1%85%D0%BE%D0%B7%D1%8F%D0%B8%D0%BD%D0%B0/index.html)
+| Механика | Оригинал со звуком ↗ | Для сравнения ↗ |
+|---|---|---|
+| [60 · Открытие улицы](60%20%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B8%D0%B5%20%D1%83%D0%BB%D0%B8%D1%86%D1%8B/card.md) | [19:57–20:04 · 7 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1197s) | [20:12–20:18 · 6 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1212s) |
+| [61 · Обратная связь авторам](61%20%D0%9E%D0%B1%D1%80%D0%B0%D1%82%D0%BD%D0%B0%D1%8F%20%D1%81%D0%B2%D1%8F%D0%B7%D1%8C%20%D0%B0%D0%B2%D1%82%D0%BE%D1%80%D0%B0%D0%BC/card.md) | [20:02–20:08 · 6 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1202s) | [25:31–25:38 · 7 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1531s) |
+| [62 · Предпросмотр Black Hole](62%20%D0%9F%D1%80%D0%B5%D0%B4%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%20Black%20Hole/card.md) | [20:27–20:33 · 6 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1227s) | [11:57–12:03 · 6 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=717s) |
+| [63 · Мусоровоз как приёмник](63%20%D0%9C%D1%83%D1%81%D0%BE%D1%80%D0%BE%D0%B2%D0%BE%D0%B7%20%D0%BA%D0%B0%D0%BA%20%D0%BF%D1%80%D0%B8%D1%91%D0%BC%D0%BD%D0%B8%D0%BA/card.md) | [20:39–20:45 · 6 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1239s) | [21:10–21:15 · 5 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1270s) |
+| [64 · Проверка полной продажи](64%20%D0%9F%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%BA%D0%B0%20%D0%BF%D0%BE%D0%BB%D0%BD%D0%BE%D0%B9%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B8/card.md) | [21:10–21:16 · 6 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1270s) | — |
+| [65 · Переход в парк](65%20%D0%9F%D0%B5%D1%80%D0%B5%D1%85%D0%BE%D0%B4%20%D0%B2%20%D0%BF%D0%B0%D1%80%D0%BA/card.md) | [21:57–22:04 · 7 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1317s) | [22:12–22:18 · 6 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1332s) |
+| [66 · Поиск дорожек в парке](66%20%D0%9F%D0%BE%D0%B8%D1%81%D0%BA%20%D0%B4%D0%BE%D1%80%D0%BE%D0%B6%D0%B5%D0%BA%20%D0%B2%20%D0%BF%D0%B0%D1%80%D0%BA%D0%B5/card.md) | [23:57–24:05 · 8 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1437s) | [22:17–22:24 · 7 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1337s) |
+| [67 · Семейная фотография](67%20%D0%A1%D0%B5%D0%BC%D0%B5%D0%B9%D0%BD%D0%B0%D1%8F%20%D1%84%D0%BE%D1%82%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%8F/card.md) | [23:41–23:48 · 7 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1421s) | [23:36–23:41 · 5 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1416s) |
+| [68 · Последний инструмент](68%20%D0%9F%D0%BE%D1%81%D0%BB%D0%B5%D0%B4%D0%BD%D0%B8%D0%B9%20%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82/card.md) | [24:58–25:04 · 6 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1498s) | [24:44–24:51 · 7 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1484s) |
+| [69 · Полная уборка карты](69%20%D0%9F%D0%BE%D0%BB%D0%BD%D0%B0%D1%8F%20%D1%83%D0%B1%D0%BE%D1%80%D0%BA%D0%B0%20%D0%BA%D0%B0%D1%80%D1%82%D1%8B/card.md) | [25:15–25:23 · 8 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1515s) | [25:08–25:13 · 5 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1508s) |
+| [70 · Пролёт по результату](70%20%D0%9F%D1%80%D0%BE%D0%BB%D1%91%D1%82%20%D0%BF%D0%BE%20%D1%80%D0%B5%D0%B7%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%82%D1%83/card.md) | [25:21–25:31 · 10 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1521s) | — |
+| [71 · Досбор после победы](71%20%D0%94%D0%BE%D1%81%D0%B1%D0%BE%D1%80%20%D0%BF%D0%BE%D1%81%D0%BB%D0%B5%20%D0%BF%D0%BE%D0%B1%D0%B5%D0%B4%D1%8B/card.md) | [25:32–25:37 · 5 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1532s) | [25:17–25:23 · 6 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1517s) |
+| [72 · Время команды и рекорд](72%20%D0%92%D1%80%D0%B5%D0%BC%D1%8F%20%D0%BA%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D1%8B%20%D0%B8%20%D1%80%D0%B5%D0%BA%D0%BE%D1%80%D0%B4/card.md) | [25:33–25:37 · 4 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1533s) | — |
+| [73 · Следующая карта BloxMart](73%20%D0%A1%D0%BB%D0%B5%D0%B4%D1%83%D1%8E%D1%89%D0%B0%D1%8F%20%D0%BA%D0%B0%D1%80%D1%82%D0%B0%20BloxMart/card.md) | [25:32–25:37 · 5 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1532s) | [25:36–25:41 · 5 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1536s) |
+| [74 · Бонус и ожидание хозяина](74%20%D0%91%D0%BE%D0%BD%D1%83%D1%81%20%D0%B8%20%D0%BE%D0%B6%D0%B8%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5%20%D1%85%D0%BE%D0%B7%D1%8F%D0%B8%D0%BD%D0%B0/card.md) | [25:35–25:42 · 7 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1535s) | [25:33–25:36 · 3 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1533s) |
