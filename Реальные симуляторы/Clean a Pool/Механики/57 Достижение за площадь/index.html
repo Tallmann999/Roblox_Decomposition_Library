@@ -1,18 +1,39 @@
 <!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Достижение за площадь · Clean a Pool</title>
 <style>
 *{box-sizing:border-box}body{margin:0 auto;padding:30px 5%;max-width:1080px;font:17px/1.5 system-ui;background:#eef6f7;color:#113246}a{color:#026c80;text-underline-offset:4px}small,dt,nav{font:700 13px/1.5 system-ui;letter-spacing:1px;color:#136377}nav,.bar{display:flex;align-items:center;gap:12px;flex-wrap:wrap}nav{justify-content:space-between}h1{font-size:clamp(28px,5vw,47px);letter-spacing:-.04em;line-height:1.04;margin:32px 0 15px}p{margin:10px 0}section{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:24px 0}article{padding:24px;border-radius:20px;background:white}dt{text-transform:uppercase;margin-bottom:3px}dd{margin:0 0 16px}article:first-child{color:#efffff;background:#083648;align-self:start}svg{display:block;width:100%;margin:12px auto}button{background:#9df2d4;color:#082c3a;border:0;border-radius:11px;padding:12px 15px;font:bold 16px system-ui;cursor:pointer}button+button{background:#285567;color:white}label,footer{font-size:14px}input{vertical-align:middle;accent-color:#00ac94}input[type=range]{width:90px}output{color:#ffdc76;font-weight:700;font-size:23px}#msg{min-height:75px}article a{color:#97eeec}article small{color:#9df2d4}footer{padding:14px 0;border-top:1px solid #aac2ca}#scene{border-radius:16px;background:#124c5f}button:hover{outline:2px solid white}button:focus-visible{outline:3px solid orange}@media(max-width:760px){section{grid-template-columns:1fr}body{padding:18px}}
+#examples{margin:24px 0 16px;padding:20px;background:#083648;color:#efffff;border-radius:20px}
+#examples small,#examples a{color:#9df2d4}#examples p,#length{font-size:15px}
+#length{margin-left:auto;font-variant-numeric:tabular-nums}#screen{position:relative;margin:14px 0;aspect-ratio:16/9;background:#061b29;border-radius:10px;overflow:hidden}
+#screen iframe,#screen video,#open,#open img{width:100%;height:100%;display:block;border:0;object-fit:contain}
+#open span{position:absolute;bottom:8%;left:50%;transform:translateX(-50%);white-space:nowrap;background:#083648eb;padding:11px 18px;font-size:clamp(14px,2.1vw,18px);font-weight:bold;border-radius:12px}
+#choices{gap:8px;margin-bottom:16px}#choices button{text-align:left;font-size:15px;background:#214d60;color:white;flex:auto;padding:10px 12px}
+#choices button[aria-pressed=true]{color:#082c3a;background:#9df2d4}#choices span{display:block;font:600 13px/1.6 system-ui}
+#source{margin-right:auto}#again,#halt{padding:7px 12px;font-size:14px}#info{color:#ffdc76}#selectfile{display:block;padding-top:12px;border-top:1px solid #487482}
+#movie{margin:7px 0 0;max-width:100%}#examples [hidden]{display:none}
+section{display:block;margin:16px 0}article a{color:#026c80}article:first-child a{color:#97eeec}
+details{margin:14px 0}summary{cursor:pointer;font-weight:bold}details article{background:#083648;color:white;margin-top:12px}details article a{color:#97eeec}details svg{max-width:540px}
+@media(max-width:600px){#examples{padding:13px}#choices{gap:6px}#choices button{font-size:14px}#length{margin-left:0}#examples .bar{gap:8px}}
 </style>
 <nav><a href="../index.html">← Все механики</a><span>CLEAN A POOL　/　57　·　Развитие</span><a href="https://www.youtube.com/watch?v=alP7wMpYKDY&t=475s">07:55 ↗</a></nav>
 <h1>Достижение за площадь</h1><p>Продолжить снимать налёт до накопительного порога</p>
-<section><article><small>ПОВТОР ПЕРЕХОДА　/　СХЕМА</small>
+<div id="examples" aria-label="Примеры из записи">
+<div class="bar"><small>OVER SHOW　 /　 ЗАПИСЬ ИГРЫ</small><span id="length"></span></div>
+<div id="screen"><a id="open" target="_blank" rel="noopener"><img src="preview.jpg" alt="Кадр из первого фрагмента"><span>▶ Смотреть на YouTube</span></a></div>
+<div class="bar" id="choices"><button type="button" aria-pressed="true">Глубокая чистка<span>07:57–08:03</span></button></div>
+<div class="bar"><a id="source" target="_blank" rel="noopener">Открыть на YouTube ↗</a><button type="button" id="again">↻ Повторить</button><button type="button" id="halt">Стоп</button></div>
+<p id="info" role="status"></p>
+<p>Общий звук записи. Реплики автора и звуки игры слышны вместе. Визуальный отклик показан в самой игре.</p>
+<label id="selectfile">Можно выбрать полный ролик со звуком (18:56) на устройстве. Файл останется на вашем компьютере.<br><input type="file" id="movie" accept="video/*"></label>
+</div>
+<section>
+<article><dt>Условие</dt><dd>В работе уже водный пистолет</dd><dt>Отклик игры</dt><dd>Плашка «Глубокая чистка» за 1 000 квадратных блоков</dd><dt>Результат</dt><dd>Предложено забрать 5 изумрудов в лобби при 8/79 и 66,8% мойки</dd><dt>Граница наблюдения</dt><dd>Отличается от ежедневной задачи на 100. Единицы локализованы по-разному</dd><dt>Видеосвидетельства</dt><a href="https://www.youtube.com/watch?v=alP7wMpYKDY&t=475s">07:55</a> · <a href="https://www.youtube.com/watch?v=alP7wMpYKDY&t=480s">08:00</a></article></section>
+<details><summary>Схема перехода · синтезированный звук и музыка Sound</summary><article><small>ПОВТОР ПЕРЕХОДА　/　СХЕМА</small>
 <svg id="scene" viewBox="0 0 400 180" aria-label="Схема смены состояния">
 <defs><pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><rect width="30" height="30" stroke="#fff" opacity=".14" fill="none"/></pattern><clipPath id="cut"><rect x="22" y="25" width="356" height="130" rx="26"/></clipPath></defs>
 <g clip-path="url(#cut)"><rect width="400" height="180" fill="#159cb6"/><rect width="400" height="180" fill="url(#grid)"/><g id="layer"></g></g><g id="tool"></g></svg>
 <output aria-live="polite">1 000 блоков</output><p id="msg">В работе уже водный пистолет</p>
 <div class="bar"><button id="go">▶ Повторить</button><button id="stopper">Сброс</button></div><p class="bar"><label><input id="sound" type="checkbox" checked> Эффект</label><label><input id="music" type="checkbox" checked> Музыка</label><input aria-label="Громкость" type="range" min="0" max="1" value=".55" step=".05" id="vol"></p>
-<audio id="fx" src="action.wav" preload="auto"></audio><audio id="bg" src="cue.mp3" preload="auto"></audio><a href="action.wav">Звук</a>　<a href="cue.mp3">Заставка</a></article>
-<article><dt>Условие</dt><dd>В работе уже водный пистолет</dd><dt>Отклик игры</dt><dd>Плашка «Глубокая чистка» за 1 000 квадратных блоков</dd><dt>Результат</dt><dd>Предложено забрать 5 изумрудов в лобби при 8/79 и 66,8% мойки</dd><dt>Граница наблюдения</dt><dd>Отличается от ежедневной задачи на 100. Единицы локализованы по-разному</dd><dt>Видеосвидетельства</dt><a href="https://www.youtube.com/watch?v=alP7wMpYKDY&t=475s">07:55</a> · <a href="https://www.youtube.com/watch?v=alP7wMpYKDY&t=480s">08:00</a></article></section>
-<footer>Схема иллюстрирует переход за 1,4 с. Звук действия синтезирован, музыкальная заставка создана в Sound. Это иллюстрации для разбора. Оригинальный микс доступен в ролике OVER SHOW. Источник наблюдения — интерфейс и действия в кадре. Комментарии переданы по автоматическим субтитрам.</footer>
+<audio id="fx" src="action.wav" preload="auto"></audio><audio id="bg" src="cue.mp3" preload="auto"></audio><a href="action.wav">Звук</a>　<a href="cue.mp3">Заставка</a></article><footer>Схема иллюстрирует переход за 1,4 с. Звук действия синтезирован, музыкальная заставка создана в Sound. Это иллюстрации для разбора. Оригинальный микс доступен в ролике OVER SHOW. Источник наблюдения — интерфейс и действия в кадре. Комментарии переданы по автоматическим субтитрам.</footer></details>
 <script>
 const $=s=>document.querySelector(s),kind='coin',bg=$('#bg'),fx=$('#fx'),vol=$('#vol'),snd=$('#sound'),music=$('#music');
 let token=0,frame,finish;
@@ -40,4 +61,69 @@ for(let c of [vol,snd,music])c.oninput=volume;
 function reset(){token++;clearTimeout(finish);cancelAnimationFrame(frame);for(let a of [fx,bg]){a.pause();a.currentTime=0}draw(0);$('output').textContent='1 000 блоков';$('#msg').textContent='В работе уже водный пистолет'}
 $('#go').onclick=()=>{reset();volume();const v=token,start=performance.now();for(let a of [fx,bg])a.play().catch(()=>{});$('#msg').textContent='Плашка «Глубокая чистка» за 1 000 квадратных блоков';function run(now){if(v!==token)return;let p=Math.min(1,(now-start)/1400);draw(p);if(p<1)frame=requestAnimationFrame(run);else{$('output').textContent='+5 в лобби';$('#msg').textContent='Предложено забрать 5 изумрудов в лобби при 8/79 и 66,8% мойки'}}finish=setTimeout(()=>{if(v===token){cancelAnimationFrame(frame);run(start+1401)}},1400);frame=requestAnimationFrame(run)}
 $('#stopper').onclick=reset;window.onpagehide=reset;reset()
+</script>
+<script>
+(()=>{
+const list=[{"a": 477, "b": 483, "label": "Глубокая чистка", "name": "clip-01.mp4", "stamp": "07:57–08:03", "url": "https://www.youtube.com/watch?v=alP7wMpYKDY&t=477s"}], packed=false, screen=$('#screen'), poster=$('#open'), file=$('#movie'), msg=$('#info'), demo=$('details'), again=$('#again'), stop=$('#halt'), options=[...document.querySelectorAll('#choices button')];
+const web=/^https?:$/.test(location.protocol);
+let selected=0,local='',media=null;
+function clear(){
+  if(media instanceof HTMLVideoElement){media.pause();media.removeAttribute('src');media.load()}
+  screen.replaceChildren();media=null
+}
+function show(index,start){
+  clear();selected=index;
+  if(start){reset();demo.open=false}
+  const {a,b,name,url,stamp}=list[index];
+  options.forEach((el,j)=>el.setAttribute('aria-pressed',j===index));
+  $('#length').textContent=stamp+'　·　'+(b-a)+' с';
+  $('#source').href=poster.href=url;
+  msg.textContent='';
+  again.hidden=stop.hidden=false;
+  function fallback(text){
+    clear();screen.append(poster);again.hidden=stop.hidden=true;msg.textContent=text
+  }
+  if(local||packed){
+    const v=document.createElement('video');media=v;v.controls=true;v.playsInline=true;v.preload='metadata';
+    if(index===0)v.poster='preview.jpg';
+    screen.append(v);
+    const from=local?a:0,to=local?b:b-a;
+    function play(){v.play().catch(()=>{if(media===v)msg.textContent='Нажмите ▶ в плеере.'})}
+    v.onloadedmetadata=()=>{
+      if(media!==v)return;
+      if(local&&Math.abs(v.duration-1136.27)>2){fallback('Длина файла отличается от 18:56. Выберите полную запись OVER SHOW.');return}
+      v.currentTime=from;
+      if(start)play()
+    };
+    v.onplay=()=>{reset();demo.open=false;msg.textContent='';if(v.currentTime>=to-.03||v.currentTime<from-.05)v.currentTime=from};
+    function limit(){
+      if(media!==v||v.paused)return;
+      if(v.currentTime>=to){v.pause();return}
+      if(v.requestVideoFrameCallback)v.requestVideoFrameCallback(limit)
+    }
+    if(local){
+      v.onplaying=limit;
+      v.ontimeupdate=()=>{if(v.currentTime>=to)v.pause()};
+      v.onseeking=()=>{if(v.currentTime<from-.05||v.currentTime>to+.1)v.currentTime=from};
+    }
+    v.onerror=()=>{if(media===v)fallback(local?'Браузер не смог открыть файл. Выберите MP4 с видео H.264 и звуком AAC.':'Фрагмент недоступен. Проверьте, что MP4 распакован рядом с карточкой.')};
+    v.src=local||name
+  }else if(web){
+    const f=document.createElement('iframe');media=f;f.title=options[index].textContent;f.referrerPolicy='strict-origin-when-cross-origin';f.allow='autoplay; fullscreen; picture-in-picture';
+    f.src='https://www.youtube.com/embed/alP7wMpYKDY?start='+a+'&end='+b+'&playsinline=1&rel=0&autoplay='+(start?1:0);
+    screen.append(f)
+  }else{
+    fallback('YouTube откроется с начала фрагмента. Остановите просмотр на '+stamp.split('–')[1]+'. Для автоматической остановки выберите исходный файл ниже.');
+    if(start)window.open(url,'_blank','noopener')
+  }
+}
+options.forEach((el,j)=>el.onclick=()=>show(j,true));
+again.onclick=()=>show(selected,true);
+stop.onclick=()=>show(selected,false);
+file.onchange=()=>{if(local)URL.revokeObjectURL(local);local=file.files.length?URL.createObjectURL(file.files[0]):'';show(selected,true)};
+demo.ontoggle=()=>{if(!demo.open)reset();else if(media)show(selected,false)};
+$('#go').addEventListener('click',()=>{if(media instanceof HTMLVideoElement)media.pause()});
+window.addEventListener('pagehide',()=>{if(media instanceof HTMLVideoElement)media.pause()});
+show(0,false)
+})()
 </script></html>
