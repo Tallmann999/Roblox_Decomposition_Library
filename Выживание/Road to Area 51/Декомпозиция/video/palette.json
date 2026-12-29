@@ -1,0 +1,111 @@
+{
+ "kind": "palette",
+ "title": "Цветовые ориентиры рейса",
+ "note": "Медианы участков 9 × 9 пикселей. Цвет содержит свет и обработку записи.",
+ "swatches": [
+  {
+   "label": "Охристый грунт у обломка",
+   "frame_file": "frames/F000070000.jpg",
+   "x": 1057,
+   "y": 194,
+   "radius": 4,
+   "evidence": "E014"
+  },
+  {
+   "label": "Корпус бака",
+   "frame_file": "frames/F000085000.jpg",
+   "x": 544,
+   "y": 181,
+   "radius": 4,
+   "evidence": "E016"
+  },
+  {
+   "label": "Подложка верстака",
+   "frame_file": "frames/F000100000.jpg",
+   "x": 948,
+   "y": 110,
+   "radius": 4,
+   "evidence": "E019"
+  },
+  {
+   "label": "Кнопка сборки",
+   "frame_file": "frames/F000100000.jpg",
+   "x": 1075,
+   "y": 626,
+   "radius": 4,
+   "evidence": "E019"
+  },
+  {
+   "label": "Панель топлива",
+   "frame_file": "frames/F000345000.jpg",
+   "x": 743,
+   "y": 256,
+   "radius": 4,
+   "evidence": "E055"
+  },
+  {
+   "label": "Шкала босса",
+   "frame_file": "frames/F000420000.jpg",
+   "x": 585,
+   "y": 71,
+   "radius": 4,
+   "evidence": "E063"
+  },
+  {
+   "label": "Асфальт",
+   "frame_file": "frames/F000420000.jpg",
+   "x": 827,
+   "y": 591,
+   "radius": 4,
+   "evidence": "E063"
+  },
+  {
+   "label": "Тень в магазине",
+   "frame_file": "frames/F000805000.jpg",
+   "x": 995,
+   "y": 261,
+   "radius": 4,
+   "evidence": "E103"
+  },
+  {
+   "label": "Карточка товара",
+   "frame_file": "frames/F001225000.jpg",
+   "x": 991,
+   "y": 311,
+   "radius": 4,
+   "evidence": "E144"
+  },
+  {
+   "label": "Корпус колонки",
+   "frame_file": "frames/F001355000.jpg",
+   "x": 846,
+   "y": 323,
+   "radius": 4,
+   "evidence": "E154"
+  },
+  {
+   "label": "Светлая стена лаборатории",
+   "frame_file": "frames/F001565000.jpg",
+   "x": 888,
+   "y": 184,
+   "radius": 4,
+   "evidence": "E174"
+  },
+  {
+   "label": "Жидкость в арене",
+   "frame_file": "frames/F001740000.jpg",
+   "x": 1084,
+   "y": 301,
+   "radius": 4,
+   "evidence": "E195"
+  },
+  {
+   "label": "Небо после побега",
+   "frame_file": "frames/F001785000.jpg",
+   "x": 961,
+   "y": 77,
+   "radius": 4,
+   "evidence": "E202"
+  }
+ ]
+}

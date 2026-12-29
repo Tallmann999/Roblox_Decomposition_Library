@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "title": "Road to Area 51",
+ "sources": [
+  {
+   "name": "ROBLOX ROAD TO AREA 51...mp4",
+   "kind": "videokonverter",
+   "frames": 206,
+   "duration": "00:30:06.552"
+  }
+ ],
+ "notes": [
+  "Английские субтитры распознаны автоматически, возможны ошибки. Время дано по монтажу. Данные не позволяют восстановить серверные правила или частоту выпадений."
+ ],
+ "links": [
+  {
+   "name": "Отчёт Word",
+   "file": "video/report.docx"
+  },
+  {
+   "name": "Расшифровка",
+   "file": "video/transcript.srt"
+  },
+  {
+   "name": "Покрытие",
+   "file": "video/coverage.csv"
+  },
+  {
+   "name": "Свидетельства",
+   "file": "video/evidence.csv"
+  }
+ ],
+ "counts": [
+  206,
+  23,
+  209,
+  93
+ ]
+}
