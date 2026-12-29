@@ -1,0 +1,43 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Выбор валюты и проба инструмента · Clean a Pool</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:30px 5%;max-width:1080px;font:17px/1.5 system-ui;background:#eef6f7;color:#113246}a{color:#026c80;text-underline-offset:4px}small,dt,nav{font:700 13px/1.5 system-ui;letter-spacing:1px;color:#136377}nav,.bar{display:flex;align-items:center;gap:12px;flex-wrap:wrap}nav{justify-content:space-between}h1{font-size:clamp(28px,5vw,47px);letter-spacing:-.04em;line-height:1.04;margin:32px 0 15px}p{margin:10px 0}section{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:24px 0}article{padding:24px;border-radius:20px;background:white}dt{text-transform:uppercase;margin-bottom:3px}dd{margin:0 0 16px}article:first-child{color:#efffff;background:#083648;align-self:start}svg{display:block;width:100%;margin:12px auto}button{background:#9df2d4;color:#082c3a;border:0;border-radius:11px;padding:12px 15px;font:bold 16px system-ui;cursor:pointer}button+button{background:#285567;color:white}label,footer{font-size:14px}input{vertical-align:middle;accent-color:#00ac94}input[type=range]{width:90px}output{color:#ffdc76;font-weight:700;font-size:23px}#msg{min-height:75px}article a{color:#97eeec}article small{color:#9df2d4}footer{padding:14px 0;border-top:1px solid #aac2ca}#scene{border-radius:16px;background:#124c5f}button:hover{outline:2px solid white}button:focus-visible{outline:3px solid orange}@media(max-width:760px){section{grid-template-columns:1fr}body{padding:18px}}
+</style>
+<nav><a href="../index.html">← Все механики</a><span>CLEAN A POOL　/　25　·　Экономика</span><a href="https://www.youtube.com/watch?v=alP7wMpYKDY&t=433s">07:13 ↗</a></nav>
+<h1>Выбор валюты и проба инструмента</h1><p>Открыть окно покупки инструмента сеанса</p>
+<section><article><small>ПОВТОР ПЕРЕХОДА　/　СХЕМА</small>
+<svg id="scene" viewBox="0 0 400 180" aria-label="Схема смены состояния">
+<defs><pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><rect width="30" height="30" stroke="#fff" opacity=".14" fill="none"/></pattern><clipPath id="cut"><rect x="22" y="25" width="356" height="130" rx="26"/></clipPath></defs>
+<g clip-path="url(#cut)"><rect width="400" height="180" fill="#159cb6"/><rect width="400" height="180" fill="url(#grid)"/><g id="layer"></g></g><g id="tool"></g></svg>
+<output aria-live="polite">275,1 монеты</output><p id="msg">Выбран заблокированный водный пистолет</p>
+<div class="bar"><button id="go">▶ Повторить</button><button id="stopper">Сброс</button></div><p class="bar"><label><input id="sound" type="checkbox" checked> Эффект</label><label><input id="music" type="checkbox" checked> Музыка</label><input aria-label="Громкость" type="range" min="0" max="1" value=".55" step=".05" id="vol"></p>
+<audio id="fx" src="action.wav" preload="auto"></audio><audio id="bg" src="cue.mp3" preload="auto"></audio><a href="action.wav">Звук</a>　<a href="cue.mp3">Заставка</a></article>
+<article><dt>Условие</dt><dd>Выбран заблокированный водный пистолет</dd><dt>Отклик игры</dt><dd>На выбор 250 монет, 49 Robux, отмена и кнопка пробы</dd><dt>Результат</dt><dd>Дальше пистолет в слоте 2. Монетный путь согласуется с балансом</dd><dt>Граница наблюдения</dt><dd>Нет чека Robux, пробу не запускали, её длительность неизвестна</dd><dt>Видеосвидетельства</dt><a href="https://www.youtube.com/watch?v=alP7wMpYKDY&t=433s">07:13</a> · <a href="https://www.youtube.com/watch?v=alP7wMpYKDY&t=442s">07:22</a> · <a href="https://www.youtube.com/watch?v=alP7wMpYKDY&t=451s">07:31</a></article></section>
+<footer>Схема иллюстрирует переход за 1,4 с. Звук действия синтезирован, музыкальная заставка создана в Sound. Это иллюстрации для разбора. Оригинальный микс доступен в ролике OVER SHOW. Источник наблюдения — интерфейс и действия в кадре. Комментарии переданы по автоматическим субтитрам.</footer>
+<script>
+const $=s=>document.querySelector(s),kind='coin',bg=$('#bg'),fx=$('#fx'),vol=$('#vol'),snd=$('#sound'),music=$('#music');
+let token=0,frame,finish;
+const circle=(x,y,r,c)=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+c+'"/>',box=(x,y,w,h,c)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="6" fill="'+c+'"/>',line=(x,y,a,b,c,w)=>'<path d="M'+x+' '+y+' L'+a+' '+b+'" stroke="'+c+'" stroke-width="'+w+'" stroke-linecap="round"/>';
+function draw(p){
+let l='',t='',x=44+310*p,y=90+26*Math.sin(6*p),gold='#ffcc54',mint='#96f8cf',ink='#153948',soil='#446247',foam='#dafefe';
+if(['wipe','dirt','spray','scan','net','water','drain','route','team'].includes(kind)){
+for(let i=0;i<36;i++){let a=35+i%12*30,b=41+Math.floor(i/12)*47;
+if(kind==='route'||kind==='team')continue;
+if(kind==='drain'||kind==='water'){if(i===0)l+=box(0,20+135*(kind==='water'?1-p:p),420,149,'#68e0ee');continue}
+if(kind==='scan'){if(i===21)l+=circle(a,b,13,soil)+circle(a,b,8,gold);continue}
+if(a>x-10&&kind!=='dirt')l+=kind==='net'?(i%4? '':circle(a,b,8,i%3?gold:'#f27968')):circle(a,b,24+(i%7),soil)
+}
+if(kind==='net')t=line(x,y,x+72,190,ink,9)+box(x-25,y-23,50,45,mint)+circle(x,y,15,'#20897a')+circle(x,y,8,gold);
+if(kind==='wipe'||kind==='dirt')t=line(x,40,x,144,ink,31)+line(x,41,x,134,kind==='dirt'&&p>.55?soil:gold,26);
+if(kind==='spray'){t=line(202,180,x,92,foam,8);for(let i=0;i<16;i++)t+=circle(x+Math.sin(i+p*9)*19,40+6*i,3,foam)}
+if(kind==='scan')t=circle(305,88,23+Math.sin(p*15)*5,ink)+circle(305,88,15,gold)+line(x,20,x,160,mint,4);
+if(kind==='water'||kind==='drain')t=circle(200,88,31,ink)+line(200-23*Math.cos(p*8),88-23*Math.sin(p*8),200+23*Math.cos(p*8),88+23*Math.sin(p*8),gold,9);
+if(kind==='route'||kind==='team'){for(let i=0;i<10;i++)l+=circle(54+32*i,90,4,foam);t=box(328,65,41,50,ink)+circle(x,90,17,gold);if(kind==='team')t+=circle(350-290*p,125,15,mint)}
+}else{for(let i=0;i<6;i++)l+=box(43+i*54,123-13*i,41,26+13*i,i/6<p?mint:ink);t=circle(x,91-64*p,20,gold)+circle(x,91-64*p,12,'#e9982f')}
+$('#layer').innerHTML=l;$('#tool').innerHTML=t
+}
+function volume(){fx.volume=Number(vol.value);bg.volume=Number(vol.value)*.32;fx.muted=!snd.checked;bg.muted=!music.checked}
+for(let c of [vol,snd,music])c.oninput=volume;
+function reset(){token++;clearTimeout(finish);cancelAnimationFrame(frame);for(let a of [fx,bg]){a.pause();a.currentTime=0}draw(0);$('output').textContent='275,1 монеты';$('#msg').textContent='Выбран заблокированный водный пистолет'}
+$('#go').onclick=()=>{reset();volume();const v=token,start=performance.now();for(let a of [fx,bg])a.play().catch(()=>{});$('#msg').textContent='На выбор 250 монет, 49 Robux, отмена и кнопка пробы';function run(now){if(v!==token)return;let p=Math.min(1,(now-start)/1400);draw(p);if(p<1)frame=requestAnimationFrame(run);else{$('output').textContent='Два способа';$('#msg').textContent='Дальше пистолет в слоте 2. Монетный путь согласуется с балансом'}}finish=setTimeout(()=>{if(v===token){cancelAnimationFrame(frame);run(start+1401)}},1400);frame=requestAnimationFrame(run)}
+$('#stopper').onclick=reset;window.onpagehide=reset;reset()
+</script></html>
