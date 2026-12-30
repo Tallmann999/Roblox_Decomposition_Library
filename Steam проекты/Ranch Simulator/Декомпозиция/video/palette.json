@@ -1,0 +1,103 @@
+{
+ "kind": "palette",
+ "title": "Материалы ранчо и цвета интерфейса",
+ "note": "Медианы участков 9 × 9 пикселей. Цвет содержит свет и обработку записи.",
+ "swatches": [
+  {
+   "label": "Шапка магазина",
+   "frame_file": "keyframes/F000310000.jpg",
+   "x": 660,
+   "y": 40,
+   "radius": 4,
+   "evidence": "E019"
+  },
+  {
+   "label": "Фон витрины",
+   "frame_file": "keyframes/F000310000.jpg",
+   "x": 190,
+   "y": 220,
+   "radius": 4,
+   "evidence": "E019"
+  },
+  {
+   "label": "Кнопка выбора",
+   "frame_file": "keyframes/F000310000.jpg",
+   "x": 121,
+   "y": 452,
+   "radius": 4,
+   "evidence": "E019"
+  },
+  {
+   "label": "Бумага прайса",
+   "frame_file": "keyframes/F000510000.jpg",
+   "x": 620,
+   "y": 245,
+   "radius": 4,
+   "evidence": "E032"
+  },
+  {
+   "label": "Конфликт",
+   "frame_file": "keyframes/F001970000.jpg",
+   "x": 180,
+   "y": 490,
+   "radius": 4,
+   "evidence": "E106"
+  },
+  {
+   "label": "План колодца",
+   "frame_file": "keyframes/F001990000.jpg",
+   "x": 920,
+   "y": 387,
+   "radius": 4,
+   "evidence": "E107"
+  },
+  {
+   "label": "Контур ограды",
+   "frame_file": "keyframes/F001210000.jpg",
+   "x": 1260,
+   "y": 442,
+   "radius": 4,
+   "evidence": "E074"
+  },
+  {
+   "label": "Стена склада",
+   "frame_file": "keyframes/F003850000.jpg",
+   "x": 1560,
+   "y": 310,
+   "radius": 4,
+   "evidence": "E223"
+  },
+  {
+   "label": "Пашня",
+   "frame_file": "keyframes/F004230000.jpg",
+   "x": 580,
+   "y": 535,
+   "radius": 4,
+   "evidence": "E246"
+  },
+  {
+   "label": "Подсолнухи",
+   "frame_file": "keyframes/F004230000.jpg",
+   "x": 1370,
+   "y": 675,
+   "radius": 4,
+   "evidence": "E246"
+  },
+  {
+   "label": "Список продажи",
+   "frame_file": "keyframes/F004710000.jpg",
+   "x": 870,
+   "y": 658,
+   "radius": 4,
+   "evidence": "E280"
+  },
+  {
+   "label": "Карточка итога",
+   "frame_file": "keyframes/F004710000.jpg",
+   "x": 1715,
+   "y": 260,
+   "radius": 4,
+   "evidence": "E280"
+  }
+ ]
+}
