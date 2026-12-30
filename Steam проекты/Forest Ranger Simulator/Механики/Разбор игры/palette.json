@@ -1,0 +1,55 @@
+{
+  "kind": "palette",
+  "title": "Цвет в кадре",
+  "note": "Медианы площадок 9 × 9 пикселей с учётом освещения и сжатия видео.",
+  "swatches": [
+    {
+      "label": "Стена дома",
+      "frame_file": "keyframes/F000205000.jpg",
+      "x": 780,
+      "y": 210,
+      "radius": 4,
+      "evidence": "E0205"
+    },
+    {
+      "label": "Мох в траве",
+      "frame_file": "keyframes/F000705000.jpg",
+      "x": 746,
+      "y": 432,
+      "radius": 4,
+      "evidence": "E0705"
+    },
+    {
+      "label": "Упаковка",
+      "frame_file": "keyframes/F000705000.jpg",
+      "x": 659,
+      "y": 400,
+      "radius": 4,
+      "evidence": "E0705"
+    },
+    {
+      "label": "Мешок",
+      "frame_file": "keyframes/F000842000.jpg",
+      "x": 314,
+      "y": 577,
+      "radius": 4,
+      "evidence": "E0842"
+    },
+    {
+      "label": "Поле письма",
+      "frame_file": "keyframes/F000845000.jpg",
+      "x": 732,
+      "y": 409,
+      "radius": 4,
+      "evidence": "E0845"
+    },
+    {
+      "label": "Ночная метка",
+      "frame_file": "keyframes/F001052000.jpg",
+      "x": 650,
+      "y": 390,
+      "radius": 4,
+      "evidence": "E1052"
+    }
+  ]
+}

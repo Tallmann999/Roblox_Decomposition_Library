@@ -3,6 +3,16 @@
 
 #tags/коллекция · [Карта архива](../README.md)
 
+## [Ranger’s Path National Park Simulator](../Игры/rangers-path-national-park-simulator.md)
+
+Рейнджер сначала делает парк пригодным для посетителей, затем отвечает за то, что в нём происходит. На одной поляне игрок чинит столы, документирует результат и позднее проверяет пропуска отдыхающих.
+
+- [Ranger’s Path National Park Simulator · 07 Неоткрытые виды · 12:30](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/07%20Неоткрытые%20виды/README.md) — Открыть Lexicon → Сетка животных содержит силуэты и рамку выделения. Есть цель для будущей съёмки.
+- [Ranger’s Path National Park Simulator · 34 Поведение медведя · 34:20](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/34%20Поведение%20медведя/README.md) — Сфотографировать его на поляне → Справа уведомление New Observation для American Black Bear, отмечено движение и предложено открыть Lexicon.
+- [Ranger’s Path National Park Simulator · 53 Коллекция поведения · 46:50](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/53%20Коллекция%20поведения/README.md) — Рассмотреть карточку горного кролика → У вида иллюстрация, описание и отдельные Movement, Rest и Awareness. Выделена Awareness.
+- [Ranger’s Path National Park Simulator · 54 Сетка открытий · 47:00](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/54%20Сетка%20открытий/README.md) — Вернуться к животным → Рядом с цветными изображениями остаются серые силуэты.
+- [Ranger’s Path National Park Simulator · 55 Растения и места · 47:30](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/55%20Растения%20и%20места/README.md) — Переключиться на ориентиры → Вместо растения сетка Landmarks, в ней есть нераскрытые изображения.
+- [Ranger’s Path National Park Simulator · 66 Опознание Lake Kiku · 59:27](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/66%20Опознание%20Lake%20Kiku/README.md) — Сфотографировать озеро с площадки → Справа Landmarks Identified, название Lake Kiku и команда открыть Lexicon.
 ## [Станьте финальным боссом](../Игры/final-boss.md)
 
 Правитель замка собирает гарнизон против отрядов героев. Пока скелеты держат ворота, у игрока есть время выбирать подкрепления. Если строй распадается, приходится лично выходить с оружием.

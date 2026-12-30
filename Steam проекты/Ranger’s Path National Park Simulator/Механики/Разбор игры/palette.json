@@ -1,0 +1,55 @@
+{
+  "kind": "palette",
+  "title": "Цвет в кадре",
+  "note": "Медианы площадок 9 × 9 пикселей с учётом освещения и сжатия видео.",
+  "swatches": [
+    {
+      "label": "Тень под деревом",
+      "frame_file": "keyframes/F001790000.jpg",
+      "x": 275,
+      "y": 215,
+      "radius": 4,
+      "evidence": "E1790"
+    },
+    {
+      "label": "Трава у тропы",
+      "frame_file": "keyframes/F001790000.jpg",
+      "x": 392,
+      "y": 288,
+      "radius": 4,
+      "evidence": "E1790"
+    },
+    {
+      "label": "Доска стола",
+      "frame_file": "keyframes/F001464000.jpg",
+      "x": 367,
+      "y": 211,
+      "radius": 4,
+      "evidence": "E1464"
+    },
+    {
+      "label": "Куртка гостя",
+      "frame_file": "keyframes/F002160000.jpg",
+      "x": 469,
+      "y": 254,
+      "radius": 4,
+      "evidence": "E2160"
+    },
+    {
+      "label": "Вода озера",
+      "frame_file": "keyframes/F003567000.jpg",
+      "x": 520,
+      "y": 279,
+      "radius": 4,
+      "evidence": "E3567"
+    },
+    {
+      "label": "Вечерняя трава",
+      "frame_file": "keyframes/F002629000.jpg",
+      "x": 200,
+      "y": 362,
+      "radius": 4,
+      "evidence": "E2629"
+    }
+  ]
+}

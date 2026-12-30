@@ -1,0 +1,26 @@
+{
+  "id": "42",
+  "dir": "42 Достижение Eagle Eye",
+  "a": 842,
+  "b": 845,
+  "title": "Достижение Eagle Eye",
+  "group": "Сортировочный двор",
+  "tags": [
+    "награда",
+    "прогрессия"
+  ],
+  "condition": "После выгрузки строка цели ещё видна.",
+  "action": "Дождаться итогового окна.",
+  "result": "Зелёный индикатор, Quest Finished, запись в блокноте, 1 exp point и достижение Eagle Eye.",
+  "test": "Наличие достижения не доказывает разблокировку Q.",
+  "time": "14:05",
+  "sound_start": 841.25,
+  "sound_duration": 1.12,
+  "sound_note": "Последний удар, короткий звон и птицы перед итоговым окном.",
+  "source": "https://www.youtube.com/watch?v=TmOwVNloF1o&t=842s",
+  "audio": "mix.wav",
+  "frames": [
+    "before.jpg",
+    "after.jpg"
+  ]
+}

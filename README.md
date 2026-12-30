@@ -4,6 +4,10 @@
 
 **[Карта игр и тегов](Архив/README.md)** · **[Связи между механиками](Архив/Связи.md)** · [Как добавить игру](GUIDE.md) · [Инструкция для Codex](AGENTS.md)
 
+## [Steam проекты](Steam%20проекты/README.md)
+
+[Forest Ranger Simulator](Steam%20проекты/Forest%20Ranger%20Simulator/README.md) · [Ranger’s Path National Park Simulator](Steam%20проекты/Ranger%E2%80%99s%20Path%20National%20Park%20Simulator/README.md) · 127 карточек с примерами звука.
+
 ## Реальные симуляторы
 
 Чтобы пополнить архив, загрузите папку игры в раздел на ветке `main`. Достаточно [описания и карточек в Markdown](GUIDE.md). [GitHub Actions](https://github.com/Tallmann999/Roblox_Decomposition/actions/workflows/archive.yml) обновит карту, теги и подсказки для поиска похожих механик. Полный каталог находится в [карте](Архив/README.md).

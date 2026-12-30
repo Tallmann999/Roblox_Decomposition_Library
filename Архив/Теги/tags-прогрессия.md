@@ -3,6 +3,30 @@
 
 #tags/прогрессия · [Карта архива](../README.md)
 
+## [Forest Ranger Simulator](../Игры/forest-ranger-simulator.md)
+
+Лесник возвращает порядок на туристических стоянках. В лесу он решает, что положить в ограниченный мешок. Во дворе это решение превращается в доход, расход или второй круг ручной сортировки.
+
+- [Forest Ranger Simulator · 16 Витрина чертежей · 04:45](../../Steam%20проекты/Forest%20Ranger%20Simulator/Механики/16%20Витрина%20чертежей/README.md) — Приблизиться к стенду → Видны силуэты инструментов и ряд изображений с замками.
+- [Forest Ranger Simulator · 17 Ступени разблокировки · 04:55](../../Steam%20проекты/Forest%20Ranger%20Simulator/Механики/17%20Ступени%20разблокировки/README.md) — Навести взгляд на разные листы → Рядом с рисунками видны красные замки с римскими цифрами и выделение листа.
+- [Forest Ranger Simulator · 42 Достижение Eagle Eye · 14:05](../../Steam%20проекты/Forest%20Ranger%20Simulator/Механики/42%20Достижение%20Eagle%20Eye/README.md) — Дождаться итогового окна → Зелёный индикатор, Quest Finished, запись в блокноте, 1 exp point и достижение Eagle Eye.
+## [Ranger’s Path National Park Simulator](../Игры/rangers-path-national-park-simulator.md)
+
+Рейнджер сначала делает парк пригодным для посетителей, затем отвечает за то, что в нём происходит. На одной поляне игрок чинит столы, документирует результат и позднее проверяет пропуска отдыхающих.
+
+- [Ranger’s Path National Park Simulator · 07 Неоткрытые виды · 12:30](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/07%20Неоткрытые%20виды/README.md) — Открыть Lexicon → Сетка животных содержит силуэты и рамку выделения. Есть цель для будущей съёмки.
+- [Ranger’s Path National Park Simulator · 08 Журнал смены · 12:40](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/08%20Журнал%20смены/README.md) — Перейти в Office → Указаны First Trail, завершённое знакомство, 0 рабочих дней и 1/2 зон. Рядом карта.
+- [Ranger’s Path National Park Simulator · 19 Обслуживание маршрутов · 21:40](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/19%20Обслуживание%20маршрутов/README.md) — Закончить этап и прочитать следующий экран → Появляется обучение обслуживанию троп с картой.
+- [Ranger’s Path National Park Simulator · 22 Шесть единиц мусора · 24:24](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/22%20Шесть%20единиц%20мусора/README.md) — Закончить сбор, перейти к столику → Зачёркнуто 6/6 Clear Litter. Одновременно остаётся 0/2 Repair Park Fixtures.
+- [Ranger’s Path National Park Simulator · 26 Переход к открытию парка · 26:20](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/26%20Переход%20к%20открытию%20парка/README.md) — Проверить следующую цель и часы → Появилось Open the Park. Снизу вместо плана виден циферблат 12:23.
+- [Ranger’s Path National Park Simulator · 32 Последний маркер · 31:35](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/32%20Последний%20маркер/README.md) — Закончить расчистку и перечитать список → Строка 2/2 зачёркнута, текущая цель Repair Trail Marker. Сверху уровень 3.
+- [Ranger’s Path National Park Simulator · 38 Первый зачёт · 36:20](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/38%20Первый%20зачёт/README.md) — Завершить разговор с первым гостем → В списке уже 1/5, доступен следующий посетитель.
+- [Ranger’s Path National Park Simulator · 43 Продвижение после решения · 38:35](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/43%20Продвижение%20после%20решения/README.md) — Закончить проверку → Список показывает 4/5. В лагере ещё есть гости.
+- [Ranger’s Path National Park Simulator · 51 Завершение спасения · 43:55](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/51%20Завершение%20спасения/README.md) — Проверить список и продолжить маршрут → Панель поиска исчезает, рейнджер идёт дальше при 19:15.
+- [Ranger’s Path National Park Simulator · 54 Сетка открытий · 47:00](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/54%20Сетка%20открытий/README.md) — Вернуться к животным → Рядом с цветными изображениями остаются серые силуэты.
+- [Ranger’s Path National Park Simulator · 58 Сон до утра · 49:50](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/58%20Сон%20до%20утра/README.md) — Закончить день → Дата изменилась с 02-16 на 02-17. Часы 07:30, сон зачёркнут, новая цель — шляпа.
+- [Ranger’s Path National Park Simulator · 59 Шляпа рейнджера · 50:03](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/59%20Шляпа%20рейнджера/README.md) — Подойти к месту выдачи шляпы → На герое широкополая шляпа. Подсказка H разрешает снимать и надевать её.
+- [Ranger’s Path National Park Simulator · 63 Открытие The Featherpost · 55:30](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/63%20Открытие%20The%20Featherpost/README.md) — Подойти к строению → Верхнее уведомление фиксирует обнаружение The Featherpost. Цель найти смотровую сохраняется.
 ## [99 Nights in the Forest](../Игры/99-nights-in-the-forest.md)
 
 Игрок превращает место у костра в лагерь, который снабжает его едой, топливом и защитой. После каждой вылазки он решает, направить добычу на расширение карты, развитие производства или страховку от гибели.
