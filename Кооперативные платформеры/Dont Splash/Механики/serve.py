@@ -6,13 +6,16 @@ from urllib.parse import unquote,urlsplit
 root=Path(__file__).resolve().parent
 types={'index.html':'text/html; charset=utf-8','preview.jpg':'image/jpeg','episode.mp4':'video/mp4','player.js':'text/javascript; charset=utf-8','cue.wav':'audio/wav'}
 types['moment.mp4']='video/mp4'
+concept='Don’t Splash — интерактивный концепт.html'
+types[concept]='text/html; charset=utf-8'
 class View(BaseHTTPRequestHandler):
  def do_GET(self):
   if self.headers.get('Host')!=host:return self.send_error(403)
   rel=unquote(urlsplit(self.path).path).lstrip('/') or 'index.html'
   path=(root/rel).resolve()
   if not path.is_relative_to(root) or path.name not in types:return self.send_error(404)
-  if path.is_file(): data=path.read_bytes()
+  if rel==concept:data=(root.parent/concept).read_bytes()
+  elif path.is_file(): data=path.read_bytes()
   elif path.suffix=='.mp4' and (path.parent/'Видео.zip').is_file():
    with zipfile.ZipFile(path.parent/'Видео.zip') as archive:data=archive.read(path.name)
   else:return self.send_error(404)
