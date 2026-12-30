@@ -1,0 +1,24 @@
+{
+ "id": "006",
+ "group": "Первая добыча",
+ "title": "Вылупление у объекта",
+ "tags": [
+  "коллекция",
+  "награда"
+ ],
+ "a": 20,
+ "b": 25,
+ "condition": "У яйца есть команда Hatch по E.",
+ "action": "Открыть готовое яйцо на участке.",
+ "result": "Показаны Common, Golden Chicken, $3/s и новая цель Place your Pet!",
+ "test": "Первый результат фиксирован или выбран случайно?",
+ "folder": "006 Вылупление у объекта",
+ "source": "Went From Noob To Master In Roblox Steal An Egg!.mp4",
+ "before": "../Кадры/F000020000.jpg",
+ "after": "../Кадры/F000025000.jpg",
+ "mix": "../Звук/006.wav",
+ "interval": [
+  23,
+  27
+ ]
+}

@@ -1,0 +1,12 @@
+﻿offer,price,currency,benefit,duration,note,status,evidence
+Дорожка · 1 → 2,18,Robux,Уровень тренажёра,Не указан,Ценник в 00:55. Списание Robux не показано.,observed,E020
+Дорожка · 5 → 6,180,Robux,Уровень тренажёра,Не указан,Ценник в 03:17. Списание Robux не показано.,observed,E055
+Дорожка · 8 → 9,720,Robux,Уровень тренажёра,Не указан,Ценник в 12:48. Списание Robux не показано.,observed,E161
+Trail Shop · Green,18,Robux,×2,Не указан,Ценник в 01:08. Списание Robux не показано.,observed,E024
+Trail Shop · Blue,27,Robux,"×2,5",Не указан,Ценник в 01:08. Списание Robux не показано.,observed,E024
+Trail Shop · Purple,45,Robux,×3,Не указан,Ценник в 03:19. Списание Robux не показано.,observed,E057
+Trail Shop · Golden,72,Robux,"×3,5",Не указан,Ценник в 03:20. Списание Robux не показано.,observed,E058
+Trail Shop · Red,108,Robux,×4,Не указан,Ценник в 03:22. Списание Robux не показано.,observed,E060
+×1K Speed,585,Robux,Усиление скорости,Не указан,"Кнопка слева под Shop, 17:25",observed,E203
+Skip Growth,,Неизвестна,Пропуск роста,Не указан,"Видна команда, нужен экран подтверждения",unknown,E043
+Grow All,,Неизвестна,Группа яиц,Не указан,Условия и цена не показаны,unknown,E141

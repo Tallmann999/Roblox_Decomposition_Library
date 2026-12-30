@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "title": "Steal an Egg",
+ "sources": [
+  {
+   "name": "Went From Noob To Master In Roblox Steal An Egg!.mp4",
+   "kind": "videokonverter",
+   "frames": 242,
+   "duration": "00:21:02.688"
+  }
+ ],
+ "notes": [
+  "В SRT пересказаны экранные комментарии автора. Отдельная речь ведущего не выявлена. Время дано по монтажу. Данные не позволяют восстановить серверные правила или частоту выпадений."
+ ],
+ "links": [
+  {
+   "name": "Отчёт Word",
+   "file": "video/report.docx"
+  },
+  {
+   "name": "Титры автора · RU",
+   "file": "video/transcript.srt"
+  },
+  {
+   "name": "Покрытие",
+   "file": "video/coverage.csv"
+  },
+  {
+   "name": "Свидетельства",
+   "file": "video/evidence.csv"
+  }
+ ],
+ "counts": [
+  242,
+  22,
+  245,
+  108
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "group": "Загон и состав",
+ "title": "Смена активного следа",
+ "tags": [
+  "магазин",
+  "улучшение"
+ ],
+ "a": 200,
+ "b": 201,
+ "condition": "У Purple стоит Unequip, у Golden кнопка за $30M.",
+ "action": "Выбрать Golden Trail и проверить обе карточки.",
+ "result": "На Golden уже Unequip, на Purple — Equip. Внизу виден расход $30M.",
+ "test": "Сохраняется ли прошлый след в коллекции после смены?",
+ "id": "035",
+ "folder": "035 Смена активного следа",
+ "source": "Went From Noob To Master In Roblox Steal An Egg!.mp4",
+ "before": "../Кадры/F000200000.jpg",
+ "after": "../Кадры/F000201000.jpg",
+ "mix": "../Звук/035.wav",
+ "interval": [
+  199,
+  203
+ ]
+}

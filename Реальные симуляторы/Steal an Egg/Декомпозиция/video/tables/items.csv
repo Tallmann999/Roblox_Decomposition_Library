@@ -1,0 +1,32 @@
+﻿item,acquisition,effect,limits,status,evidence
+Golden Chicken,00:25 · Common,$3/с,Вероятность и формула ставки неизвестны,observed,E011
+Duckling,02:35 · Common,$16/с,Вероятность и формула ставки неизвестны,observed,E043
+Sand Spider,02:50 · Mythic,$221K/с,Вероятность и формула ставки неизвестны,observed,E046
+Rainbow Crocodile,04:45 · Epic,$10K/с,Вероятность и формула ставки неизвестны,observed,E075
+Polar Bear,04:50 · Legendary,$15K/с,Вероятность и формула ставки неизвестны,observed,E076
+Sand Spider,05:00 · Mythic,$223K/с,Вероятность и формула ставки неизвестны,observed,E078
+Chillin Chilli,05:40 · Mythic,$425K/с,Вероятность и формула ставки неизвестны,observed,E086
+Orca,06:45 · Mythic,$548K/с,Вероятность и формула ставки неизвестны,observed,E095
+Whale Shark,08:05 · Cosmic,$1.4M/с,Вероятность и формула ставки неизвестны,observed,E109
+Ice Dragon,08:10 · Панель,$105.5M/с,Вероятность и формула ставки неизвестны,observed,E110
+King Mammoth,09:35 · Cosmic · титр автора,$760K/с,Вероятность и формула ставки неизвестны,observed,E123
+Royal Sphinx,09:45 · Cosmic,$500K/с,Вероятность и формула ставки неизвестны,observed,E125
+Silver Ice Dragon,10:15 · Eternal,$424M/с,Вероятность и формула ставки неизвестны,observed,E130
+Tralaledon,11:15 · Secret,$131M/с,Вероятность и формула ставки неизвестны,observed,E143
+Cerberus,11:20 · Secret,$12M/с,Вероятность и формула ставки неизвестны,observed,E144
+TRex,11:25 · Secret,$52M/с,Вероятность и формула ставки неизвестны,observed,E145
+Mosasaurus,12:40 · Eternal,$305M/с,Вероятность и формула ставки неизвестны,observed,E159
+Kraken,13:20 · Secret,$24M/с,Вероятность и формула ставки неизвестны,observed,E168
+Polar Bear,13:55 · Панель,$784.1K/с,Вероятность и формула ставки неизвестны,observed,E172
+Cosmic Dragon,19:25 · Secret,$128M/с,Вероятность и формула ставки неизвестны,observed,E226
+TRex,19:35 · Secret,$598.8M/с,Вероятность и формула ставки неизвестны,observed,E227
+Cosmic Skeleton Boss,19:45 · Secret,$86M/с,Вероятность и формула ставки неизвестны,observed,E228
+Lava Dragon,19:55 · Eternal,$181M/с,Вероятность и формула ставки неизвестны,observed,E230
+Ice Dragon,20:05 · Eternal,$115M/с,Вероятность и формула ставки неизвестны,observed,E232
+Golden Mosasaurus,20:10 · Eternal,$909M/с,Вероятность и формула ставки неизвестны,observed,E233
+Cosmic Dragon,20:15 · Secret,$255M/с,Вероятность и формула ставки неизвестны,observed,E234
+Бита,Первый слот,Блокировка на базе,Сила удара,observed,E015
+Ловушка,Поле,TRAPPED 6s,Способ установки,observed,E149
+Snow Egg,All Items,Видны крылья и масса,Шанс варианта,observed,E104
+Fuse Machine,Рядом с SELL,2/3,Рецепт и результат,observed,E203
+Grey Trail,Витрина,"×1,5 Speed",Начальная цена,observed,E024

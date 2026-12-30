@@ -1,0 +1,24 @@
+{
+ "group": "Скорость и погоня",
+ "title": "Две цены за один след",
+ "tags": [
+  "магазин",
+  "монетизация"
+ ],
+ "a": 65,
+ "b": 68,
+ "condition": "После тренировки герой переходит к выбору усиления.",
+ "action": "Сопоставить предложения первой витрины Trail Shop.",
+ "result": "На Grey Trail стоит Unequip. У Green Trail видны $5K и 18 Robux, у Blue Trail — $75K и 27 Robux.",
+ "test": "Оплата за Robux в эпизоде не показана.",
+ "id": "013",
+ "folder": "013 Две цены за один след",
+ "source": "Went From Noob To Master In Roblox Steal An Egg!.mp4",
+ "before": "../Кадры/F000065000.jpg",
+ "after": "../Кадры/F000068000.jpg",
+ "mix": "../Звук/013.wav",
+ "interval": [
+  66,
+  70
+ ]
+}

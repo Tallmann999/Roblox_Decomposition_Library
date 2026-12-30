@@ -1,0 +1,156 @@
+[
+ {
+  "title": "Переходы между состояниями",
+  "source": "Steal an Egg · разбор записи",
+  "count": 108,
+  "file": "tables/001.csv",
+  "json": "tables/001.json"
+ },
+ {
+  "title": "Баланс и контрольные замеры",
+  "source": "Steal an Egg · разбор записи",
+  "count": 46,
+  "file": "tables/002.csv",
+  "json": "tables/002.json"
+ },
+ {
+  "title": "Расчёты и ограничения",
+  "source": "Steal an Egg · разбор записи",
+  "count": 10,
+  "file": "tables/003.csv",
+  "json": "tables/003.json"
+ },
+ {
+  "title": "Цены и уровни",
+  "source": "Steal an Egg · разбор записи",
+  "count": 18,
+  "file": "tables/004.csv",
+  "json": "tables/004.json"
+ },
+ {
+  "title": "Монетизация и неизвестные цены",
+  "source": "Steal an Egg · разбор записи",
+  "count": 11,
+  "file": "tables/005.csv",
+  "json": "tables/005.json"
+ },
+ {
+  "title": "Видимые списания",
+  "source": "Steal an Egg · разбор записи",
+  "count": 9,
+  "file": "tables/006.csv",
+  "json": "tables/006.json"
+ },
+ {
+  "title": "Питомцы и ставки",
+  "source": "Steal an Egg · разбор записи",
+  "count": 26,
+  "file": "tables/007.csv",
+  "json": "tables/007.json"
+ },
+ {
+  "title": "Находки и инструменты",
+  "source": "Steal an Egg · разбор записи",
+  "count": 31,
+  "file": "tables/008.csv",
+  "json": "tables/008.json"
+ },
+ {
+  "title": "Очередь и таймеры",
+  "source": "Steal an Egg · разбор записи",
+  "count": 15,
+  "file": "tables/009.csv",
+  "json": "tables/009.json"
+ },
+ {
+  "title": "Положение интерфейса в процентах",
+  "source": "Steal an Egg · разбор записи",
+  "count": 289,
+  "file": "tables/010.csv",
+  "json": "tables/010.json"
+ },
+ {
+  "title": "Измерения цвета",
+  "source": "Steal an Egg · разбор записи",
+  "count": 12,
+  "file": "tables/011.csv",
+  "json": "tables/011.json"
+ },
+ {
+  "title": "Ориентиры и функции",
+  "source": "Steal an Egg · разбор записи",
+  "count": 14,
+  "file": "tables/012.csv",
+  "json": "tables/012.json"
+ },
+ {
+  "title": "События и последствия",
+  "source": "Steal an Egg · разбор записи",
+  "count": 34,
+  "file": "tables/013.csv",
+  "json": "tables/013.json"
+ },
+ {
+  "title": "Авторские титры и экран",
+  "source": "Steal an Egg · разбор записи",
+  "count": 50,
+  "file": "tables/014.csv",
+  "json": "tables/014.json"
+ },
+ {
+  "title": "Первое впечатление и возврат",
+  "source": "Steal an Egg · разбор записи",
+  "count": 15,
+  "file": "tables/015.csv",
+  "json": "tables/015.json"
+ },
+ {
+  "title": "Открытые вопросы",
+  "source": "Steal an Egg · разбор записи",
+  "count": 7,
+  "file": "tables/016.csv",
+  "json": "tables/016.json"
+ },
+ {
+  "title": "Проверки прототипа",
+  "source": "Steal an Egg · разбор записи",
+  "count": 4,
+  "file": "tables/017.csv",
+  "json": "tables/017.json"
+ },
+ {
+  "title": "Хронология по минутам",
+  "source": "Steal an Egg · разбор записи",
+  "count": 22,
+  "file": "tables/018.csv",
+  "json": "tables/018.json"
+ },
+ {
+  "title": "Звук в контексте",
+  "source": "Steal an Egg · разбор записи",
+  "count": 108,
+  "file": "tables/019.csv",
+  "json": "tables/019.json"
+ },
+ {
+  "title": "Области интерфейса",
+  "source": "Steal an Egg · разбор записи",
+  "count": 126,
+  "file": "tables/020.csv",
+  "json": "tables/020.json"
+ },
+ {
+  "title": "Концепт по главам",
+  "source": "Steal an Egg · разбор записи",
+  "count": 23,
+  "file": "tables/021.csv",
+  "json": "tables/021.json"
+ },
+ {
+  "title": "Реестр свидетельств",
+  "source": "Steal an Egg · разбор записи",
+  "count": 252,
+  "file": "tables/022.csv",
+  "json": "tables/022.json"
+ }
+]

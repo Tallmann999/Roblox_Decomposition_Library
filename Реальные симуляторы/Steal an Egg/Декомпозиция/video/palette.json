@@ -1,0 +1,103 @@
+{
+ "kind": "palette",
+ "title": "Цвета поля и интерфейса",
+ "note": "Медианы участков 9 × 9 пикселей. Цвет содержит свет и обработку записи.",
+ "swatches": [
+  {
+   "label": "Небо над полем",
+   "frame_file": "frames/F000415000.jpg",
+   "x": 693,
+   "y": 47,
+   "radius": 4,
+   "evidence": "E097"
+  },
+  {
+   "label": "Левая стена",
+   "frame_file": "frames/F000415000.jpg",
+   "x": 212,
+   "y": 163,
+   "radius": 4,
+   "evidence": "E097"
+  },
+  {
+   "label": "Трава у коридора",
+   "frame_file": "frames/F000415000.jpg",
+   "x": 496,
+   "y": 269,
+   "radius": 4,
+   "evidence": "E097"
+  },
+  {
+   "label": "Светящийся след",
+   "frame_file": "frames/F000415000.jpg",
+   "x": 642,
+   "y": 614,
+   "radius": 4,
+   "evidence": "E097"
+  },
+  {
+   "label": "Боковая панель",
+   "frame_file": "frames/F000415000.jpg",
+   "x": 1080,
+   "y": 320,
+   "radius": 4,
+   "evidence": "E097"
+  },
+  {
+   "label": "Кнопка Index",
+   "frame_file": "frames/F000415000.jpg",
+   "x": 80,
+   "y": 345,
+   "radius": 4,
+   "evidence": "E097"
+  },
+  {
+   "label": "Фон Grey Trail",
+   "frame_file": "frames/F000068000.jpg",
+   "x": 310,
+   "y": 278,
+   "radius": 4,
+   "evidence": "E024"
+  },
+  {
+   "label": "Фон Blue Trail",
+   "frame_file": "frames/F000068000.jpg",
+   "x": 810,
+   "y": 280,
+   "radius": 4,
+   "evidence": "E024"
+  },
+  {
+   "label": "Фон Golden Trail",
+   "frame_file": "frames/F000202000.jpg",
+   "x": 564,
+   "y": 301,
+   "radius": 4,
+   "evidence": "E060"
+  },
+  {
+   "label": "Фон Red Trail",
+   "frame_file": "frames/F000202000.jpg",
+   "x": 822,
+   "y": 305,
+   "radius": 4,
+   "evidence": "E060"
+  },
+  {
+   "label": "Табличка Upgrade",
+   "frame_file": "frames/F000197000.jpg",
+   "x": 503,
+   "y": 417,
+   "radius": 4,
+   "evidence": "E055"
+  },
+  {
+   "label": "Кнопка OPEN",
+   "frame_file": "frames/F000955000.jpg",
+   "x": 1051,
+   "y": 301,
+   "radius": 4,
+   "evidence": "E190"
+  }
+ ]
+}
