@@ -14,7 +14,7 @@
 
 ## Демоверсия и общий каталог
 
-[Скачать отдельный ZIP с декомпозицией и механиками](rangers-path-national-park-simulator.zip?raw=true) · [Steam проекты](../README.md) · [Демо · 01:07:35](https://www.youtube.com/watch?v=X39HrwZ-uLA) · [Открыть локально](index.html)
+[Скачать отдельный ZIP с декомпозицией и механиками](rangers-path-national-park-simulator.zip?raw=true) · [Steam](../README.md) · [Демо · 01:07:35](https://www.youtube.com/watch?v=X39HrwZ-uLA) · [Открыть локально](index.html)
 
 Рейнджер сначала делает парк пригодным для посетителей, затем отвечает за то, что в нём происходит. На одной поляне игрок чинит столы, документирует результат и позднее проверяет пропуска отдыхающих.
 

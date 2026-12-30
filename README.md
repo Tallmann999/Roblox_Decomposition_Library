@@ -9,8 +9,8 @@
 | Игра | Что внутри | Механики |
 | --- | --- | --- |
 | [Ranch Simulator](Steam/Ranch%20Simulator/README.md) | [Рабочий день, 11 игровых циклов и развитие ранчо](Steam/Ranch%20Simulator/Декомпозиция/video/joe.md) | [217 карточек](Steam/Ranch%20Simulator/Механики/README.md) |
-| [Forest Ranger Simulator](Steam%20проекты/Forest%20Ranger%20Simulator/README.md) | Очистка стоянок и сортировка находок | [61 карточка](Steam%20проекты/Forest%20Ranger%20Simulator/Механики/README.md) |
-| [Ranger’s Path National Park Simulator](Steam%20проекты/Ranger%E2%80%99s%20Path%20National%20Park%20Simulator/README.md) | Патрулирование, ремонт и проверка пропусков | [83 карточки](Steam%20проекты/Ranger%E2%80%99s%20Path%20National%20Park%20Simulator/Механики/README.md) |
+| [Forest Ranger Simulator](Steam/Forest%20Ranger%20Simulator/README.md) | Очистка стоянок и сортировка находок | [61 карточка](Steam/Forest%20Ranger%20Simulator/Механики/README.md) |
+| [Ranger’s Path National Park Simulator](Steam/Ranger%E2%80%99s%20Path%20National%20Park%20Simulator/README.md) | Патрулирование, ремонт и проверка пропусков | [83 карточки](Steam/Ranger%E2%80%99s%20Path%20National%20Park%20Simulator/Механики/README.md) |
 
 ## Реальные симуляторы
 

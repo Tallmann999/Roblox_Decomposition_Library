@@ -1,6 +1,6 @@
-# Steam проекты · Две смены рейнджера
+# Steam · Две смены рейнджера
 
-[Все игры Steam](../Steam/README.md) · [Ranch Simulator · ферма и производство](../Steam/Ranch%20Simulator/README.md)
+[Все игры Steam](./README.md) · [Ranch Simulator · ферма и производство](./Ranch%20Simulator/README.md)
 
 ### [Forest Ranger Simulator](Forest%20Ranger%20Simulator/README.md) · 61 карточка
 

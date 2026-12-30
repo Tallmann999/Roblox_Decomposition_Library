@@ -1,7 +1,7 @@
 <!-- archive.py generated -->
 # Ranger’s Path National Park Simulator
 
-[Карта архива](../README.md) · [Папка игры](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/README.md) · [Разбор](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/Разбор%20игры/report.md)
+[Карта архива](../README.md) · [Папка игры](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/README.md) · [Разбор](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/Разбор%20игры/report.md)
 
 Рейнджер сначала делает парк пригодным для посетителей, затем отвечает за то, что в нём происходит. На одной поляне игрок чинит столы, документирует результат и позднее проверяет пропуска отдыхающих. Рейнджер решает, когда свернуть с маршрута. Пока он ищет лагерь браконьеров, диспетчер просит фотографию растения. Снимок удаётся сделать гораздо позже, уже во время следующего дела.
 
@@ -23,43 +23,43 @@
 
 ### Планшет патруля
 
-[Ranger’s Path National Park Simulator · 08 Журнал смены · 12:40](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/08%20Журнал%20смены/README.md) ↔ [Играть за полицию · 05 Планшет и смена вызова · 06:10](../../Реальные%20симуляторы/Играть%20за%20полицию/Механики/05%20Планшет%20и%20смена%20вызова/README.md)
+[Ranger’s Path National Park Simulator · 08 Журнал смены · 12:40](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/08%20Журнал%20смены/README.md) ↔ [Играть за полицию · 05 Планшет и смена вызова · 06:10](../../Реальные%20симуляторы/Играть%20за%20полицию/Механики/05%20Планшет%20и%20смена%20вызова/README.md)
 
 Как в списке полицейских вызовов, рядом с картой показывать активную задачу и статус. Завершённые работы вынести в отдельную историю.
 
 ### Автомобиль и пеший участок
 
-[Ranger’s Path National Park Simulator · 09 Посадка в пикап · 13:50](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/09%20Посадка%20в%20пикап/README.md) ↔ [Играть за полицию · 06 Маршрут и мини-карта · 00:30](../../Реальные%20симуляторы/Играть%20за%20полицию/Механики/06%20Маршрут%20и%20мини-карта/README.md)
+[Ranger’s Path National Park Simulator · 09 Посадка в пикап · 13:50](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/09%20Посадка%20в%20пикап/README.md) ↔ [Играть за полицию · 06 Маршрут и мини-карта · 00:30](../../Реальные%20симуляторы/Играть%20за%20полицию/Механики/06%20Маршрут%20и%20мини-карта/README.md)
 
 На дороге можно показывать направление, при выходе из машины заменить подсказку на ориентир ближайшего входа на тропу.
 
 ### Вызов после осмотра
 
-[Ranger’s Path National Park Simulator · 50 Отдельный вызов спасателей · 43:30](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/50%20Отдельный%20вызов%20спасателей/README.md) ↔ [Играть за полицию · 24 Вызов медиков · 04:26](../../Реальные%20симуляторы/Играть%20за%20полицию/Механики/24%20Вызов%20медиков/README.md)
+[Ranger’s Path National Park Simulator · 50 Отдельный вызов спасателей · 43:30](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/50%20Отдельный%20вызов%20спасателей/README.md) ↔ [Играть за полицию · 24 Вызов медиков · 04:26](../../Реальные%20симуляторы/Играть%20за%20полицию/Механики/24%20Вызов%20медиков/README.md)
 
 В обоих сценариях помощь можно вызвать на месте. Для патруля полезно разделить действия рядом с человеком и подтверждение передачи вызова.
 
 ### Два режима поиска
 
-[Forest Ranger Simulator · 56 Цветное зрение · 17:10](../../Steam%20проекты/Forest%20Ranger%20Simulator/Механики/56%20Цветное%20зрение/README.md) ↔ [Ranger’s Path National Park Simulator · 17 Режим Ranger Sense · 21:10](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/17%20Режим%20Ranger%20Sense/README.md)
+[Forest Ranger Simulator · 56 Цветное зрение · 17:10](../../Steam/Forest%20Ranger%20Simulator/Механики/56%20Цветное%20зрение/README.md) ↔ [Ranger’s Path National Park Simulator · 17 Режим Ranger Sense · 21:10](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/17%20Режим%20Ranger%20Sense/README.md)
 
 По цвету определить материал или подсветить одну цель на сером фоне. В тесте сравнить время обнаружения и долю ошибочных подборов.
 
 ### Сбор и завершение поручения
 
-[Forest Ranger Simulator · 29 Вес сверх цели · 09:35](../../Steam%20проекты/Forest%20Ranger%20Simulator/Механики/29%20Вес%20сверх%20цели/README.md) ↔ [Ranger’s Path National Park Simulator · 22 Шесть единиц мусора · 24:24](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/22%20Шесть%20единиц%20мусора/README.md)
+[Forest Ranger Simulator · 29 Вес сверх цели · 09:35](../../Steam/Forest%20Ranger%20Simulator/Механики/29%20Вес%20сверх%20цели/README.md) ↔ [Ranger’s Path National Park Simulator · 22 Шесть единиц мусора · 24:24](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/22%20Шесть%20единиц%20мусора/README.md)
 
 В лесу вес отличается от зачтённого материала. В кемпинге уборка отличается от ремонта. Для интерфейса стоит отдельно показать прогресс каждого условия.
 
 ### Ответ во время патруля
 
-[Ranger’s Path National Park Simulator · 67 Выбор по рации на ходу · 04:10](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/67%20Выбор%20по%20рации%20на%20ходу/README.md) ↔ [Играть за полицию · 03 Ответ на вызов · 07:31](../../Реальные%20симуляторы/Играть%20за%20полицию/Механики/03%20Ответ%20на%20вызов/README.md)
+[Ranger’s Path National Park Simulator · 67 Выбор по рации на ходу · 04:10](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/67%20Выбор%20по%20рации%20на%20ходу/README.md) ↔ [Играть за полицию · 03 Ответ на вызов · 07:31](../../Реальные%20симуляторы/Играть%20за%20полицию/Механики/03%20Ответ%20на%20вызов/README.md)
 
 После ответа показать новую цель и сохранить прежнюю строку, чтобы игрок видел, что изменилось и куда возвращаться.
 
 ### Разгрузка мешка
 
-[Ranger’s Path National Park Simulator · 68 Разгрузка мешка у урны · 05:54](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/68%20Разгрузка%20мешка%20у%20урны/README.md) ↔ [Clean a Pool · 06 Разгрузка и выплата · 02:45](../../Реальные%20симуляторы/Clean%20a%20Pool/Механики/06%20Разгрузка%20и%20выплата/card.md)
+[Ranger’s Path National Park Simulator · 68 Разгрузка мешка у урны · 05:54](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/68%20Разгрузка%20мешка%20у%20урны/README.md) ↔ [Clean a Pool · 06 Разгрузка и выплата · 02:45](../../Реальные%20симуляторы/Clean%20a%20Pool/Механики/06%20Разгрузка%20и%20выплата/card.md)
 
 Сопоставить исчезновение заполнения у урны с выдачей награды у контейнера. В прототипе проверить, видит ли игрок освобождённое место без денежной подсказки.
 
@@ -67,458 +67,458 @@
 
 ### Сходство по тегам · карта, навигация
 
-[Forest Ranger Simulator · 20 Карта района · 06:07](../../Steam%20проекты/Forest%20Ranger%20Simulator/Механики/20%20Карта%20района/README.md) ↔ [Ranger’s Path National Park Simulator · 06 Карта и позиция · 12:10](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/06%20Карта%20и%20позиция/README.md)
+[Forest Ranger Simulator · 20 Карта района · 06:07](../../Steam/Forest%20Ranger%20Simulator/Механики/20%20Карта%20района/README.md) ↔ [Ranger’s Path National Park Simulator · 06 Карта и позиция · 12:10](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/06%20Карта%20и%20позиция/README.md)
 
 Автоподсказка по тегам «карта, навигация». Сравните действия и результат в обеих карточках.
 
 ### Сходство по тегам · карта, навигация
 
-[Forest Ranger Simulator · 20 Карта района · 06:07](../../Steam%20проекты/Forest%20Ranger%20Simulator/Механики/20%20Карта%20района/README.md) ↔ [Ranger’s Path National Park Simulator · 69 Подсказка маршрута туристу · 09:13](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/69%20Подсказка%20маршрута%20туристу/README.md)
+[Forest Ranger Simulator · 20 Карта района · 06:07](../../Steam/Forest%20Ranger%20Simulator/Механики/20%20Карта%20района/README.md) ↔ [Ranger’s Path National Park Simulator · 69 Подсказка маршрута туристу · 09:13](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/69%20Подсказка%20маршрута%20туристу/README.md)
 
 Автоподсказка по тегам «карта, навигация». Сравните действия и результат в обеих карточках.
 
 ### Сходство по тегам · карта, навигация
 
-[Forest Ranger Simulator · 22 Повторная сверка пути · 06:40](../../Steam%20проекты/Forest%20Ranger%20Simulator/Механики/22%20Повторная%20сверка%20пути/README.md) ↔ [Ranger’s Path National Park Simulator · 06 Карта и позиция · 12:10](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/06%20Карта%20и%20позиция/README.md)
+[Forest Ranger Simulator · 22 Повторная сверка пути · 06:40](../../Steam/Forest%20Ranger%20Simulator/Механики/22%20Повторная%20сверка%20пути/README.md) ↔ [Ranger’s Path National Park Simulator · 06 Карта и позиция · 12:10](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/06%20Карта%20и%20позиция/README.md)
 
 Автоподсказка по тегам «карта, навигация». Сравните действия и результат в обеих карточках.
 
 ### Сходство по тегам · карта, навигация
 
-[Forest Ranger Simulator · 22 Повторная сверка пути · 06:40](../../Steam%20проекты/Forest%20Ranger%20Simulator/Механики/22%20Повторная%20сверка%20пути/README.md) ↔ [Ranger’s Path National Park Simulator · 69 Подсказка маршрута туристу · 09:13](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/69%20Подсказка%20маршрута%20туристу/README.md)
+[Forest Ranger Simulator · 22 Повторная сверка пути · 06:40](../../Steam/Forest%20Ranger%20Simulator/Механики/22%20Повторная%20сверка%20пути/README.md) ↔ [Ranger’s Path National Park Simulator · 69 Подсказка маршрута туристу · 09:13](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/69%20Подсказка%20маршрута%20туристу/README.md)
 
 Автоподсказка по тегам «карта, навигация». Сравните действия и результат в обеих карточках.
 
 ### Сходство по тегам · взаимодействие, сбор
 
-[Forest Ranger Simulator · 26 Подбор на земле · 07:45](../../Steam%20проекты/Forest%20Ranger%20Simulator/Механики/26%20Подбор%20на%20земле/README.md) ↔ [Ranger’s Path National Park Simulator · 68 Разгрузка мешка у урны · 05:54](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/68%20Разгрузка%20мешка%20у%20урны/README.md)
+[Forest Ranger Simulator · 26 Подбор на земле · 07:45](../../Steam/Forest%20Ranger%20Simulator/Механики/26%20Подбор%20на%20земле/README.md) ↔ [Ranger’s Path National Park Simulator · 68 Разгрузка мешка у урны · 05:54](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/68%20Разгрузка%20мешка%20у%20урны/README.md)
 
 Автоподсказка по тегам «взаимодействие, сбор». Сравните действия и результат в обеих карточках.
 
 ### Сходство по тегам · взаимодействие, поиск
 
-[Forest Ranger Simulator · 53 Поиск зерна · 16:25](../../Steam%20проекты/Forest%20Ranger%20Simulator/Механики/53%20Поиск%20зерна/README.md) ↔ [Ranger’s Path National Park Simulator · 47 Осмотр через Ranger Sense · 42:50](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/47%20Осмотр%20через%20Ranger%20Sense/README.md)
+[Forest Ranger Simulator · 53 Поиск зерна · 16:25](../../Steam/Forest%20Ranger%20Simulator/Механики/53%20Поиск%20зерна/README.md) ↔ [Ranger’s Path National Park Simulator · 47 Осмотр через Ranger Sense · 42:50](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/47%20Осмотр%20через%20Ranger%20Sense/README.md)
 
 Автоподсказка по тегам «взаимодействие, поиск». Сравните действия и результат в обеих карточках.
 
 ### Сходство по тегам · навигация, окружение
 
-[Forest Ranger Simulator · 15 Выход из дома · 04:35](../../Steam%20проекты/Forest%20Ranger%20Simulator/Механики/15%20Выход%20из%20дома/README.md) ↔ [Ranger’s Path National Park Simulator · 14 Стрелка на развилке · 18:00](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/14%20Стрелка%20на%20развилке/README.md)
+[Forest Ranger Simulator · 15 Выход из дома · 04:35](../../Steam/Forest%20Ranger%20Simulator/Механики/15%20Выход%20из%20дома/README.md) ↔ [Ranger’s Path National Park Simulator · 14 Стрелка на развилке · 18:00](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/14%20Стрелка%20на%20развилке/README.md)
 
 Автоподсказка по тегам «навигация, окружение». Сравните действия и результат в обеих карточках.
 
 ### Сходство по тегам · прогрессия, спасение
 
-[99 Nights in the Forest · 017 Эвакуация ребёнка · 04:00](../../Выживание/99%20Nights%20in%20the%20Forest/Механики/017%20Эвакуация%20ребёнка/card.md) ↔ [Ranger’s Path National Park Simulator · 51 Завершение спасения · 43:55](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/51%20Завершение%20спасения/README.md)
+[99 Nights in the Forest · 017 Эвакуация ребёнка · 04:00](../../Выживание/99%20Nights%20in%20the%20Forest/Механики/017%20Эвакуация%20ребёнка/card.md) ↔ [Ranger’s Path National Park Simulator · 51 Завершение спасения · 43:55](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/51%20Завершение%20спасения/README.md)
 
 Автоподсказка по тегам «прогрессия, спасение». Сравните действия и результат в обеих карточках.
 
 ### Сходство по тегам · прогрессия, спасение
 
-[Ranger’s Path National Park Simulator · 51 Завершение спасения · 43:55](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/51%20Завершение%20спасения/README.md) ↔ [Road to Area 51 · 55 Пополнение экипажа · 16:25](../../Выживание/Road%20to%20Area%2051/Механики/55%20Пополнение%20экипажа/README.md)
+[Ranger’s Path National Park Simulator · 51 Завершение спасения · 43:55](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/51%20Завершение%20спасения/README.md) ↔ [Road to Area 51 · 55 Пополнение экипажа · 16:25](../../Выживание/Road%20to%20Area%2051/Механики/55%20Пополнение%20экипажа/README.md)
 
 Автоподсказка по тегам «прогрессия, спасение». Сравните действия и результат в обеих карточках.
 
 ### Сходство по тегам · диалог, проверка
 
-[Играть за полицию · 14 Разговор у окна водителя · 04:05](../../Реальные%20симуляторы/Играть%20за%20полицию/Механики/14%20Разговор%20у%20окна%20водителя/README.md) ↔ [Ranger’s Path National Park Simulator · 36 Запрос пропуска · 35:20](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/36%20Запрос%20пропуска/README.md)
+[Играть за полицию · 14 Разговор у окна водителя · 04:05](../../Реальные%20симуляторы/Играть%20за%20полицию/Механики/14%20Разговор%20у%20окна%20водителя/README.md) ↔ [Ranger’s Path National Park Simulator · 36 Запрос пропуска · 35:20](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/36%20Запрос%20пропуска/README.md)
 
 Автоподсказка по тегам «диалог, проверка». Сравните действия и результат в обеих карточках.
 
 ### Сходство по тегам · диалог, проверка
 
-[Играть за полицию · 14 Разговор у окна водителя · 04:05](../../Реальные%20симуляторы/Играть%20за%20полицию/Механики/14%20Разговор%20у%20окна%20водителя/README.md) ↔ [Ranger’s Path National Park Simulator · 52 Проверка вне лагеря · 46:00](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/52%20Проверка%20вне%20лагеря/README.md)
+[Играть за полицию · 14 Разговор у окна водителя · 04:05](../../Реальные%20симуляторы/Играть%20за%20полицию/Механики/14%20Разговор%20у%20окна%20водителя/README.md) ↔ [Ranger’s Path National Park Simulator · 52 Проверка вне лагеря · 46:00](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/52%20Проверка%20вне%20лагеря/README.md)
 
 Автоподсказка по тегам «диалог, проверка». Сравните действия и результат в обеих карточках.
 
 ### Сходство по тегам · задание, сбор
 
-[Forest Ranger Simulator · 61 Параллельная уборка · 18:17](../../Steam%20проекты/Forest%20Ranger%20Simulator/Механики/61%20Параллельная%20уборка/README.md) ↔ [Ranger’s Path National Park Simulator · 21 Уборка по списку · 23:30](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/21%20Уборка%20по%20списку/README.md)
+[Forest Ranger Simulator · 61 Параллельная уборка · 18:17](../../Steam/Forest%20Ranger%20Simulator/Механики/61%20Параллельная%20уборка/README.md) ↔ [Ranger’s Path National Park Simulator · 21 Уборка по списку · 23:30](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/21%20Уборка%20по%20списку/README.md)
 
 Автоподсказка по тегам «задание, сбор». Сравните действия и результат в обеих карточках.
 
 ### Сходство по тегам · диалог, поиск
 
-[Играть за полицию · 47 Свидетель с телефоном · 08:18](../../Реальные%20симуляторы/Играть%20за%20полицию/Механики/47%20Свидетель%20с%20телефоном/README.md) ↔ [Ranger’s Path National Park Simulator · 46 Контакт с пропавшим · 42:10](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/46%20Контакт%20с%20пропавшим/README.md)
+[Играть за полицию · 47 Свидетель с телефоном · 08:18](../../Реальные%20симуляторы/Играть%20за%20полицию/Механики/47%20Свидетель%20с%20телефоном/README.md) ↔ [Ranger’s Path National Park Simulator · 46 Контакт с пропавшим · 42:10](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/46%20Контакт%20с%20пропавшим/README.md)
 
 Автоподсказка по тегам «диалог, поиск». Сравните действия и результат в обеих карточках.
 
 ### Сходство по тегам · диалог, поиск
 
-[Ranger’s Path National Park Simulator · 46 Контакт с пропавшим · 42:10](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/46%20Контакт%20с%20пропавшим/README.md) ↔ [Road to Area 51 · 21 Наводка от Майло · 05:35](../../Выживание/Road%20to%20Area%2051/Механики/21%20Наводка%20от%20Майло/README.md)
+[Ranger’s Path National Park Simulator · 46 Контакт с пропавшим · 42:10](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/46%20Контакт%20с%20пропавшим/README.md) ↔ [Road to Area 51 · 21 Наводка от Майло · 05:35](../../Выживание/Road%20to%20Area%2051/Механики/21%20Наводка%20от%20Майло/README.md)
 
 Автоподсказка по тегам «диалог, поиск». Сравните действия и результат в обеих карточках.
 
 ### Сходство по тегам · диалог, обучение
 
-[Ranger’s Path National Park Simulator · 35 Правила проверки · 35:00](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/35%20Правила%20проверки/README.md) ↔ [Wand & Order · 02 Письмо хозяина · 01:13](../../Реальные%20симуляторы/Wand%20&%20Order/Механики/02%20Письмо%20хозяина/card.md)
+[Ranger’s Path National Park Simulator · 35 Правила проверки · 35:00](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/35%20Правила%20проверки/README.md) ↔ [Wand & Order · 02 Письмо хозяина · 01:13](../../Реальные%20симуляторы/Wand%20&%20Order/Механики/02%20Письмо%20хозяина/card.md)
 
 Автоподсказка по тегам «диалог, обучение». Сравните действия и результат в обеих карточках.
 
 ### Сходство по тегам · исследование, поиск
 
-[Blox Fruits · 013 Поиск фрукта по островам · 06:26](../../Приключения/Blox%20Fruits/Механики/013%20Поиск%20фрукта%20по%20островам/card.md) ↔ [Ranger’s Path National Park Simulator · 72 Чтение цепочки следов · 30:08](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/72%20Чтение%20цепочки%20следов/README.md)
+[Blox Fruits · 013 Поиск фрукта по островам · 06:26](../../Приключения/Blox%20Fruits/Механики/013%20Поиск%20фрукта%20по%20островам/card.md) ↔ [Ranger’s Path National Park Simulator · 72 Чтение цепочки следов · 30:08](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/72%20Чтение%20цепочки%20следов/README.md)
 
 Автоподсказка по тегам «исследование, поиск». Сравните действия и результат в обеих карточках.
 
 ### Сходство по тегам · исследование, поиск
 
-[Blox Fruits · 079 Проход под сундуком · 44:44](../../Приключения/Blox%20Fruits/Механики/079%20Проход%20под%20сундуком/card.md) ↔ [Ranger’s Path National Park Simulator · 72 Чтение цепочки следов · 30:08](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/72%20Чтение%20цепочки%20следов/README.md)
+[Blox Fruits · 079 Проход под сундуком · 44:44](../../Приключения/Blox%20Fruits/Механики/079%20Проход%20под%20сундуком/card.md) ↔ [Ranger’s Path National Park Simulator · 72 Чтение цепочки следов · 30:08](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/72%20Чтение%20цепочки%20следов/README.md)
 
 Автоподсказка по тегам «исследование, поиск». Сравните действия и результат в обеих карточках.
 
 ### Сходство по тегам · задание, обучение
 
-[Forest Ranger Simulator · 10 Заказ на пять килограммов · 03:05](../../Steam%20проекты/Forest%20Ranger%20Simulator/Механики/10%20Заказ%20на%20пять%20килограммов/README.md) ↔ [Ranger’s Path National Park Simulator · 01 Список вводных задач · 07:50](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/01%20Список%20вводных%20задач/README.md)
+[Forest Ranger Simulator · 10 Заказ на пять килограммов · 03:05](../../Steam/Forest%20Ranger%20Simulator/Механики/10%20Заказ%20на%20пять%20килограммов/README.md) ↔ [Ranger’s Path National Park Simulator · 01 Список вводных задач · 07:50](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/01%20Список%20вводных%20задач/README.md)
 
 Автоподсказка по тегам «задание, обучение». Сравните действия и результат в обеих карточках.
 
 ### Сходство по тегам · выбор, событие
 
-[Ranger’s Path National Park Simulator · 67 Выбор по рации на ходу · 04:10](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/67%20Выбор%20по%20рации%20на%20ходу/README.md) ↔ [Steal an Egg · 094 Несколько уведомлений за один сброс · 17:50](../../Реальные%20симуляторы/Steal%20an%20Egg/Механики/094%20Несколько%20уведомлений%20за%20один%20сброс/README.md)
+[Ranger’s Path National Park Simulator · 67 Выбор по рации на ходу · 04:10](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/67%20Выбор%20по%20рации%20на%20ходу/README.md) ↔ [Steal an Egg · 094 Несколько уведомлений за один сброс · 17:50](../../Реальные%20симуляторы/Steal%20an%20Egg/Механики/094%20Несколько%20уведомлений%20за%20один%20сброс/README.md)
 
 Автоподсказка по тегам «выбор, событие». Сравните действия и результат в обеих карточках.
 
 ### Сходство по тегам · выбор, проверка
 
-[Bee Swarm Simulator · 114 Отзыв согласия в торге · 38:25](../../Реальные%20симуляторы/Bee%20Swarm%20Simulator/Механики/114%20Отзыв%20согласия%20в%20торге/card.md) ↔ [Ranger’s Path National Park Simulator · 37 Классификация нарушения · 36:00](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/37%20Классификация%20нарушения/README.md)
+[Bee Swarm Simulator · 114 Отзыв согласия в торге · 38:25](../../Реальные%20симуляторы/Bee%20Swarm%20Simulator/Механики/114%20Отзыв%20согласия%20в%20торге/card.md) ↔ [Ranger’s Path National Park Simulator · 37 Классификация нарушения · 36:00](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/37%20Классификация%20нарушения/README.md)
 
 Автоподсказка по тегам «выбор, проверка». Сравните действия и результат в обеих карточках.
 
 ### Сходство по тегам · выбор, проверка
 
-[Bee Swarm Simulator · 114 Отзыв согласия в торге · 38:25](../../Реальные%20симуляторы/Bee%20Swarm%20Simulator/Механики/114%20Отзыв%20согласия%20в%20торге/card.md) ↔ [Ranger’s Path National Park Simulator · 42 Вариант штрафа · 38:30](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/42%20Вариант%20штрафа/README.md)
+[Bee Swarm Simulator · 114 Отзыв согласия в торге · 38:25](../../Реальные%20симуляторы/Bee%20Swarm%20Simulator/Механики/114%20Отзыв%20согласия%20в%20торге/card.md) ↔ [Ranger’s Path National Park Simulator · 42 Вариант штрафа · 38:30](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/42%20Вариант%20штрафа/README.md)
 
 Автоподсказка по тегам «выбор, проверка». Сравните действия и результат в обеих карточках.
 
 ### Сходство по тегам · время, обучение
 
-[Ranch Simulator · c01 Сон и сохранение на старте · 00:03:38](../../Steam/Ranch%20Simulator/Механики/c01%20Сон%20и%20сохранение%20на%20старте/README.md) ↔ [Ranger’s Path National Park Simulator · 57 Граница смены · 48:50](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/57%20Граница%20смены/README.md)
+[Ranch Simulator · c01 Сон и сохранение на старте · 00:03:38](../../Steam/Ranch%20Simulator/Механики/c01%20Сон%20и%20сохранение%20на%20старте/README.md) ↔ [Ranger’s Path National Park Simulator · 57 Граница смены · 48:50](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/57%20Граница%20смены/README.md)
 
 Автоподсказка по тегам «время, обучение». Сравните действия и результат в обеих карточках.
 
 ### Сходство по тегам · исследование, навигация
 
-[99 Nights in the Forest · 009 Разведка по кольцам · 02:10](../../Выживание/99%20Nights%20in%20the%20Forest/Механики/009%20Разведка%20по%20кольцам/card.md) ↔ [Ranger’s Path National Park Simulator · 61 Пеший участок у озера · 53:20](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/61%20Пеший%20участок%20у%20озера/README.md)
+[99 Nights in the Forest · 009 Разведка по кольцам · 02:10](../../Выживание/99%20Nights%20in%20the%20Forest/Механики/009%20Разведка%20по%20кольцам/card.md) ↔ [Ranger’s Path National Park Simulator · 61 Пеший участок у озера · 53:20](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/61%20Пеший%20участок%20у%20озера/README.md)
 
 Автоподсказка по тегам «исследование, навигация». Сравните действия и результат в обеих карточках.
 
 ### Сходство по тегам · исследование, навигация
 
-[99 Nights in the Forest · 045 Обозначенный выход · 15:50](../../Выживание/99%20Nights%20in%20the%20Forest/Механики/045%20Обозначенный%20выход/card.md) ↔ [Ranger’s Path National Park Simulator · 61 Пеший участок у озера · 53:20](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/61%20Пеший%20участок%20у%20озера/README.md)
+[99 Nights in the Forest · 045 Обозначенный выход · 15:50](../../Выживание/99%20Nights%20in%20the%20Forest/Механики/045%20Обозначенный%20выход/card.md) ↔ [Ranger’s Path National Park Simulator · 61 Пеший участок у озера · 53:20](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/61%20Пеший%20участок%20у%20озера/README.md)
 
 Автоподсказка по тегам «исследование, навигация». Сравните действия и результат в обеих карточках.
 
 ### Сходство по тегам · исследование, коллекция
 
-[Bee Swarm Simulator · 063 Знак вне поля · 15:00](../../Реальные%20симуляторы/Bee%20Swarm%20Simulator/Механики/063%20Знак%20вне%20поля/card.md) ↔ [Ranger’s Path National Park Simulator · 55 Растения и места · 47:30](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/55%20Растения%20и%20места/README.md)
+[Bee Swarm Simulator · 063 Знак вне поля · 15:00](../../Реальные%20симуляторы/Bee%20Swarm%20Simulator/Механики/063%20Знак%20вне%20поля/card.md) ↔ [Ranger’s Path National Park Simulator · 55 Растения и места · 47:30](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/55%20Растения%20и%20места/README.md)
 
 Автоподсказка по тегам «исследование, коллекция». Сравните действия и результат в обеих карточках.
 
 ### Сходство по тегам · задание, интерфейс
 
-[Forest Ranger Simulator · 11 Закрепление цели · 03:25](../../Steam%20проекты/Forest%20Ranger%20Simulator/Механики/11%20Закрепление%20цели/README.md) ↔ [Ranger’s Path National Park Simulator · 80 Страницы длинного поручения · 01:08:35](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/80%20Страницы%20длинного%20поручения/README.md)
+[Forest Ranger Simulator · 11 Закрепление цели · 03:25](../../Steam/Forest%20Ranger%20Simulator/Механики/11%20Закрепление%20цели/README.md) ↔ [Ranger’s Path National Park Simulator · 80 Страницы длинного поручения · 01:08:35](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/80%20Страницы%20длинного%20поручения/README.md)
 
 Автоподсказка по тегам «задание, интерфейс». Сравните действия и результат в обеих карточках.
 
 ### Сходство по тегам · задание, интерфейс
 
-[Forest Ranger Simulator · 52 Смена активной цели · 14:45](../../Steam%20проекты/Forest%20Ranger%20Simulator/Механики/52%20Смена%20активной%20цели/README.md) ↔ [Ranger’s Path National Park Simulator · 80 Страницы длинного поручения · 01:08:35](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/80%20Страницы%20длинного%20поручения/README.md)
+[Forest Ranger Simulator · 52 Смена активной цели · 14:45](../../Steam/Forest%20Ranger%20Simulator/Механики/52%20Смена%20активной%20цели/README.md) ↔ [Ranger’s Path National Park Simulator · 80 Страницы длинного поручения · 01:08:35](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/80%20Страницы%20длинного%20поручения/README.md)
 
 Автоподсказка по тегам «задание, интерфейс». Сравните действия и результат в обеих карточках.
 
 ### Сходство по тегам · навигация, поиск
 
-[Играть за полицию · 42 Живой GPS по номеру · 05:31](../../Реальные%20симуляторы/Играть%20за%20полицию/Механики/42%20Живой%20GPS%20по%20номеру/README.md) ↔ [Ranger’s Path National Park Simulator · 17 Режим Ranger Sense · 21:10](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/17%20Режим%20Ranger%20Sense/README.md)
+[Играть за полицию · 42 Живой GPS по номеру · 05:31](../../Реальные%20симуляторы/Играть%20за%20полицию/Механики/42%20Живой%20GPS%20по%20номеру/README.md) ↔ [Ranger’s Path National Park Simulator · 17 Режим Ranger Sense · 21:10](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/17%20Режим%20Ranger%20Sense/README.md)
 
 Автоподсказка по тегам «навигация, поиск». Сравните действия и результат в обеих карточках.
 
 ### Сходство по тегам · инструменты, управление
 
-[Clean a Pool · 13 Смена инструмента по задаче · 04:30](../../Реальные%20симуляторы/Clean%20a%20Pool/Механики/13%20Смена%20инструмента%20по%20задаче/card.md) ↔ [Ranger’s Path National Park Simulator · 77 Вращение отвёртки мышью · 49:42](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/77%20Вращение%20отвёртки%20мышью/README.md)
+[Clean a Pool · 13 Смена инструмента по задаче · 04:30](../../Реальные%20симуляторы/Clean%20a%20Pool/Механики/13%20Смена%20инструмента%20по%20задаче/card.md) ↔ [Ranger’s Path National Park Simulator · 77 Вращение отвёртки мышью · 49:42](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/77%20Вращение%20отвёртки%20мышью/README.md)
 
 Автоподсказка по тегам «инструменты, управление». Сравните действия и результат в обеих карточках.
 
 ### Сходство по тегам · инструменты, управление
 
-[Clean The Ballpit! · 10 Быстрые слоты · 03:00](../../Реальные%20симуляторы/Clean%20The%20Ballpit/Механики/10%20Быстрые%20слоты/card.md) ↔ [Ranger’s Path National Park Simulator · 77 Вращение отвёртки мышью · 49:42](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/77%20Вращение%20отвёртки%20мышью/README.md)
+[Clean The Ballpit! · 10 Быстрые слоты · 03:00](../../Реальные%20симуляторы/Clean%20The%20Ballpit/Механики/10%20Быстрые%20слоты/card.md) ↔ [Ranger’s Path National Park Simulator · 77 Вращение отвёртки мышью · 49:42](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/77%20Вращение%20отвёртки%20мышью/README.md)
 
 Автоподсказка по тегам «инструменты, управление». Сравните действия и результат в обеих карточках.
 
 ### Сходство по тегам · инструменты, управление
 
-[Ranger’s Path National Park Simulator · 81 Обновление содержания стенда · 01:02:45](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/81%20Обновление%20содержания%20стенда/README.md) ↔ [Trash Goblin · 40 Выбор и возврат губки · 03:52](../../Реальные%20симуляторы/Trash%20Goblin/Механики/40%20Выбор%20и%20возврат%20губки/card.md)
+[Ranger’s Path National Park Simulator · 81 Обновление содержания стенда · 01:02:45](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/81%20Обновление%20содержания%20стенда/README.md) ↔ [Trash Goblin · 40 Выбор и возврат губки · 03:52](../../Реальные%20симуляторы/Trash%20Goblin/Механики/40%20Выбор%20и%20возврат%20губки/card.md)
 
 Автоподсказка по тегам «инструменты, управление». Сравните действия и результат в обеих карточках.
 
 ### Сходство по тегам · инструменты, управление
 
-[Ranger’s Path National Park Simulator · 82 Удары молотком по индикатору · 01:13:21](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/82%20Удары%20молотком%20по%20индикатору/README.md) ↔ [Trash Goblin · 40 Выбор и возврат губки · 03:52](../../Реальные%20симуляторы/Trash%20Goblin/Механики/40%20Выбор%20и%20возврат%20губки/card.md)
+[Ranger’s Path National Park Simulator · 82 Удары молотком по индикатору · 01:13:21](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/82%20Удары%20молотком%20по%20индикатору/README.md) ↔ [Trash Goblin · 40 Выбор и возврат губки · 03:52](../../Реальные%20симуляторы/Trash%20Goblin/Механики/40%20Выбор%20и%20возврат%20губки/card.md)
 
 Автоподсказка по тегам «инструменты, управление». Сравните действия и результат в обеих карточках.
 
 ### Сходство по тегам · исследование, прогрессия
 
-[99 Nights in the Forest · 008 Расширение карты огнём · 02:05](../../Выживание/99%20Nights%20in%20the%20Forest/Механики/008%20Расширение%20карты%20огнём/card.md) ↔ [Ranger’s Path National Park Simulator · 63 Открытие The Featherpost · 55:30](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/63%20Открытие%20The%20Featherpost/README.md)
+[99 Nights in the Forest · 008 Расширение карты огнём · 02:05](../../Выживание/99%20Nights%20in%20the%20Forest/Механики/008%20Расширение%20карты%20огнём/card.md) ↔ [Ranger’s Path National Park Simulator · 63 Открытие The Featherpost · 55:30](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/63%20Открытие%20The%20Featherpost/README.md)
 
 Автоподсказка по тегам «исследование, прогрессия». Сравните действия и результат в обеих карточках.
 
 ### Сходство по тегам · время, транспорт
 
-[Ranch Simulator · 118 Перегон комбайна · 01:08:00](../../Steam/Ranch%20Simulator/Механики/118%20Перегон%20комбайна/README.md) ↔ [Ranger’s Path National Park Simulator · 56 Возврат на машине · 48:10](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/56%20Возврат%20на%20машине/README.md)
+[Ranch Simulator · 118 Перегон комбайна · 01:08:00](../../Steam/Ranch%20Simulator/Механики/118%20Перегон%20комбайна/README.md) ↔ [Ranger’s Path National Park Simulator · 56 Возврат на машине · 48:10](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/56%20Возврат%20на%20машине/README.md)
 
 Автоподсказка по тегам «время, транспорт». Сравните действия и результат в обеих карточках.
 
 ### Сходство по тегам · навигация, обучение
 
-[Clean a Pool · 03 Маршрут к первой цели · 01:40](../../Реальные%20симуляторы/Clean%20a%20Pool/Механики/03%20Маршрут%20к%20первой%20цели/card.md) ↔ [Ranger’s Path National Park Simulator · 02 Вход в штаб · 09:00](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/02%20Вход%20в%20штаб/README.md)
+[Clean a Pool · 03 Маршрут к первой цели · 01:40](../../Реальные%20симуляторы/Clean%20a%20Pool/Механики/03%20Маршрут%20к%20первой%20цели/card.md) ↔ [Ranger’s Path National Park Simulator · 02 Вход в штаб · 09:00](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/02%20Вход%20в%20штаб/README.md)
 
 Автоподсказка по тегам «навигация, обучение». Сравните действия и результат в обеих карточках.
 
 ### Сходство по тегам · навигация, обучение
 
-[Don't Splash · 01 Вводный пролёт · 00:50–01:00](../../Кооперативные%20платформеры/Dont%20Splash/Механики/01%20Вводный%20пролёт/card.md) ↔ [Ranger’s Path National Park Simulator · 02 Вход в штаб · 09:00](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/02%20Вход%20в%20штаб/README.md)
+[Don't Splash · 01 Вводный пролёт · 00:50–01:00](../../Кооперативные%20платформеры/Dont%20Splash/Механики/01%20Вводный%20пролёт/card.md) ↔ [Ranger’s Path National Park Simulator · 02 Вход в штаб · 09:00](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/02%20Вход%20в%20штаб/README.md)
 
 Автоподсказка по тегам «навигация, обучение». Сравните действия и результат в обеих карточках.
 
 ### Сходство по тегам · транспорт, управление
 
-[Ranger’s Path National Park Simulator · 09 Посадка в пикап · 13:50](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/09%20Посадка%20в%20пикап/README.md) ↔ [Road to Area 51 · 05 Посадка в кабину · 01:35](../../Выживание/Road%20to%20Area%2051/Механики/05%20Посадка%20в%20кабину/README.md)
+[Ranger’s Path National Park Simulator · 09 Посадка в пикап · 13:50](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/09%20Посадка%20в%20пикап/README.md) ↔ [Road to Area 51 · 05 Посадка в кабину · 01:35](../../Выживание/Road%20to%20Area%2051/Механики/05%20Посадка%20в%20кабину/README.md)
 
 Автоподсказка по тегам «транспорт, управление». Сравните действия и результат в обеих карточках.
 
 ### Сходство по тегам · интерфейс, обучение
 
-[Bee Swarm Simulator · 001 Обучение по страницам · 00:20](../../Реальные%20симуляторы/Bee%20Swarm%20Simulator/Механики/001%20Обучение%20по%20страницам/card.md) ↔ [Ranger’s Path National Park Simulator · 05 Обучение планшету · 11:40](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/05%20Обучение%20планшету/README.md)
+[Bee Swarm Simulator · 001 Обучение по страницам · 00:20](../../Реальные%20симуляторы/Bee%20Swarm%20Simulator/Механики/001%20Обучение%20по%20страницам/card.md) ↔ [Ranger’s Path National Park Simulator · 05 Обучение планшету · 11:40](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/05%20Обучение%20планшету/README.md)
 
 Автоподсказка по тегам «интерфейс, обучение». Сравните действия и результат в обеих карточках.
 
 ### Сходство по тегам · интерфейс, обучение
 
-[Clean The Ballpit! · 09 Подсветка улучшений · 02:55](../../Реальные%20симуляторы/Clean%20The%20Ballpit/Механики/09%20Подсветка%20улучшений/card.md) ↔ [Ranger’s Path National Park Simulator · 05 Обучение планшету · 11:40](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/05%20Обучение%20планшету/README.md)
+[Clean The Ballpit! · 09 Подсветка улучшений · 02:55](../../Реальные%20симуляторы/Clean%20The%20Ballpit/Механики/09%20Подсветка%20улучшений/card.md) ↔ [Ranger’s Path National Park Simulator · 05 Обучение планшету · 11:40](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/05%20Обучение%20планшету/README.md)
 
 Автоподсказка по тегам «интерфейс, обучение». Сравните действия и результат в обеих карточках.
 
 ### Сходство по тегам · обучение, прогрессия
 
-[Clean a Pool · 37 Новый контракт и сброс снаряжения · 09:57](../../Реальные%20симуляторы/Clean%20a%20Pool/Механики/37%20Новый%20контракт%20и%20сброс%20снаряжения/card.md) ↔ [Ranger’s Path National Park Simulator · 19 Обслуживание маршрутов · 21:40](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/19%20Обслуживание%20маршрутов/README.md)
+[Clean a Pool · 37 Новый контракт и сброс снаряжения · 09:57](../../Реальные%20симуляторы/Clean%20a%20Pool/Механики/37%20Новый%20контракт%20и%20сброс%20снаряжения/card.md) ↔ [Ranger’s Path National Park Simulator · 19 Обслуживание маршрутов · 21:40](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/19%20Обслуживание%20маршрутов/README.md)
 
 Автоподсказка по тегам «обучение, прогрессия». Сравните действия и результат в обеих карточках.
 
 ### Сходство по тегам · обучение, прогрессия
 
-[Ranch Simulator · c06 Выход из вводной цепочки · 00:19:27](../../Steam/Ranch%20Simulator/Механики/c06%20Выход%20из%20вводной%20цепочки/README.md) ↔ [Ranger’s Path National Park Simulator · 19 Обслуживание маршрутов · 21:40](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/19%20Обслуживание%20маршрутов/README.md)
+[Ranch Simulator · c06 Выход из вводной цепочки · 00:19:27](../../Steam/Ranch%20Simulator/Механики/c06%20Выход%20из%20вводной%20цепочки/README.md) ↔ [Ranger’s Path National Park Simulator · 19 Обслуживание маршрутов · 21:40](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/19%20Обслуживание%20маршрутов/README.md)
 
 Автоподсказка по тегам «обучение, прогрессия». Сравните действия и результат в обеих карточках.
 
 ### Сходство по тегам · время, прогрессия
 
-[99 Nights in the Forest · 035 Общий множитель суток · 12:10](../../Выживание/99%20Nights%20in%20the%20Forest/Механики/035%20Общий%20множитель%20суток/card.md) ↔ [Ranger’s Path National Park Simulator · 58 Сон до утра · 49:50](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/58%20Сон%20до%20утра/README.md)
+[99 Nights in the Forest · 035 Общий множитель суток · 12:10](../../Выживание/99%20Nights%20in%20the%20Forest/Механики/035%20Общий%20множитель%20суток/card.md) ↔ [Ranger’s Path National Park Simulator · 58 Сон до утра · 49:50](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/58%20Сон%20до%20утра/README.md)
 
 Автоподсказка по тегам «время, прогрессия». Сравните действия и результат в обеих карточках.
 
 ### Сходство по тегам · время, прогрессия
 
-[99 Nights in the Forest · 069 Продолжение после рубежа · 24:25](../../Выживание/99%20Nights%20in%20the%20Forest/Механики/069%20Продолжение%20после%20рубежа/card.md) ↔ [Ranger’s Path National Park Simulator · 58 Сон до утра · 49:50](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/58%20Сон%20до%20утра/README.md)
+[99 Nights in the Forest · 069 Продолжение после рубежа · 24:25](../../Выживание/99%20Nights%20in%20the%20Forest/Механики/069%20Продолжение%20после%20рубежа/card.md) ↔ [Ranger’s Path National Park Simulator · 58 Сон до утра · 49:50](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/58%20Сон%20до%20утра/README.md)
 
 Автоподсказка по тегам «время, прогрессия». Сравните действия и результат в обеих карточках.
 
 ### Сходство по тегам · выбор, коллекция
 
-[Bee Swarm Simulator · 013 Замена пчелы желе · 01:30](../../Реальные%20симуляторы/Bee%20Swarm%20Simulator/Механики/013%20Замена%20пчелы%20желе/card.md) ↔ [Ranger’s Path National Park Simulator · 70 Вопрос о природе со справочником · 11:46](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/70%20Вопрос%20о%20природе%20со%20справочником/README.md)
+[Bee Swarm Simulator · 013 Замена пчелы желе · 01:30](../../Реальные%20симуляторы/Bee%20Swarm%20Simulator/Механики/013%20Замена%20пчелы%20желе/card.md) ↔ [Ranger’s Path National Park Simulator · 70 Вопрос о природе со справочником · 11:46](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/70%20Вопрос%20о%20природе%20со%20справочником/README.md)
 
 Автоподсказка по тегам «выбор, коллекция». Сравните действия и результат в обеих карточках.
 
 ### Сходство по тегам · выбор, коллекция
 
-[Bee Swarm Simulator · 053 Повторный бросок через Use Another · 11:05](../../Реальные%20симуляторы/Bee%20Swarm%20Simulator/Механики/053%20Повторный%20бросок%20через%20Use%20Another/card.md) ↔ [Ranger’s Path National Park Simulator · 70 Вопрос о природе со справочником · 11:46](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/70%20Вопрос%20о%20природе%20со%20справочником/README.md)
+[Bee Swarm Simulator · 053 Повторный бросок через Use Another · 11:05](../../Реальные%20симуляторы/Bee%20Swarm%20Simulator/Механики/053%20Повторный%20бросок%20через%20Use%20Another/card.md) ↔ [Ranger’s Path National Park Simulator · 70 Вопрос о природе со справочником · 11:46](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/70%20Вопрос%20о%20природе%20со%20справочником/README.md)
 
 Автоподсказка по тегам «выбор, коллекция». Сравните действия и результат в обеих карточках.
 
 ### Сходство по тегам · коллекция, прогрессия
 
-[Станьте финальным боссом · 61 Индекс вариантов · 28:10–28:15](../../Защита%20базы/Станьте%20финальным%20боссом/Механики/61%20Индекс%20вариантов/card.md) ↔ [Ranger’s Path National Park Simulator · 07 Неоткрытые виды · 12:30](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/07%20Неоткрытые%20виды/README.md)
+[Станьте финальным боссом · 61 Индекс вариантов · 28:10–28:15](../../Защита%20базы/Станьте%20финальным%20боссом/Механики/61%20Индекс%20вариантов/card.md) ↔ [Ranger’s Path National Park Simulator · 07 Неоткрытые виды · 12:30](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/07%20Неоткрытые%20виды/README.md)
 
 Автоподсказка по тегам «коллекция, прогрессия». Сравните действия и результат в обеих карточках.
 
 ### Сходство по тегам · коллекция, прогрессия
 
-[Grow a Garden · 55 Смена набора семян · 19:56](../../Реальные%20симуляторы/Grow%20a%20Garden/Механики/55%20Смена%20набора%20семян/card.md) ↔ [Ranger’s Path National Park Simulator · 07 Неоткрытые виды · 12:30](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/07%20Неоткрытые%20виды/README.md)
+[Grow a Garden · 55 Смена набора семян · 19:56](../../Реальные%20симуляторы/Grow%20a%20Garden/Механики/55%20Смена%20набора%20семян/card.md) ↔ [Ranger’s Path National Park Simulator · 07 Неоткрытые виды · 12:30](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/07%20Неоткрытые%20виды/README.md)
 
 Автоподсказка по тегам «коллекция, прогрессия». Сравните действия и результат в обеих карточках.
 
 ### Сходство по тегам · коллекция, прогрессия
 
-[Ranger’s Path National Park Simulator · 54 Сетка открытий · 47:00](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/54%20Сетка%20открытий/README.md) ↔ [Steal an Egg · 064 Вариант обычной находки · 10:15](../../Реальные%20симуляторы/Steal%20an%20Egg/Механики/064%20Вариант%20обычной%20находки/README.md)
+[Ranger’s Path National Park Simulator · 54 Сетка открытий · 47:00](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/54%20Сетка%20открытий/README.md) ↔ [Steal an Egg · 064 Вариант обычной находки · 10:15](../../Реальные%20симуляторы/Steal%20an%20Egg/Механики/064%20Вариант%20обычной%20находки/README.md)
 
 Автоподсказка по тегам «коллекция, прогрессия». Сравните действия и результат в обеих карточках.
 
 ### Сходство по тегам · коллекция, прогрессия
 
-[Ranger’s Path National Park Simulator · 54 Сетка открытий · 47:00](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/54%20Сетка%20открытий/README.md) ↔ [Trash Goblin · 21 Каталог находок · 36:59](../../Реальные%20симуляторы/Trash%20Goblin/Механики/21%20Каталог%20находок/card.md)
+[Ranger’s Path National Park Simulator · 54 Сетка открытий · 47:00](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/54%20Сетка%20открытий/README.md) ↔ [Trash Goblin · 21 Каталог находок · 36:59](../../Реальные%20симуляторы/Trash%20Goblin/Механики/21%20Каталог%20находок/card.md)
 
 Автоподсказка по тегам «коллекция, прогрессия». Сравните действия и результат в обеих карточках.
 
 ### Сходство по тегам · проверка
 
-[Играть за полицию · 18 Наручники и новое меню · 00:59](../../Реальные%20симуляторы/Играть%20за%20полицию/Механики/18%20Наручники%20и%20новое%20меню/README.md) ↔ [Ranger’s Path National Park Simulator · 36 Запрос пропуска · 35:20](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/36%20Запрос%20пропуска/README.md)
+[Играть за полицию · 18 Наручники и новое меню · 00:59](../../Реальные%20симуляторы/Играть%20за%20полицию/Механики/18%20Наручники%20и%20новое%20меню/README.md) ↔ [Ranger’s Path National Park Simulator · 36 Запрос пропуска · 35:20](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/36%20Запрос%20пропуска/README.md)
 
 Автоподсказка по тегам «проверка». Сравните действия и результат в обеих карточках.
 
 ### Сходство по тегам · проверка
 
-[Играть за полицию · 23 Ориентировки BOLO · 04:50](../../Реальные%20симуляторы/Играть%20за%20полицию/Механики/23%20Ориентировки%20BOLO/README.md) ↔ [Ranger’s Path National Park Simulator · 37 Классификация нарушения · 36:00](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/37%20Классификация%20нарушения/README.md)
+[Играть за полицию · 23 Ориентировки BOLO · 04:50](../../Реальные%20симуляторы/Играть%20за%20полицию/Механики/23%20Ориентировки%20BOLO/README.md) ↔ [Ranger’s Path National Park Simulator · 37 Классификация нарушения · 36:00](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/37%20Классификация%20нарушения/README.md)
 
 Автоподсказка по тегам «проверка». Сравните действия и результат в обеих карточках.
 
 ### Сходство по тегам · проверка
 
-[Играть за полицию · 26 Штраф у гидранта · 05:45](../../Реальные%20симуляторы/Играть%20за%20полицию/Механики/26%20Штраф%20у%20гидранта/README.md) ↔ [Ranger’s Path National Park Simulator · 38 Первый зачёт · 36:20](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/38%20Первый%20зачёт/README.md)
+[Играть за полицию · 26 Штраф у гидранта · 05:45](../../Реальные%20симуляторы/Играть%20за%20полицию/Механики/26%20Штраф%20у%20гидранта/README.md) ↔ [Ranger’s Path National Park Simulator · 38 Первый зачёт · 36:20](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/38%20Первый%20зачёт/README.md)
 
 Автоподсказка по тегам «проверка». Сравните действия и результат в обеих карточках.
 
 ### Сходство по тегам · проверка
 
-[Играть за полицию · 26 Штраф у гидранта · 05:45](../../Реальные%20симуляторы/Играть%20за%20полицию/Механики/26%20Штраф%20у%20гидранта/README.md) ↔ [Ranger’s Path National Park Simulator · 39 Сверка второго документа · 36:40](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/39%20Сверка%20второго%20документа/README.md)
+[Играть за полицию · 26 Штраф у гидранта · 05:45](../../Реальные%20симуляторы/Играть%20за%20полицию/Механики/26%20Штраф%20у%20гидранта/README.md) ↔ [Ranger’s Path National Park Simulator · 39 Сверка второго документа · 36:40](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/39%20Сверка%20второго%20документа/README.md)
 
 Автоподсказка по тегам «проверка». Сравните действия и результат в обеих карточках.
 
 ### Сходство по тегам · проверка
 
-[Играть за полицию · 29 Личность и метка CLEAR · 08:26](../../Реальные%20симуляторы/Играть%20за%20полицию/Механики/29%20Личность%20и%20метка%20CLEAR/README.md) ↔ [Ranger’s Path National Park Simulator · 38 Первый зачёт · 36:20](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/38%20Первый%20зачёт/README.md)
+[Играть за полицию · 29 Личность и метка CLEAR · 08:26](../../Реальные%20симуляторы/Играть%20за%20полицию/Механики/29%20Личность%20и%20метка%20CLEAR/README.md) ↔ [Ranger’s Path National Park Simulator · 38 Первый зачёт · 36:20](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/38%20Первый%20зачёт/README.md)
 
 Автоподсказка по тегам «проверка». Сравните действия и результат в обеих карточках.
 
 ### Сходство по тегам · проверка
 
-[Играть за полицию · 29 Личность и метка CLEAR · 08:26](../../Реальные%20симуляторы/Играть%20за%20полицию/Механики/29%20Личность%20и%20метка%20CLEAR/README.md) ↔ [Ranger’s Path National Park Simulator · 39 Сверка второго документа · 36:40](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/39%20Сверка%20второго%20документа/README.md)
+[Играть за полицию · 29 Личность и метка CLEAR · 08:26](../../Реальные%20симуляторы/Играть%20за%20полицию/Механики/29%20Личность%20и%20метка%20CLEAR/README.md) ↔ [Ranger’s Path National Park Simulator · 39 Сверка второго документа · 36:40](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/39%20Сверка%20второго%20документа/README.md)
 
 Автоподсказка по тегам «проверка». Сравните действия и результат в обеих карточках.
 
 ### Сходство по тегам · проверка
 
-[Играть за полицию · 30 Штраф на пляже · 07:55](../../Реальные%20симуляторы/Играть%20за%20полицию/Механики/30%20Штраф%20на%20пляже/README.md) ↔ [Ranger’s Path National Park Simulator · 42 Вариант штрафа · 38:30](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/42%20Вариант%20штрафа/README.md)
+[Играть за полицию · 30 Штраф на пляже · 07:55](../../Реальные%20симуляторы/Играть%20за%20полицию/Механики/30%20Штраф%20на%20пляже/README.md) ↔ [Ranger’s Path National Park Simulator · 42 Вариант штрафа · 38:30](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/42%20Вариант%20штрафа/README.md)
 
 Автоподсказка по тегам «проверка». Сравните действия и результат в обеих карточках.
 
 ### Сходство по тегам · проверка
 
-[Играть за полицию · 30 Штраф на пляже · 07:55](../../Реальные%20симуляторы/Играть%20за%20полицию/Механики/30%20Штраф%20на%20пляже/README.md) ↔ [Ranger’s Path National Park Simulator · 52 Проверка вне лагеря · 46:00](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/52%20Проверка%20вне%20лагеря/README.md)
+[Играть за полицию · 30 Штраф на пляже · 07:55](../../Реальные%20симуляторы/Играть%20за%20полицию/Механики/30%20Штраф%20на%20пляже/README.md) ↔ [Ranger’s Path National Park Simulator · 52 Проверка вне лагеря · 46:00](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/52%20Проверка%20вне%20лагеря/README.md)
 
 Автоподсказка по тегам «проверка». Сравните действия и результат в обеих карточках.
 
 ### Сходство по тегам · проверка
 
-[Играть за полицию · 31 Драка и роли участников · 08:16](../../Реальные%20симуляторы/Играть%20за%20полицию/Механики/31%20Драка%20и%20роли%20участников/README.md) ↔ [Ranger’s Path National Park Simulator · 75 Зачёт двух условий расследования · 36:13](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/75%20Зачёт%20двух%20условий%20расследования/README.md)
+[Играть за полицию · 31 Драка и роли участников · 08:16](../../Реальные%20симуляторы/Играть%20за%20полицию/Механики/31%20Драка%20и%20роли%20участников/README.md) ↔ [Ranger’s Path National Park Simulator · 75 Зачёт двух условий расследования · 36:13](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/75%20Зачёт%20двух%20условий%20расследования/README.md)
 
 Автоподсказка по тегам «проверка». Сравните действия и результат в обеих карточках.
 
 ### Сходство по тегам · проверка
 
-[Ranger’s Path National Park Simulator · 75 Зачёт двух условий расследования · 36:13](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/75%20Зачёт%20двух%20условий%20расследования/README.md) ↔ [Trash Goblin · 08 Проверка заказа · 06:24](../../Реальные%20симуляторы/Trash%20Goblin/Механики/08%20Проверка%20заказа/card.md)
+[Ranger’s Path National Park Simulator · 75 Зачёт двух условий расследования · 36:13](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/75%20Зачёт%20двух%20условий%20расследования/README.md) ↔ [Trash Goblin · 08 Проверка заказа · 06:24](../../Реальные%20симуляторы/Trash%20Goblin/Механики/08%20Проверка%20заказа/card.md)
 
 Автоподсказка по тегам «проверка». Сравните действия и результат в обеих карточках.
 
 ## Начало службы
 
-- [Ranger’s Path National Park Simulator · 01 Список вводных задач · 07:50](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/01%20Список%20вводных%20задач/README.md) — [задание](../Теги/tags-задание.md) · [обучение](../Теги/tags-обучение.md)
-- [Ranger’s Path National Park Simulator · 02 Вход в штаб · 09:00](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/02%20Вход%20в%20штаб/README.md) — [навигация](../Теги/tags-навигация.md) · [обучение](../Теги/tags-обучение.md)
-- [Ranger’s Path National Park Simulator · 03 Получение рации · 11:05](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/03%20Получение%20рации/README.md) — [задание](../Теги/tags-задание.md) · [снаряжение](../Теги/tags-снаряжение.md)
-- [Ranger’s Path National Park Simulator · 04 Служебная форма · 11:30](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/04%20Служебная%20форма/README.md) — [снаряжение](../Теги/tags-снаряжение.md) · [обучение](../Теги/tags-обучение.md)
-- [Ranger’s Path National Park Simulator · 05 Обучение планшету · 11:40](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/05%20Обучение%20планшету/README.md) — [интерфейс](../Теги/tags-интерфейс.md) · [обучение](../Теги/tags-обучение.md)
-- [Ranger’s Path National Park Simulator · 06 Карта и позиция · 12:10](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/06%20Карта%20и%20позиция/README.md) — [карта](../Теги/tags-карта.md) · [навигация](../Теги/tags-навигация.md)
-- [Ranger’s Path National Park Simulator · 07 Неоткрытые виды · 12:30](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/07%20Неоткрытые%20виды/README.md) — [коллекция](../Теги/tags-коллекция.md) · [прогрессия](../Теги/tags-прогрессия.md)
-- [Ranger’s Path National Park Simulator · 08 Журнал смены · 12:40](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/08%20Журнал%20смены/README.md) — [прогрессия](../Теги/tags-прогрессия.md) · [задание](../Теги/tags-задание.md)
+- [Ranger’s Path National Park Simulator · 01 Список вводных задач · 07:50](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/01%20Список%20вводных%20задач/README.md) — [задание](../Теги/tags-задание.md) · [обучение](../Теги/tags-обучение.md)
+- [Ranger’s Path National Park Simulator · 02 Вход в штаб · 09:00](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/02%20Вход%20в%20штаб/README.md) — [навигация](../Теги/tags-навигация.md) · [обучение](../Теги/tags-обучение.md)
+- [Ranger’s Path National Park Simulator · 03 Получение рации · 11:05](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/03%20Получение%20рации/README.md) — [задание](../Теги/tags-задание.md) · [снаряжение](../Теги/tags-снаряжение.md)
+- [Ranger’s Path National Park Simulator · 04 Служебная форма · 11:30](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/04%20Служебная%20форма/README.md) — [снаряжение](../Теги/tags-снаряжение.md) · [обучение](../Теги/tags-обучение.md)
+- [Ranger’s Path National Park Simulator · 05 Обучение планшету · 11:40](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/05%20Обучение%20планшету/README.md) — [интерфейс](../Теги/tags-интерфейс.md) · [обучение](../Теги/tags-обучение.md)
+- [Ranger’s Path National Park Simulator · 06 Карта и позиция · 12:10](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/06%20Карта%20и%20позиция/README.md) — [карта](../Теги/tags-карта.md) · [навигация](../Теги/tags-навигация.md)
+- [Ranger’s Path National Park Simulator · 07 Неоткрытые виды · 12:30](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/07%20Неоткрытые%20виды/README.md) — [коллекция](../Теги/tags-коллекция.md) · [прогрессия](../Теги/tags-прогрессия.md)
+- [Ranger’s Path National Park Simulator · 08 Журнал смены · 12:40](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/08%20Журнал%20смены/README.md) — [прогрессия](../Теги/tags-прогрессия.md) · [задание](../Теги/tags-задание.md)
 ## Машина и тропа
 
-- [Ranger’s Path National Park Simulator · 09 Посадка в пикап · 13:50](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/09%20Посадка%20в%20пикап/README.md) — [транспорт](../Теги/tags-транспорт.md) · [управление](../Теги/tags-управление.md)
-- [Ranger’s Path National Park Simulator · 10 Выезд на дорогу · 14:10](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/10%20Выезд%20на%20дорогу/README.md) — [транспорт](../Теги/tags-транспорт.md) · [навигация](../Теги/tags-навигация.md)
-- [Ranger’s Path National Park Simulator · 11 Остановка на обочине · 15:10](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/11%20Остановка%20на%20обочине/README.md) — [транспорт](../Теги/tags-транспорт.md) · [навигация](../Теги/tags-навигация.md)
-- [Ranger’s Path National Park Simulator · 12 Переход к пешему обходу · 15:40](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/12%20Переход%20к%20пешему%20обходу/README.md) — [транспорт](../Теги/tags-транспорт.md) · [исследование](../Теги/tags-исследование.md)
-- [Ranger’s Path National Park Simulator · 13 Колесо инструментов · 16:50](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/13%20Колесо%20инструментов/README.md) — [инструменты](../Теги/tags-инструменты.md) · [интерфейс](../Теги/tags-интерфейс.md)
-- [Ranger’s Path National Park Simulator · 14 Стрелка на развилке · 18:00](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/14%20Стрелка%20на%20развилке/README.md) — [навигация](../Теги/tags-навигация.md) · [окружение](../Теги/tags-окружение.md)
-- [Ranger’s Path National Park Simulator · 15 Обнаружение стенда · 18:20](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/15%20Обнаружение%20стенда/README.md) — [поиск](../Теги/tags-поиск.md) · [задание](../Теги/tags-задание.md)
-- [Ranger’s Path National Park Simulator · 16 Работа у щита · 18:40](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/16%20Работа%20у%20щита/README.md) — [ремонт](../Теги/tags-ремонт.md) · [инструменты](../Теги/tags-инструменты.md)
-- [Ranger’s Path National Park Simulator · 17 Режим Ranger Sense · 21:10](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/17%20Режим%20Ranger%20Sense/README.md) — [поиск](../Теги/tags-поиск.md) · [навигация](../Теги/tags-навигация.md)
-- [Ranger’s Path National Park Simulator · 18 Восстановление стрелки · 21:30](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/18%20Восстановление%20стрелки/README.md) — [ремонт](../Теги/tags-ремонт.md) · [обратная-связь](../Теги/tags-обратная-связь.md)
-- [Ranger’s Path National Park Simulator · 19 Обслуживание маршрутов · 21:40](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/19%20Обслуживание%20маршрутов/README.md) — [прогрессия](../Теги/tags-прогрессия.md) · [обучение](../Теги/tags-обучение.md)
+- [Ranger’s Path National Park Simulator · 09 Посадка в пикап · 13:50](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/09%20Посадка%20в%20пикап/README.md) — [транспорт](../Теги/tags-транспорт.md) · [управление](../Теги/tags-управление.md)
+- [Ranger’s Path National Park Simulator · 10 Выезд на дорогу · 14:10](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/10%20Выезд%20на%20дорогу/README.md) — [транспорт](../Теги/tags-транспорт.md) · [навигация](../Теги/tags-навигация.md)
+- [Ranger’s Path National Park Simulator · 11 Остановка на обочине · 15:10](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/11%20Остановка%20на%20обочине/README.md) — [транспорт](../Теги/tags-транспорт.md) · [навигация](../Теги/tags-навигация.md)
+- [Ranger’s Path National Park Simulator · 12 Переход к пешему обходу · 15:40](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/12%20Переход%20к%20пешему%20обходу/README.md) — [транспорт](../Теги/tags-транспорт.md) · [исследование](../Теги/tags-исследование.md)
+- [Ranger’s Path National Park Simulator · 13 Колесо инструментов · 16:50](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/13%20Колесо%20инструментов/README.md) — [инструменты](../Теги/tags-инструменты.md) · [интерфейс](../Теги/tags-интерфейс.md)
+- [Ranger’s Path National Park Simulator · 14 Стрелка на развилке · 18:00](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/14%20Стрелка%20на%20развилке/README.md) — [навигация](../Теги/tags-навигация.md) · [окружение](../Теги/tags-окружение.md)
+- [Ranger’s Path National Park Simulator · 15 Обнаружение стенда · 18:20](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/15%20Обнаружение%20стенда/README.md) — [поиск](../Теги/tags-поиск.md) · [задание](../Теги/tags-задание.md)
+- [Ranger’s Path National Park Simulator · 16 Работа у щита · 18:40](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/16%20Работа%20у%20щита/README.md) — [ремонт](../Теги/tags-ремонт.md) · [инструменты](../Теги/tags-инструменты.md)
+- [Ranger’s Path National Park Simulator · 17 Режим Ranger Sense · 21:10](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/17%20Режим%20Ranger%20Sense/README.md) — [поиск](../Теги/tags-поиск.md) · [навигация](../Теги/tags-навигация.md)
+- [Ranger’s Path National Park Simulator · 18 Восстановление стрелки · 21:30](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/18%20Восстановление%20стрелки/README.md) — [ремонт](../Теги/tags-ремонт.md) · [обратная-связь](../Теги/tags-обратная-связь.md)
+- [Ranger’s Path National Park Simulator · 19 Обслуживание маршрутов · 21:40](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/19%20Обслуживание%20маршрутов/README.md) — [прогрессия](../Теги/tags-прогрессия.md) · [обучение](../Теги/tags-обучение.md)
 ## Подготовка стоянки
 
-- [Ranger’s Path National Park Simulator · 20 Фотография до уборки · 23:10](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/20%20Фотография%20до%20уборки/README.md) — [фотография](../Теги/tags-фотография.md) · [задание](../Теги/tags-задание.md)
-- [Ranger’s Path National Park Simulator · 21 Уборка по списку · 23:30](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/21%20Уборка%20по%20списку/README.md) — [сбор](../Теги/tags-сбор.md) · [задание](../Теги/tags-задание.md)
-- [Ranger’s Path National Park Simulator · 22 Шесть единиц мусора · 24:24](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/22%20Шесть%20единиц%20мусора/README.md) — [сбор](../Теги/tags-сбор.md) · [прогрессия](../Теги/tags-прогрессия.md)
-- [Ranger’s Path National Park Simulator · 23 Ремонт стола · 24:30](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/23%20Ремонт%20стола/README.md) — [ремонт](../Теги/tags-ремонт.md) · [взаимодействие](../Теги/tags-взаимодействие.md)
-- [Ranger’s Path National Park Simulator · 24 Второй объект ремонта · 25:00](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/24%20Второй%20объект%20ремонта/README.md) — [ремонт](../Теги/tags-ремонт.md) · [окружение](../Теги/tags-окружение.md)
-- [Ranger’s Path National Park Simulator · 25 Фотография после ремонта · 25:33](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/25%20Фотография%20после%20ремонта/README.md) — [фотография](../Теги/tags-фотография.md) · [задание](../Теги/tags-задание.md)
-- [Ranger’s Path National Park Simulator · 26 Переход к открытию парка · 26:20](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/26%20Переход%20к%20открытию%20парка/README.md) — [прогрессия](../Теги/tags-прогрессия.md) · [задание](../Теги/tags-задание.md)
-- [Ranger’s Path National Park Simulator · 27 Повторный ремонт стенда · 28:50](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/27%20Повторный%20ремонт%20стенда/README.md) — [ремонт](../Теги/tags-ремонт.md) · [навигация](../Теги/tags-навигация.md)
-- [Ranger’s Path National Park Simulator · 28 Разделение ствола · 29:20](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/28%20Разделение%20ствола/README.md) — [инструменты](../Теги/tags-инструменты.md) · [расчистка](../Теги/tags-расчистка.md)
-- [Ranger’s Path National Park Simulator · 29 Освобождение прохода · 29:50](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/29%20Освобождение%20прохода/README.md) — [расчистка](../Теги/tags-расчистка.md) · [задание](../Теги/tags-задание.md)
-- [Ranger’s Path National Park Simulator · 30 Облако при расчистке · 30:20](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/30%20Облако%20при%20расчистке/README.md) — [расчистка](../Теги/tags-расчистка.md) · [обратная-связь](../Теги/tags-обратная-связь.md)
-- [Ranger’s Path National Park Simulator · 31 Ремонт попутного указателя · 30:50](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/31%20Ремонт%20попутного%20указателя/README.md) — [ремонт](../Теги/tags-ремонт.md) · [навигация](../Теги/tags-навигация.md)
-- [Ranger’s Path National Park Simulator · 32 Последний маркер · 31:35](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/32%20Последний%20маркер/README.md) — [прогрессия](../Теги/tags-прогрессия.md) · [задание](../Теги/tags-задание.md)
+- [Ranger’s Path National Park Simulator · 20 Фотография до уборки · 23:10](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/20%20Фотография%20до%20уборки/README.md) — [фотография](../Теги/tags-фотография.md) · [задание](../Теги/tags-задание.md)
+- [Ranger’s Path National Park Simulator · 21 Уборка по списку · 23:30](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/21%20Уборка%20по%20списку/README.md) — [сбор](../Теги/tags-сбор.md) · [задание](../Теги/tags-задание.md)
+- [Ranger’s Path National Park Simulator · 22 Шесть единиц мусора · 24:24](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/22%20Шесть%20единиц%20мусора/README.md) — [сбор](../Теги/tags-сбор.md) · [прогрессия](../Теги/tags-прогрессия.md)
+- [Ranger’s Path National Park Simulator · 23 Ремонт стола · 24:30](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/23%20Ремонт%20стола/README.md) — [ремонт](../Теги/tags-ремонт.md) · [взаимодействие](../Теги/tags-взаимодействие.md)
+- [Ranger’s Path National Park Simulator · 24 Второй объект ремонта · 25:00](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/24%20Второй%20объект%20ремонта/README.md) — [ремонт](../Теги/tags-ремонт.md) · [окружение](../Теги/tags-окружение.md)
+- [Ranger’s Path National Park Simulator · 25 Фотография после ремонта · 25:33](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/25%20Фотография%20после%20ремонта/README.md) — [фотография](../Теги/tags-фотография.md) · [задание](../Теги/tags-задание.md)
+- [Ranger’s Path National Park Simulator · 26 Переход к открытию парка · 26:20](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/26%20Переход%20к%20открытию%20парка/README.md) — [прогрессия](../Теги/tags-прогрессия.md) · [задание](../Теги/tags-задание.md)
+- [Ranger’s Path National Park Simulator · 27 Повторный ремонт стенда · 28:50](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/27%20Повторный%20ремонт%20стенда/README.md) — [ремонт](../Теги/tags-ремонт.md) · [навигация](../Теги/tags-навигация.md)
+- [Ranger’s Path National Park Simulator · 28 Разделение ствола · 29:20](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/28%20Разделение%20ствола/README.md) — [инструменты](../Теги/tags-инструменты.md) · [расчистка](../Теги/tags-расчистка.md)
+- [Ranger’s Path National Park Simulator · 29 Освобождение прохода · 29:50](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/29%20Освобождение%20прохода/README.md) — [расчистка](../Теги/tags-расчистка.md) · [задание](../Теги/tags-задание.md)
+- [Ranger’s Path National Park Simulator · 30 Облако при расчистке · 30:20](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/30%20Облако%20при%20расчистке/README.md) — [расчистка](../Теги/tags-расчистка.md) · [обратная-связь](../Теги/tags-обратная-связь.md)
+- [Ranger’s Path National Park Simulator · 31 Ремонт попутного указателя · 30:50](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/31%20Ремонт%20попутного%20указателя/README.md) — [ремонт](../Теги/tags-ремонт.md) · [навигация](../Теги/tags-навигация.md)
+- [Ranger’s Path National Park Simulator · 32 Последний маркер · 31:35](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/32%20Последний%20маркер/README.md) — [прогрессия](../Теги/tags-прогрессия.md) · [задание](../Теги/tags-задание.md)
 ## Посетители
 
-- [Ranger’s Path National Park Simulator · 33 Повторный визит в лагерь · 33:10](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/33%20Повторный%20визит%20в%20лагерь/README.md) — [окружение](../Теги/tags-окружение.md) · [событие](../Теги/tags-событие.md)
-- [Ranger’s Path National Park Simulator · 34 Поведение медведя · 34:20](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/34%20Поведение%20медведя/README.md) — [фотография](../Теги/tags-фотография.md) · [коллекция](../Теги/tags-коллекция.md)
-- [Ranger’s Path National Park Simulator · 35 Правила проверки · 35:00](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/35%20Правила%20проверки/README.md) — [обучение](../Теги/tags-обучение.md) · [диалог](../Теги/tags-диалог.md)
-- [Ranger’s Path National Park Simulator · 36 Запрос пропуска · 35:20](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/36%20Запрос%20пропуска/README.md) — [диалог](../Теги/tags-диалог.md) · [проверка](../Теги/tags-проверка.md)
-- [Ranger’s Path National Park Simulator · 37 Классификация нарушения · 36:00](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/37%20Классификация%20нарушения/README.md) — [проверка](../Теги/tags-проверка.md) · [выбор](../Теги/tags-выбор.md)
-- [Ranger’s Path National Park Simulator · 38 Первый зачёт · 36:20](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/38%20Первый%20зачёт/README.md) — [прогрессия](../Теги/tags-прогрессия.md) · [проверка](../Теги/tags-проверка.md)
-- [Ranger’s Path National Park Simulator · 39 Сверка второго документа · 36:40](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/39%20Сверка%20второго%20документа/README.md) — [проверка](../Теги/tags-проверка.md) · [интерфейс](../Теги/tags-интерфейс.md)
-- [Ranger’s Path National Park Simulator · 40 Выбор меры отдельно от причины · 36:54](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/40%20Выбор%20меры%20отдельно%20от%20причины/README.md) — [выбор](../Теги/tags-выбор.md) · [диалог](../Теги/tags-диалог.md)
-- [Ranger’s Path National Park Simulator · 41 Предупреждение и ответ · 37:00](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/41%20Предупреждение%20и%20ответ/README.md) — [диалог](../Теги/tags-диалог.md) · [обратная-связь](../Теги/tags-обратная-связь.md)
-- [Ranger’s Path National Park Simulator · 42 Вариант штрафа · 38:30](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/42%20Вариант%20штрафа/README.md) — [проверка](../Теги/tags-проверка.md) · [выбор](../Теги/tags-выбор.md)
-- [Ranger’s Path National Park Simulator · 43 Продвижение после решения · 38:35](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/43%20Продвижение%20после%20решения/README.md) — [прогрессия](../Теги/tags-прогрессия.md) · [диалог](../Теги/tags-диалог.md)
-- [Ranger’s Path National Park Simulator · 44 Вызов после проверок · 39:30](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/44%20Вызов%20после%20проверок/README.md) — [событие](../Теги/tags-событие.md) · [задание](../Теги/tags-задание.md)
+- [Ranger’s Path National Park Simulator · 33 Повторный визит в лагерь · 33:10](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/33%20Повторный%20визит%20в%20лагерь/README.md) — [окружение](../Теги/tags-окружение.md) · [событие](../Теги/tags-событие.md)
+- [Ranger’s Path National Park Simulator · 34 Поведение медведя · 34:20](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/34%20Поведение%20медведя/README.md) — [фотография](../Теги/tags-фотография.md) · [коллекция](../Теги/tags-коллекция.md)
+- [Ranger’s Path National Park Simulator · 35 Правила проверки · 35:00](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/35%20Правила%20проверки/README.md) — [обучение](../Теги/tags-обучение.md) · [диалог](../Теги/tags-диалог.md)
+- [Ranger’s Path National Park Simulator · 36 Запрос пропуска · 35:20](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/36%20Запрос%20пропуска/README.md) — [диалог](../Теги/tags-диалог.md) · [проверка](../Теги/tags-проверка.md)
+- [Ranger’s Path National Park Simulator · 37 Классификация нарушения · 36:00](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/37%20Классификация%20нарушения/README.md) — [проверка](../Теги/tags-проверка.md) · [выбор](../Теги/tags-выбор.md)
+- [Ranger’s Path National Park Simulator · 38 Первый зачёт · 36:20](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/38%20Первый%20зачёт/README.md) — [прогрессия](../Теги/tags-прогрессия.md) · [проверка](../Теги/tags-проверка.md)
+- [Ranger’s Path National Park Simulator · 39 Сверка второго документа · 36:40](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/39%20Сверка%20второго%20документа/README.md) — [проверка](../Теги/tags-проверка.md) · [интерфейс](../Теги/tags-интерфейс.md)
+- [Ranger’s Path National Park Simulator · 40 Выбор меры отдельно от причины · 36:54](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/40%20Выбор%20меры%20отдельно%20от%20причины/README.md) — [выбор](../Теги/tags-выбор.md) · [диалог](../Теги/tags-диалог.md)
+- [Ranger’s Path National Park Simulator · 41 Предупреждение и ответ · 37:00](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/41%20Предупреждение%20и%20ответ/README.md) — [диалог](../Теги/tags-диалог.md) · [обратная-связь](../Теги/tags-обратная-связь.md)
+- [Ranger’s Path National Park Simulator · 42 Вариант штрафа · 38:30](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/42%20Вариант%20штрафа/README.md) — [проверка](../Теги/tags-проверка.md) · [выбор](../Теги/tags-выбор.md)
+- [Ranger’s Path National Park Simulator · 43 Продвижение после решения · 38:35](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/43%20Продвижение%20после%20решения/README.md) — [прогрессия](../Теги/tags-прогрессия.md) · [диалог](../Теги/tags-диалог.md)
+- [Ranger’s Path National Park Simulator · 44 Вызов после проверок · 39:30](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/44%20Вызов%20после%20проверок/README.md) — [событие](../Теги/tags-событие.md) · [задание](../Теги/tags-задание.md)
 ## Поиск и спасение
 
-- [Ranger’s Path National Park Simulator · 45 Поисковый район · 41:40](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/45%20Поисковый%20район/README.md) — [карта](../Теги/tags-карта.md) · [поиск](../Теги/tags-поиск.md)
-- [Ranger’s Path National Park Simulator · 46 Контакт с пропавшим · 42:10](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/46%20Контакт%20с%20пропавшим/README.md) — [поиск](../Теги/tags-поиск.md) · [диалог](../Теги/tags-диалог.md)
-- [Ranger’s Path National Park Simulator · 47 Осмотр через Ranger Sense · 42:50](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/47%20Осмотр%20через%20Ranger%20Sense/README.md) — [поиск](../Теги/tags-поиск.md) · [взаимодействие](../Теги/tags-взаимодействие.md)
-- [Ranger’s Path National Park Simulator · 48 Выбор помощи в игре · 43:05](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/48%20Выбор%20помощи%20в%20игре/README.md) — [выбор](../Теги/tags-выбор.md) · [спасение](../Теги/tags-спасение.md)
-- [Ranger’s Path National Park Simulator · 49 Ответ персонажа · 43:20](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/49%20Ответ%20персонажа/README.md) — [диалог](../Теги/tags-диалог.md) · [спасение](../Теги/tags-спасение.md)
-- [Ranger’s Path National Park Simulator · 50 Отдельный вызов спасателей · 43:30](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/50%20Отдельный%20вызов%20спасателей/README.md) — [спасение](../Теги/tags-спасение.md) · [управление](../Теги/tags-управление.md)
-- [Ranger’s Path National Park Simulator · 51 Завершение спасения · 43:55](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/51%20Завершение%20спасения/README.md) — [спасение](../Теги/tags-спасение.md) · [прогрессия](../Теги/tags-прогрессия.md)
-- [Ranger’s Path National Park Simulator · 52 Проверка вне лагеря · 46:00](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/52%20Проверка%20вне%20лагеря/README.md) — [диалог](../Теги/tags-диалог.md) · [проверка](../Теги/tags-проверка.md)
+- [Ranger’s Path National Park Simulator · 45 Поисковый район · 41:40](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/45%20Поисковый%20район/README.md) — [карта](../Теги/tags-карта.md) · [поиск](../Теги/tags-поиск.md)
+- [Ranger’s Path National Park Simulator · 46 Контакт с пропавшим · 42:10](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/46%20Контакт%20с%20пропавшим/README.md) — [поиск](../Теги/tags-поиск.md) · [диалог](../Теги/tags-диалог.md)
+- [Ranger’s Path National Park Simulator · 47 Осмотр через Ranger Sense · 42:50](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/47%20Осмотр%20через%20Ranger%20Sense/README.md) — [поиск](../Теги/tags-поиск.md) · [взаимодействие](../Теги/tags-взаимодействие.md)
+- [Ranger’s Path National Park Simulator · 48 Выбор помощи в игре · 43:05](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/48%20Выбор%20помощи%20в%20игре/README.md) — [выбор](../Теги/tags-выбор.md) · [спасение](../Теги/tags-спасение.md)
+- [Ranger’s Path National Park Simulator · 49 Ответ персонажа · 43:20](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/49%20Ответ%20персонажа/README.md) — [диалог](../Теги/tags-диалог.md) · [спасение](../Теги/tags-спасение.md)
+- [Ranger’s Path National Park Simulator · 50 Отдельный вызов спасателей · 43:30](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/50%20Отдельный%20вызов%20спасателей/README.md) — [спасение](../Теги/tags-спасение.md) · [управление](../Теги/tags-управление.md)
+- [Ranger’s Path National Park Simulator · 51 Завершение спасения · 43:55](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/51%20Завершение%20спасения/README.md) — [спасение](../Теги/tags-спасение.md) · [прогрессия](../Теги/tags-прогрессия.md)
+- [Ranger’s Path National Park Simulator · 52 Проверка вне лагеря · 46:00](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/52%20Проверка%20вне%20лагеря/README.md) — [диалог](../Теги/tags-диалог.md) · [проверка](../Теги/tags-проверка.md)
 ## Личный журнал и новая смена
 
-- [Ranger’s Path National Park Simulator · 53 Коллекция поведения · 46:50](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/53%20Коллекция%20поведения/README.md) — [коллекция](../Теги/tags-коллекция.md) · [фотография](../Теги/tags-фотография.md)
-- [Ranger’s Path National Park Simulator · 54 Сетка открытий · 47:00](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/54%20Сетка%20открытий/README.md) — [коллекция](../Теги/tags-коллекция.md) · [прогрессия](../Теги/tags-прогрессия.md)
-- [Ranger’s Path National Park Simulator · 55 Растения и места · 47:30](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/55%20Растения%20и%20места/README.md) — [коллекция](../Теги/tags-коллекция.md) · [исследование](../Теги/tags-исследование.md)
-- [Ranger’s Path National Park Simulator · 56 Возврат на машине · 48:10](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/56%20Возврат%20на%20машине/README.md) — [транспорт](../Теги/tags-транспорт.md) · [время](../Теги/tags-время.md)
-- [Ranger’s Path National Park Simulator · 57 Граница смены · 48:50](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/57%20Граница%20смены/README.md) — [время](../Теги/tags-время.md) · [обучение](../Теги/tags-обучение.md)
-- [Ranger’s Path National Park Simulator · 58 Сон до утра · 49:50](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/58%20Сон%20до%20утра/README.md) — [время](../Теги/tags-время.md) · [прогрессия](../Теги/tags-прогрессия.md)
-- [Ranger’s Path National Park Simulator · 59 Шляпа рейнджера · 50:03](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/59%20Шляпа%20рейнджера/README.md) — [снаряжение](../Теги/tags-снаряжение.md) · [прогрессия](../Теги/tags-прогрессия.md)
-- [Ranger’s Path National Park Simulator · 60 Второй выезд · 51:20](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/60%20Второй%20выезд/README.md) — [транспорт](../Теги/tags-транспорт.md) · [задание](../Теги/tags-задание.md)
-- [Ranger’s Path National Park Simulator · 61 Пеший участок у озера · 53:20](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/61%20Пеший%20участок%20у%20озера/README.md) — [навигация](../Теги/tags-навигация.md) · [исследование](../Теги/tags-исследование.md)
-- [Ranger’s Path National Park Simulator · 62 Попутная работа · 54:38](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/62%20Попутная%20работа/README.md) — [ремонт](../Теги/tags-ремонт.md) · [исследование](../Теги/tags-исследование.md)
-- [Ranger’s Path National Park Simulator · 63 Открытие The Featherpost · 55:30](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/63%20Открытие%20The%20Featherpost/README.md) — [исследование](../Теги/tags-исследование.md) · [прогрессия](../Теги/tags-прогрессия.md)
-- [Ranger’s Path National Park Simulator · 64 Расчистка по дороге · 57:40](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/64%20Расчистка%20по%20дороге/README.md) — [расчистка](../Теги/tags-расчистка.md) · [повторение](../Теги/tags-повторение.md)
-- [Ranger’s Path National Park Simulator · 65 Выход на смотровую · 58:50](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/65%20Выход%20на%20смотровую/README.md) — [навигация](../Теги/tags-навигация.md) · [фотография](../Теги/tags-фотография.md)
-- [Ranger’s Path National Park Simulator · 66 Опознание Lake Kiku · 59:27](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/66%20Опознание%20Lake%20Kiku/README.md) — [фотография](../Теги/tags-фотография.md) · [коллекция](../Теги/tags-коллекция.md)
+- [Ranger’s Path National Park Simulator · 53 Коллекция поведения · 46:50](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/53%20Коллекция%20поведения/README.md) — [коллекция](../Теги/tags-коллекция.md) · [фотография](../Теги/tags-фотография.md)
+- [Ranger’s Path National Park Simulator · 54 Сетка открытий · 47:00](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/54%20Сетка%20открытий/README.md) — [коллекция](../Теги/tags-коллекция.md) · [прогрессия](../Теги/tags-прогрессия.md)
+- [Ranger’s Path National Park Simulator · 55 Растения и места · 47:30](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/55%20Растения%20и%20места/README.md) — [коллекция](../Теги/tags-коллекция.md) · [исследование](../Теги/tags-исследование.md)
+- [Ranger’s Path National Park Simulator · 56 Возврат на машине · 48:10](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/56%20Возврат%20на%20машине/README.md) — [транспорт](../Теги/tags-транспорт.md) · [время](../Теги/tags-время.md)
+- [Ranger’s Path National Park Simulator · 57 Граница смены · 48:50](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/57%20Граница%20смены/README.md) — [время](../Теги/tags-время.md) · [обучение](../Теги/tags-обучение.md)
+- [Ranger’s Path National Park Simulator · 58 Сон до утра · 49:50](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/58%20Сон%20до%20утра/README.md) — [время](../Теги/tags-время.md) · [прогрессия](../Теги/tags-прогрессия.md)
+- [Ranger’s Path National Park Simulator · 59 Шляпа рейнджера · 50:03](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/59%20Шляпа%20рейнджера/README.md) — [снаряжение](../Теги/tags-снаряжение.md) · [прогрессия](../Теги/tags-прогрессия.md)
+- [Ranger’s Path National Park Simulator · 60 Второй выезд · 51:20](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/60%20Второй%20выезд/README.md) — [транспорт](../Теги/tags-транспорт.md) · [задание](../Теги/tags-задание.md)
+- [Ranger’s Path National Park Simulator · 61 Пеший участок у озера · 53:20](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/61%20Пеший%20участок%20у%20озера/README.md) — [навигация](../Теги/tags-навигация.md) · [исследование](../Теги/tags-исследование.md)
+- [Ranger’s Path National Park Simulator · 62 Попутная работа · 54:38](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/62%20Попутная%20работа/README.md) — [ремонт](../Теги/tags-ремонт.md) · [исследование](../Теги/tags-исследование.md)
+- [Ranger’s Path National Park Simulator · 63 Открытие The Featherpost · 55:30](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/63%20Открытие%20The%20Featherpost/README.md) — [исследование](../Теги/tags-исследование.md) · [прогрессия](../Теги/tags-прогрессия.md)
+- [Ranger’s Path National Park Simulator · 64 Расчистка по дороге · 57:40](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/64%20Расчистка%20по%20дороге/README.md) — [расчистка](../Теги/tags-расчистка.md) · [повторение](../Теги/tags-повторение.md)
+- [Ranger’s Path National Park Simulator · 65 Выход на смотровую · 58:50](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/65%20Выход%20на%20смотровую/README.md) — [навигация](../Теги/tags-навигация.md) · [фотография](../Теги/tags-фотография.md)
+- [Ranger’s Path National Park Simulator · 66 Опознание Lake Kiku · 59:27](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/66%20Опознание%20Lake%20Kiku/README.md) — [фотография](../Теги/tags-фотография.md) · [коллекция](../Теги/tags-коллекция.md)
 ## Вызовы и посетители
 
-- [Ranger’s Path National Park Simulator · 67 Выбор по рации на ходу · 04:10](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/67%20Выбор%20по%20рации%20на%20ходу/README.md) — [событие](../Теги/tags-событие.md) · [выбор](../Теги/tags-выбор.md) · [задание](../Теги/tags-задание.md)
-- [Ranger’s Path National Park Simulator · 68 Разгрузка мешка у урны · 05:54](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/68%20Разгрузка%20мешка%20у%20урны/README.md) — [сбор](../Теги/tags-сбор.md) · [снаряжение](../Теги/tags-снаряжение.md) · [взаимодействие](../Теги/tags-взаимодействие.md)
-- [Ranger’s Path National Park Simulator · 69 Подсказка маршрута туристу · 09:13](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/69%20Подсказка%20маршрута%20туристу/README.md) — [диалог](../Теги/tags-диалог.md) · [карта](../Теги/tags-карта.md) · [навигация](../Теги/tags-навигация.md)
-- [Ranger’s Path National Park Simulator · 70 Вопрос о природе со справочником · 11:46](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/70%20Вопрос%20о%20природе%20со%20справочником/README.md) — [диалог](../Теги/tags-диалог.md) · [выбор](../Теги/tags-выбор.md) · [коллекция](../Теги/tags-коллекция.md)
-- [Ranger’s Path National Park Simulator · 71 Ночёвка на маршруте · 29:55](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/71%20Ночёвка%20на%20маршруте/README.md) — [время](../Теги/tags-время.md) · [событие](../Теги/tags-событие.md) · [задание](../Теги/tags-задание.md)
+- [Ranger’s Path National Park Simulator · 67 Выбор по рации на ходу · 04:10](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/67%20Выбор%20по%20рации%20на%20ходу/README.md) — [событие](../Теги/tags-событие.md) · [выбор](../Теги/tags-выбор.md) · [задание](../Теги/tags-задание.md)
+- [Ranger’s Path National Park Simulator · 68 Разгрузка мешка у урны · 05:54](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/68%20Разгрузка%20мешка%20у%20урны/README.md) — [сбор](../Теги/tags-сбор.md) · [снаряжение](../Теги/tags-снаряжение.md) · [взаимодействие](../Теги/tags-взаимодействие.md)
+- [Ranger’s Path National Park Simulator · 69 Подсказка маршрута туристу · 09:13](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/69%20Подсказка%20маршрута%20туристу/README.md) — [диалог](../Теги/tags-диалог.md) · [карта](../Теги/tags-карта.md) · [навигация](../Теги/tags-навигация.md)
+- [Ranger’s Path National Park Simulator · 70 Вопрос о природе со справочником · 11:46](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/70%20Вопрос%20о%20природе%20со%20справочником/README.md) — [диалог](../Теги/tags-диалог.md) · [выбор](../Теги/tags-выбор.md) · [коллекция](../Теги/tags-коллекция.md)
+- [Ranger’s Path National Park Simulator · 71 Ночёвка на маршруте · 29:55](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/71%20Ночёвка%20на%20маршруте/README.md) — [время](../Теги/tags-время.md) · [событие](../Теги/tags-событие.md) · [задание](../Теги/tags-задание.md)
 ## По следам браконьеров
 
-- [Ranger’s Path National Park Simulator · 72 Чтение цепочки следов · 30:08](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/72%20Чтение%20цепочки%20следов/README.md) — [поиск](../Теги/tags-поиск.md) · [навигация](../Теги/tags-навигация.md) · [исследование](../Теги/tags-исследование.md)
-- [Ranger’s Path National Park Simulator · 73 Обезвреживание ловушки · 33:05](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/73%20Обезвреживание%20ловушки/README.md) — [инструменты](../Теги/tags-инструменты.md) · [взаимодействие](../Теги/tags-взаимодействие.md) · [задание](../Теги/tags-задание.md)
-- [Ranger’s Path National Park Simulator · 74 Фотосвидетельства на расстоянии · 36:00](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/74%20Фотосвидетельства%20на%20расстоянии/README.md) — [фотография](../Теги/tags-фотография.md) · [поиск](../Теги/tags-поиск.md) · [задание](../Теги/tags-задание.md)
-- [Ranger’s Path National Park Simulator · 75 Зачёт двух условий расследования · 36:13](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/75%20Зачёт%20двух%20условий%20расследования/README.md) — [проверка](../Теги/tags-проверка.md) · [прогрессия](../Теги/tags-прогрессия.md) · [задание](../Теги/tags-задание.md)
+- [Ranger’s Path National Park Simulator · 72 Чтение цепочки следов · 30:08](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/72%20Чтение%20цепочки%20следов/README.md) — [поиск](../Теги/tags-поиск.md) · [навигация](../Теги/tags-навигация.md) · [исследование](../Теги/tags-исследование.md)
+- [Ranger’s Path National Park Simulator · 73 Обезвреживание ловушки · 33:05](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/73%20Обезвреживание%20ловушки/README.md) — [инструменты](../Теги/tags-инструменты.md) · [взаимодействие](../Теги/tags-взаимодействие.md) · [задание](../Теги/tags-задание.md)
+- [Ranger’s Path National Park Simulator · 74 Фотосвидетельства на расстоянии · 36:00](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/74%20Фотосвидетельства%20на%20расстоянии/README.md) — [фотография](../Теги/tags-фотография.md) · [поиск](../Теги/tags-поиск.md) · [задание](../Теги/tags-задание.md)
+- [Ranger’s Path National Park Simulator · 75 Зачёт двух условий расследования · 36:13](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/75%20Зачёт%20двух%20условий%20расследования/README.md) — [проверка](../Теги/tags-проверка.md) · [прогрессия](../Теги/tags-прогрессия.md) · [задание](../Теги/tags-задание.md)
 ## Фотозаказы и обслуживание
 
-- [Ranger’s Path National Park Simulator · 76 Снимок по заявке на вид · 48:44](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/76%20Снимок%20по%20заявке%20на%20вид/README.md) — [фотография](../Теги/tags-фотография.md) · [задание](../Теги/tags-задание.md) · [коллекция](../Теги/tags-коллекция.md)
-- [Ranger’s Path National Park Simulator · 77 Вращение отвёртки мышью · 49:42](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/77%20Вращение%20отвёртки%20мышью/README.md) — [управление](../Теги/tags-управление.md) · [инструменты](../Теги/tags-инструменты.md) · [ремонт](../Теги/tags-ремонт.md)
+- [Ranger’s Path National Park Simulator · 76 Снимок по заявке на вид · 48:44](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/76%20Снимок%20по%20заявке%20на%20вид/README.md) — [фотография](../Теги/tags-фотография.md) · [задание](../Теги/tags-задание.md) · [коллекция](../Теги/tags-коллекция.md)
+- [Ranger’s Path National Park Simulator · 77 Вращение отвёртки мышью · 49:42](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/77%20Вращение%20отвёртки%20мышью/README.md) — [управление](../Теги/tags-управление.md) · [инструменты](../Теги/tags-инструменты.md) · [ремонт](../Теги/tags-ремонт.md)
 ## Следы подкормки и продолжение смены
 
-- [Ranger’s Path National Park Simulator · 78 Поиск мест подкормки · 59:20](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/78%20Поиск%20мест%20подкормки/README.md) — [поиск](../Теги/tags-поиск.md) · [задание](../Теги/tags-задание.md) · [окружение](../Теги/tags-окружение.md)
-- [Ranger’s Path National Park Simulator · 79 Замечание за подкормку · 59:55](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/79%20Замечание%20за%20подкормку/README.md) — [диалог](../Теги/tags-диалог.md) · [взаимодействие](../Теги/tags-взаимодействие.md) · [задание](../Теги/tags-задание.md)
-- [Ranger’s Path National Park Simulator · 80 Страницы длинного поручения · 01:08:35](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/80%20Страницы%20длинного%20поручения/README.md) — [интерфейс](../Теги/tags-интерфейс.md) · [проверка](../Теги/tags-проверка.md) · [задание](../Теги/tags-задание.md)
-- [Ranger’s Path National Park Simulator · 81 Обновление содержания стенда · 01:02:45](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/81%20Обновление%20содержания%20стенда/README.md) — [управление](../Теги/tags-управление.md) · [инструменты](../Теги/tags-инструменты.md) · [ремонт](../Теги/tags-ремонт.md)
-- [Ranger’s Path National Park Simulator · 82 Удары молотком по индикатору · 01:13:21](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/82%20Удары%20молотком%20по%20индикатору/README.md) — [ремонт](../Теги/tags-ремонт.md) · [управление](../Теги/tags-управление.md) · [инструменты](../Теги/tags-инструменты.md)
-- [Ranger’s Path National Park Simulator · 83 Смена основной задачи при активной побочной · 01:19:55](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/83%20Смена%20основной%20задачи%20при%20активной%20побочной/README.md) — [задание](../Теги/tags-задание.md) · [прогрессия](../Теги/tags-прогрессия.md) · [событие](../Теги/tags-событие.md)
+- [Ranger’s Path National Park Simulator · 78 Поиск мест подкормки · 59:20](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/78%20Поиск%20мест%20подкормки/README.md) — [поиск](../Теги/tags-поиск.md) · [задание](../Теги/tags-задание.md) · [окружение](../Теги/tags-окружение.md)
+- [Ranger’s Path National Park Simulator · 79 Замечание за подкормку · 59:55](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/79%20Замечание%20за%20подкормку/README.md) — [диалог](../Теги/tags-диалог.md) · [взаимодействие](../Теги/tags-взаимодействие.md) · [задание](../Теги/tags-задание.md)
+- [Ranger’s Path National Park Simulator · 80 Страницы длинного поручения · 01:08:35](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/80%20Страницы%20длинного%20поручения/README.md) — [интерфейс](../Теги/tags-интерфейс.md) · [проверка](../Теги/tags-проверка.md) · [задание](../Теги/tags-задание.md)
+- [Ranger’s Path National Park Simulator · 81 Обновление содержания стенда · 01:02:45](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/81%20Обновление%20содержания%20стенда/README.md) — [управление](../Теги/tags-управление.md) · [инструменты](../Теги/tags-инструменты.md) · [ремонт](../Теги/tags-ремонт.md)
+- [Ranger’s Path National Park Simulator · 82 Удары молотком по индикатору · 01:13:21](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/82%20Удары%20молотком%20по%20индикатору/README.md) — [ремонт](../Теги/tags-ремонт.md) · [управление](../Теги/tags-управление.md) · [инструменты](../Теги/tags-инструменты.md)
+- [Ranger’s Path National Park Simulator · 83 Смена основной задачи при активной побочной · 01:19:55](../../Steam/Ranger’s%20Path%20National%20Park%20Simulator/Механики/83%20Смена%20основной%20задачи%20при%20активной%20побочной/README.md) — [задание](../Теги/tags-задание.md) · [прогрессия](../Теги/tags-прогрессия.md) · [событие](../Теги/tags-событие.md)

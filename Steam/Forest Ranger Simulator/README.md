@@ -1,6 +1,6 @@
 # Forest Ranger Simulator
 
-[Скачать отдельный ZIP с декомпозицией и механиками](forest-ranger-simulator.zip?raw=true) · [Steam проекты](../README.md) · [Источник · 19:27](https://www.youtube.com/watch?v=TmOwVNloF1o) · [Открыть локально](index.html)
+[Скачать отдельный ZIP с декомпозицией и механиками](forest-ranger-simulator.zip?raw=true) · [Steam](../README.md) · [Источник · 19:27](https://www.youtube.com/watch?v=TmOwVNloF1o) · [Открыть локально](index.html)
 
 Лесник возвращает порядок на туристических стоянках. В лесу он решает, что положить в ограниченный мешок. Во дворе это решение превращается в доход, расход или второй круг ручной сортировки.
 
