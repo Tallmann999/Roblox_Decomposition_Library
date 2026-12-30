@@ -1,0 +1,19 @@
+﻿metric,value,unit,condition,note,status,evidence
+Drowning,400,Cash,Y 01:06 · S,"8,7 с · Perfect 3 · серия ×1 · путь ×1,1",observed,E132
+Burns,867,Cash,J 02:12 · A,"17 с · Perfect 6 · Good 3 · серия ×3 (+20%) · путь ×1,2",observed,E105
+Cardiac Arrest,686,Cash,Y 05:36 · S,"12,2 с · серия ×6 (+50%) · путь ×1,4",observed,E127
+Stroke,758,Cash,Y 06:53 · S,"18,5 с · Perfect 1 · серия ×8 (+50%) · путь ×1,1",observed,E133
+Diabetic Emergency,657,Cash,J 04:16 · A,за секунду до этого ещё $364,observed,E124
+Choking,388,Cash,J 05:04 · S,"0,2 с по панели · Perfect 3 · серия ×5 (+40%) · путь ×1,2",observed,E131
+Cardiac Arrest,568,Cash,J 08:15 · S,"14,5 с · серия ×5 (+40%) · путь ×1,5 · монтаж говорит 329",observed,E115
+Drowning,388,Cash,J 11:40 · S,на пляже,observed,E066
+Бонус,16,Gems,Drowning,Lucky,observed,E132
+Бонус,14,Gems,Burns,Lucky,observed,E105
+Бонус,15,Gems,Stroke,Lucky,observed,E133
+Восстановление,0:30,м:с,J 08:17,"видимое значение, не длительность всех восстановлений",observed,E126
+Первый замер,386,mg/dL · UI,High,перед этим 313,observed,E130
+Повторный замер,116,mg/dL · UI,Normal,игровое значение,observed,E107
+Rescue SUV,2800,Cash,3496 − 696,разность остатков,derived,E151
+Room 2,150,Cash,1290 − 1140,разность остатков,derived,E152
+Time Boost,250,Cash,315 − 65,разность остатков,derived,E154
+Тариф,,,все случаи,Нужны сопоставимые выезды с фиксированными бонусами,unknown,

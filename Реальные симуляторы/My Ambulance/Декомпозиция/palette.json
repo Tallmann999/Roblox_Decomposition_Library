@@ -1,0 +1,71 @@
+{
+  "kind": "palette",
+  "title": "Цвет кадра · RGB",
+  "note": "Медиана 9 × 9 пикселей. Учтены свет, эффекты и сжатие видео.",
+  "swatches": [
+    {
+      "label": "Дорога",
+      "frame_file": "keyframes/F000641492.png",
+      "x": 413,
+      "y": 553,
+      "radius": 4,
+      "evidence": "E007"
+    },
+    {
+      "label": "Трава",
+      "frame_file": "keyframes/F000641492.png",
+      "x": 213,
+      "y": 330,
+      "radius": 4,
+      "evidence": "E007"
+    },
+    {
+      "label": "Небо",
+      "frame_file": "keyframes/F000641492.png",
+      "x": 945,
+      "y": 87,
+      "radius": 4,
+      "evidence": "E007"
+    },
+    {
+      "label": "Заявка",
+      "frame_file": "keyframes/F000641492.png",
+      "x": 1162,
+      "y": 173,
+      "radius": 4,
+      "evidence": "E007"
+    },
+    {
+      "label": "Панель",
+      "frame_file": "keyframes/F000423000.png",
+      "x": 948,
+      "y": 274,
+      "radius": 4,
+      "evidence": "E047"
+    },
+    {
+      "label": "Пламя",
+      "frame_file": "keyframes/F000154000.png",
+      "x": 298,
+      "y": 277,
+      "radius": 4,
+      "evidence": "E012"
+    },
+    {
+      "label": "Кнопка",
+      "frame_file": "keyframes/F000423000.png",
+      "x": 851,
+      "y": 557,
+      "radius": 4,
+      "evidence": "E047"
+    },
+    {
+      "label": "Ночная сцена",
+      "frame_file": "keyframes/F000175000.png",
+      "x": 332,
+      "y": 92,
+      "radius": 4,
+      "evidence": "E059"
+    }
+  ]
+}

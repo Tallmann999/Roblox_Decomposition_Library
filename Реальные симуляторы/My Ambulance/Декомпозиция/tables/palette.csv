@@ -1,0 +1,9 @@
+﻿role,hex,frame,x,y,radius,lighting,status,evidence
+Дорога,#444740,keyframes/F000641492.png,413,553,4,день,observed,E007
+Трава,#30621E,keyframes/F000641492.png,213,330,4,день,observed,E007
+Небо,#E2F0FF,keyframes/F000641492.png,945,87,4,день,observed,E007
+Заявка,#EFEAD8,keyframes/F000641492.png,1162,173,4,день,observed,E007
+Панель,#EBE3D2,keyframes/F000423000.png,948,274,4,гараж,observed,E047
+Пламя,#F2C886,keyframes/F000154000.png,298,277,4,в помещении,observed,E012
+Кнопка,#97BD8B,keyframes/F000423000.png,851,557,4,гараж,observed,E047
+Ночная сцена,#000000,keyframes/F000175000.png,332,92,4,ночь,observed,E059

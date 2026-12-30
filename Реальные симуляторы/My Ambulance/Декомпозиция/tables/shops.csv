@@ -1,0 +1,19 @@
+﻿shop,item,price,currency,extra_cost,condition,status,evidence
+Tools,Burn Gel,150,Cash,19 R$ вместо Cash,Burns,observed,E101
+Tools,Inhaler,150,Cash,25 R$ вместо Cash,Asthma Attack,observed,E101
+Tools,Glucose Gel,500,Cash,35 R$ вместо Cash,Diabetic Emergency,observed,E128
+Tools,Ice Pack,750,Cash,45 R$ вместо Cash,"перегрев, только описание",observed,E102
+Tools,Penlight,1200,Cash,69 R$ вместо Cash,фонарик,observed,E102
+Tools,IV Drip,2700,Cash,119 R$ вместо Cash,только витрина,observed,E102
+Vehicles,City Ambulance,1200,Cash,29 R$ вместо Cash,Rare · 23 / 40 / 43 / 38,observed,E119
+Vehicles,Medic Car,1600,Cash,39 R$ вместо Cash,Rare · 26 / 42 / 57 / 51,observed,E110
+Vehicles,Rescue SUV,2800,Cash,59 R$ вместо Cash,Rare · 32 / 48 / 61 / 54,observed,E103
+Upgrades,Cash Boost,300,Cash,25 R$ вместо Cash,0 → 10% по витрине,observed,E121
+Upgrades,Cash Boost 1/10,570,Cash,25 R$ вместо Cash,10 → 20% по витрине,observed,E112
+Upgrades,Gem Boost,800,Cash,25 R$ вместо Cash,20 → 25% по витрине,observed,E121
+Upgrades,Speed Boost,200,Cash,25 R$ вместо Cash,0 → 4% по витрине,observed,E111
+Upgrades,Speed Boost 1/10,390,Cash,25 R$ вместо Cash,4 → 8% по витрине,observed,E112
+Upgrades,Time Boost,250,Cash,25 R$ вместо Cash,увеличение времени,observed,E114
+Вывеска,Уровень 3 → 4,1000,Cash,79 R$ вместо Cash,развитие здания,observed,E129
+Клиника,Room 2,150,Cash,,площадка на полу,observed,E109
+Клиника,Room 3,350,Cash,,после Room 2,observed,E104
