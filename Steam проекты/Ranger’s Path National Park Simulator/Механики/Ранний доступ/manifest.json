@@ -1,0 +1,750 @@
+{
+  "schema": 1,
+  "source": "BradM73 · Ep. 3 · ранний доступ · 1:20:30 · https://www.youtube.com/watch?v=0gzb89mRbnU",
+  "duration": 4830,
+  "segments": [
+    {
+      "id": "S0001",
+      "start": 0,
+      "end": 60,
+      "frames": []
+    },
+    {
+      "id": "S0002",
+      "start": 60,
+      "end": 120,
+      "frames": []
+    },
+    {
+      "id": "S0003",
+      "start": 120,
+      "end": 180,
+      "frames": []
+    },
+    {
+      "id": "S0004",
+      "start": 180,
+      "end": 240,
+      "frames": []
+    },
+    {
+      "id": "S0005",
+      "start": 240,
+      "end": 300,
+      "frames": [
+        "F000245000",
+        "F000250000"
+      ]
+    },
+    {
+      "id": "S0006",
+      "start": 300,
+      "end": 360,
+      "frames": [
+        "F000350000",
+        "F000354000"
+      ]
+    },
+    {
+      "id": "S0007",
+      "start": 360,
+      "end": 420,
+      "frames": []
+    },
+    {
+      "id": "S0008",
+      "start": 420,
+      "end": 480,
+      "frames": []
+    },
+    {
+      "id": "S0009",
+      "start": 480,
+      "end": 540,
+      "frames": []
+    },
+    {
+      "id": "S0010",
+      "start": 540,
+      "end": 600,
+      "frames": [
+        "F000550000",
+        "F000553000"
+      ]
+    },
+    {
+      "id": "S0011",
+      "start": 600,
+      "end": 660,
+      "frames": []
+    },
+    {
+      "id": "S0012",
+      "start": 660,
+      "end": 720,
+      "frames": [
+        "F000700000",
+        "F000706000"
+      ]
+    },
+    {
+      "id": "S0013",
+      "start": 720,
+      "end": 780,
+      "frames": []
+    },
+    {
+      "id": "S0014",
+      "start": 780,
+      "end": 840,
+      "frames": []
+    },
+    {
+      "id": "S0015",
+      "start": 840,
+      "end": 900,
+      "frames": []
+    },
+    {
+      "id": "S0016",
+      "start": 900,
+      "end": 960,
+      "frames": []
+    },
+    {
+      "id": "S0017",
+      "start": 960,
+      "end": 1020,
+      "frames": []
+    },
+    {
+      "id": "S0018",
+      "start": 1020,
+      "end": 1080,
+      "frames": []
+    },
+    {
+      "id": "S0019",
+      "start": 1080,
+      "end": 1140,
+      "frames": []
+    },
+    {
+      "id": "S0020",
+      "start": 1140,
+      "end": 1200,
+      "frames": []
+    },
+    {
+      "id": "S0021",
+      "start": 1200,
+      "end": 1260,
+      "frames": []
+    },
+    {
+      "id": "S0022",
+      "start": 1260,
+      "end": 1320,
+      "frames": []
+    },
+    {
+      "id": "S0023",
+      "start": 1320,
+      "end": 1380,
+      "frames": []
+    },
+    {
+      "id": "S0024",
+      "start": 1380,
+      "end": 1440,
+      "frames": []
+    },
+    {
+      "id": "S0025",
+      "start": 1440,
+      "end": 1500,
+      "frames": []
+    },
+    {
+      "id": "S0026",
+      "start": 1500,
+      "end": 1560,
+      "frames": []
+    },
+    {
+      "id": "S0027",
+      "start": 1560,
+      "end": 1620,
+      "frames": []
+    },
+    {
+      "id": "S0028",
+      "start": 1620,
+      "end": 1680,
+      "frames": []
+    },
+    {
+      "id": "S0029",
+      "start": 1680,
+      "end": 1740,
+      "frames": []
+    },
+    {
+      "id": "S0030",
+      "start": 1740,
+      "end": 1800,
+      "frames": [
+        "F001785000",
+        "F001790000",
+        "F001795000"
+      ]
+    },
+    {
+      "id": "S0031",
+      "start": 1800,
+      "end": 1860,
+      "frames": [
+        "F001806000",
+        "F001808000",
+        "F001820000"
+      ]
+    },
+    {
+      "id": "S0032",
+      "start": 1860,
+      "end": 1920,
+      "frames": []
+    },
+    {
+      "id": "S0033",
+      "start": 1920,
+      "end": 1980,
+      "frames": [
+        "F001978000"
+      ]
+    },
+    {
+      "id": "S0034",
+      "start": 1980,
+      "end": 2040,
+      "frames": [
+        "F001985000",
+        "F002025000"
+      ]
+    },
+    {
+      "id": "S0035",
+      "start": 2040,
+      "end": 2100,
+      "frames": []
+    },
+    {
+      "id": "S0036",
+      "start": 2100,
+      "end": 2160,
+      "frames": [
+        "F002140000",
+        "F002155000"
+      ]
+    },
+    {
+      "id": "S0037",
+      "start": 2160,
+      "end": 2220,
+      "frames": [
+        "F002160000",
+        "F002172000",
+        "F002173000",
+        "F002175000"
+      ]
+    },
+    {
+      "id": "S0038",
+      "start": 2220,
+      "end": 2280,
+      "frames": []
+    },
+    {
+      "id": "S0039",
+      "start": 2280,
+      "end": 2340,
+      "frames": []
+    },
+    {
+      "id": "S0040",
+      "start": 2340,
+      "end": 2400,
+      "frames": []
+    },
+    {
+      "id": "S0041",
+      "start": 2400,
+      "end": 2460,
+      "frames": []
+    },
+    {
+      "id": "S0042",
+      "start": 2460,
+      "end": 2520,
+      "frames": []
+    },
+    {
+      "id": "S0043",
+      "start": 2520,
+      "end": 2580,
+      "frames": []
+    },
+    {
+      "id": "S0044",
+      "start": 2580,
+      "end": 2640,
+      "frames": []
+    },
+    {
+      "id": "S0045",
+      "start": 2640,
+      "end": 2700,
+      "frames": []
+    },
+    {
+      "id": "S0046",
+      "start": 2700,
+      "end": 2760,
+      "frames": []
+    },
+    {
+      "id": "S0047",
+      "start": 2760,
+      "end": 2820,
+      "frames": []
+    },
+    {
+      "id": "S0048",
+      "start": 2820,
+      "end": 2880,
+      "frames": []
+    },
+    {
+      "id": "S0049",
+      "start": 2880,
+      "end": 2940,
+      "frames": [
+        "F002910000",
+        "F002924000"
+      ]
+    },
+    {
+      "id": "S0050",
+      "start": 2940,
+      "end": 3000,
+      "frames": [
+        "F002945000",
+        "F002978000",
+        "F002982000"
+      ]
+    },
+    {
+      "id": "S0051",
+      "start": 3000,
+      "end": 3060,
+      "frames": []
+    },
+    {
+      "id": "S0052",
+      "start": 3060,
+      "end": 3120,
+      "frames": []
+    },
+    {
+      "id": "S0053",
+      "start": 3120,
+      "end": 3180,
+      "frames": []
+    },
+    {
+      "id": "S0054",
+      "start": 3180,
+      "end": 3240,
+      "frames": []
+    },
+    {
+      "id": "S0055",
+      "start": 3240,
+      "end": 3300,
+      "frames": []
+    },
+    {
+      "id": "S0056",
+      "start": 3300,
+      "end": 3360,
+      "frames": []
+    },
+    {
+      "id": "S0057",
+      "start": 3360,
+      "end": 3420,
+      "frames": []
+    },
+    {
+      "id": "S0058",
+      "start": 3420,
+      "end": 3480,
+      "frames": []
+    },
+    {
+      "id": "S0059",
+      "start": 3480,
+      "end": 3540,
+      "frames": [
+        "F003500000"
+      ]
+    },
+    {
+      "id": "S0060",
+      "start": 3540,
+      "end": 3600,
+      "frames": [
+        "F003560000",
+        "F003563000",
+        "F003575000",
+        "F003585000",
+        "F003595000"
+      ]
+    },
+    {
+      "id": "S0061",
+      "start": 3600,
+      "end": 3660,
+      "frames": [
+        "F003625000"
+      ]
+    },
+    {
+      "id": "S0062",
+      "start": 3660,
+      "end": 3720,
+      "frames": []
+    },
+    {
+      "id": "S0063",
+      "start": 3720,
+      "end": 3780,
+      "frames": [
+        "F003759000",
+        "F003765000"
+      ]
+    },
+    {
+      "id": "S0064",
+      "start": 3780,
+      "end": 3840,
+      "frames": []
+    },
+    {
+      "id": "S0065",
+      "start": 3840,
+      "end": 3900,
+      "frames": []
+    },
+    {
+      "id": "S0066",
+      "start": 3900,
+      "end": 3960,
+      "frames": []
+    },
+    {
+      "id": "S0067",
+      "start": 3960,
+      "end": 4020,
+      "frames": []
+    },
+    {
+      "id": "S0068",
+      "start": 4020,
+      "end": 4080,
+      "frames": []
+    },
+    {
+      "id": "S0069",
+      "start": 4080,
+      "end": 4140,
+      "frames": [
+        "F004115000"
+      ]
+    },
+    {
+      "id": "S0070",
+      "start": 4140,
+      "end": 4200,
+      "frames": []
+    },
+    {
+      "id": "S0071",
+      "start": 4200,
+      "end": 4260,
+      "frames": []
+    },
+    {
+      "id": "S0072",
+      "start": 4260,
+      "end": 4320,
+      "frames": []
+    },
+    {
+      "id": "S0073",
+      "start": 4320,
+      "end": 4380,
+      "frames": []
+    },
+    {
+      "id": "S0074",
+      "start": 4380,
+      "end": 4440,
+      "frames": [
+        "F004396000",
+        "F004401000"
+      ]
+    },
+    {
+      "id": "S0075",
+      "start": 4440,
+      "end": 4500,
+      "frames": []
+    },
+    {
+      "id": "S0076",
+      "start": 4500,
+      "end": 4560,
+      "frames": []
+    },
+    {
+      "id": "S0077",
+      "start": 4560,
+      "end": 4620,
+      "frames": [
+        "F004615000"
+      ]
+    },
+    {
+      "id": "S0078",
+      "start": 4620,
+      "end": 4680,
+      "frames": []
+    },
+    {
+      "id": "S0079",
+      "start": 4680,
+      "end": 4740,
+      "frames": []
+    },
+    {
+      "id": "S0080",
+      "start": 4740,
+      "end": 4800,
+      "frames": [
+        "F004745000",
+        "F004751000",
+        "F004762000",
+        "F004765000",
+        "F004795000"
+      ]
+    },
+    {
+      "id": "S0081",
+      "start": 4800,
+      "end": 4830,
+      "frames": []
+    }
+  ],
+  "frames": {
+    "F000245000": {
+      "file": "keyframes/F000245000.jpg",
+      "requested_seconds": 245
+    },
+    "F000250000": {
+      "file": "keyframes/F000250000.jpg",
+      "requested_seconds": 250
+    },
+    "F000350000": {
+      "file": "keyframes/F000350000.jpg",
+      "requested_seconds": 350
+    },
+    "F000354000": {
+      "file": "keyframes/F000354000.jpg",
+      "requested_seconds": 354
+    },
+    "F000550000": {
+      "file": "keyframes/F000550000.jpg",
+      "requested_seconds": 550
+    },
+    "F000553000": {
+      "file": "keyframes/F000553000.jpg",
+      "requested_seconds": 553
+    },
+    "F000700000": {
+      "file": "keyframes/F000700000.jpg",
+      "requested_seconds": 700
+    },
+    "F000706000": {
+      "file": "keyframes/F000706000.jpg",
+      "requested_seconds": 706
+    },
+    "F001785000": {
+      "file": "keyframes/F001785000.jpg",
+      "requested_seconds": 1785
+    },
+    "F001790000": {
+      "file": "keyframes/F001790000.jpg",
+      "requested_seconds": 1790
+    },
+    "F001795000": {
+      "file": "keyframes/F001795000.jpg",
+      "requested_seconds": 1795
+    },
+    "F001806000": {
+      "file": "keyframes/F001806000.jpg",
+      "requested_seconds": 1806
+    },
+    "F001808000": {
+      "file": "keyframes/F001808000.jpg",
+      "requested_seconds": 1808
+    },
+    "F001820000": {
+      "file": "keyframes/F001820000.jpg",
+      "requested_seconds": 1820
+    },
+    "F001978000": {
+      "file": "keyframes/F001978000.jpg",
+      "requested_seconds": 1978
+    },
+    "F001985000": {
+      "file": "keyframes/F001985000.jpg",
+      "requested_seconds": 1985
+    },
+    "F002025000": {
+      "file": "keyframes/F002025000.jpg",
+      "requested_seconds": 2025
+    },
+    "F002140000": {
+      "file": "keyframes/F002140000.jpg",
+      "requested_seconds": 2140
+    },
+    "F002155000": {
+      "file": "keyframes/F002155000.jpg",
+      "requested_seconds": 2155
+    },
+    "F002160000": {
+      "file": "keyframes/F002160000.jpg",
+      "requested_seconds": 2160
+    },
+    "F002172000": {
+      "file": "keyframes/F002172000.jpg",
+      "requested_seconds": 2172
+    },
+    "F002173000": {
+      "file": "keyframes/F002173000.jpg",
+      "requested_seconds": 2173
+    },
+    "F002175000": {
+      "file": "keyframes/F002175000.jpg",
+      "requested_seconds": 2175
+    },
+    "F002910000": {
+      "file": "keyframes/F002910000.jpg",
+      "requested_seconds": 2910
+    },
+    "F002924000": {
+      "file": "keyframes/F002924000.jpg",
+      "requested_seconds": 2924
+    },
+    "F002945000": {
+      "file": "keyframes/F002945000.jpg",
+      "requested_seconds": 2945
+    },
+    "F002978000": {
+      "file": "keyframes/F002978000.jpg",
+      "requested_seconds": 2978
+    },
+    "F002982000": {
+      "file": "keyframes/F002982000.jpg",
+      "requested_seconds": 2982
+    },
+    "F003500000": {
+      "file": "keyframes/F003500000.jpg",
+      "requested_seconds": 3500
+    },
+    "F003560000": {
+      "file": "keyframes/F003560000.jpg",
+      "requested_seconds": 3560
+    },
+    "F003563000": {
+      "file": "keyframes/F003563000.jpg",
+      "requested_seconds": 3563
+    },
+    "F003575000": {
+      "file": "keyframes/F003575000.jpg",
+      "requested_seconds": 3575
+    },
+    "F003585000": {
+      "file": "keyframes/F003585000.jpg",
+      "requested_seconds": 3585
+    },
+    "F003595000": {
+      "file": "keyframes/F003595000.jpg",
+      "requested_seconds": 3595
+    },
+    "F003625000": {
+      "file": "keyframes/F003625000.jpg",
+      "requested_seconds": 3625
+    },
+    "F003759000": {
+      "file": "keyframes/F003759000.jpg",
+      "requested_seconds": 3759
+    },
+    "F003765000": {
+      "file": "keyframes/F003765000.jpg",
+      "requested_seconds": 3765
+    },
+    "F004115000": {
+      "file": "keyframes/F004115000.jpg",
+      "requested_seconds": 4115
+    },
+    "F004396000": {
+      "file": "keyframes/F004396000.jpg",
+      "requested_seconds": 4396
+    },
+    "F004401000": {
+      "file": "keyframes/F004401000.jpg",
+      "requested_seconds": 4401
+    },
+    "F004615000": {
+      "file": "keyframes/F004615000.jpg",
+      "requested_seconds": 4615
+    },
+    "F004745000": {
+      "file": "keyframes/F004745000.jpg",
+      "requested_seconds": 4745
+    },
+    "F004751000": {
+      "file": "keyframes/F004751000.jpg",
+      "requested_seconds": 4751
+    },
+    "F004762000": {
+      "file": "keyframes/F004762000.jpg",
+      "requested_seconds": 4762
+    },
+    "F004765000": {
+      "file": "keyframes/F004765000.jpg",
+      "requested_seconds": 4765
+    },
+    "F004795000": {
+      "file": "keyframes/F004795000.jpg",
+      "requested_seconds": 4795
+    }
+  },
+  "transcript": {
+    "file": "transcript.srt",
+    "status": "Выборочный пересказ реплик по английским автосубтитрам YouTube"
+  },
+  "review": "Обзор по минутам и выборочная сверка в масштабе исходного видеоряда. Время задано от начала ролика."
+}

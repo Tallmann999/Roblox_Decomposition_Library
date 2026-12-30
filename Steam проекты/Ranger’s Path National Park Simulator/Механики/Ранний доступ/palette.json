@@ -1,0 +1,55 @@
+{
+  "kind": "palette",
+  "title": "Цвет в кадре",
+  "note": "Медианы площадок 9 × 9 пикселей с учётом освещения и сжатия видео.",
+  "swatches": [
+    {
+      "label": "Трава",
+      "frame_file": "keyframes/F001808000.jpg",
+      "x": 670,
+      "y": 350,
+      "radius": 4,
+      "evidence": "E1808"
+    },
+    {
+      "label": "Кора",
+      "frame_file": "keyframes/F002172000.jpg",
+      "x": 485,
+      "y": 53,
+      "radius": 4,
+      "evidence": "E2172"
+    },
+    {
+      "label": "Карта",
+      "frame_file": "keyframes/F000550000.jpg",
+      "x": 496,
+      "y": 270,
+      "radius": 4,
+      "evidence": "E0550"
+    },
+    {
+      "label": "Лес утром",
+      "frame_file": "keyframes/F001795000.jpg",
+      "x": 675,
+      "y": 269,
+      "radius": 4,
+      "evidence": "E1795"
+    },
+    {
+      "label": "Стенд",
+      "frame_file": "keyframes/F003759000.jpg",
+      "x": 460,
+      "y": 193,
+      "radius": 4,
+      "evidence": "E3759"
+    },
+    {
+      "label": "Рубашка",
+      "frame_file": "keyframes/F003595000.jpg",
+      "x": 526,
+      "y": 259,
+      "radius": 4,
+      "evidence": "E3595"
+    }
+  ]
+}

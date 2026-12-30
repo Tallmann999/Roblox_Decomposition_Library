@@ -15,3 +15,7 @@
 | До · 24:50 | После · 25:00 |
 | --- | --- |
 | ![До](before.jpg) | ![После](after.jpg) |
+
+## Сверка с ранним доступом
+
+[BradM73 · 01:13:16](https://www.youtube.com/watch?v=0gzb89mRbnU&t=4396s) · [От индикатора ремонта к серии ударов · №82](../82%20%D0%A3%D0%B4%D0%B0%D1%80%D1%8B%20%D0%BC%D0%BE%D0%BB%D0%BE%D1%82%D0%BA%D0%BE%D0%BC%20%D0%BF%D0%BE%20%D0%B8%D0%BD%D0%B4%D0%B8%D0%BA%D0%B0%D1%82%D0%BE%D1%80%D1%83/README.md)

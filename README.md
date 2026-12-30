@@ -6,7 +6,7 @@
 
 ## [Steam проекты](Steam%20проекты/README.md)
 
-[Forest Ranger Simulator](Steam%20проекты/Forest%20Ranger%20Simulator/README.md) · [Ranger’s Path National Park Simulator](Steam%20проекты/Ranger%E2%80%99s%20Path%20National%20Park%20Simulator/README.md) · 127 карточек с примерами звука.
+[Forest Ranger Simulator](Steam%20проекты/Forest%20Ranger%20Simulator/README.md) · [Ranger’s Path National Park Simulator](Steam%20проекты/Ranger%E2%80%99s%20Path%20National%20Park%20Simulator/README.md) · 144 карточки с примерами звука.
 
 ## Реальные симуляторы
 
