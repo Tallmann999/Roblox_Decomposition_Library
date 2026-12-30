@@ -17,5 +17,10 @@
  "youtube": "https://www.youtube.com/watch?v=IucmJeE1rJg&t=1980s",
  "before": "../Кадры/B01950.jpg",
  "after": "../Кадры/B01980.jpg",
- "audioSource": "Только видео по ссылке"
+ "audioSource": "Загруженное видео Бохан Games",
+ "mix": "../Звук/b22.m4a",
+ "interval": [
+  1978,
+  1982
+ ]
 }

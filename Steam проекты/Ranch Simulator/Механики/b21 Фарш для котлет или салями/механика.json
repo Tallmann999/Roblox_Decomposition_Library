@@ -17,5 +17,10 @@
  "youtube": "https://www.youtube.com/watch?v=IucmJeE1rJg&t=1950s",
  "before": "../Кадры/B01920.jpg",
  "after": "../Кадры/B01950.jpg",
- "audioSource": "Только видео по ссылке"
+ "audioSource": "Загруженное видео Бохан Games",
+ "mix": "../Звук/b21.m4a",
+ "interval": [
+  1948,
+  1952
+ ]
 }

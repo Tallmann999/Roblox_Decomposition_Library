@@ -3,6 +3,18 @@
  "author": "Бохан Games",
  "url": "https://www.youtube.com/watch?v=IucmJeE1rJg&t=14s",
  "duration": 3184.067,
+ "local_audio_seconds": 3184.162,
+ "local_file": "100 ДНЕЙ в RANCH SIMULATOR.mp4",
+ "sync_seconds": [
+  14,
+  75,
+  495,
+  1545,
+  1950,
+  2555,
+  2841,
+  3150
+ ],
  "width": 1920,
  "height": 1080,
  "frames": [
@@ -609,6 +621,6 @@
    "source": "https://www.youtube.com/watch?v=IucmJeE1rJg&t=3183s"
   }
  ],
- "audio": "YouTube",
+ "audio": "Локальная запись Бохан Games · aac · 44100 Гц",
  "step": 15
 }

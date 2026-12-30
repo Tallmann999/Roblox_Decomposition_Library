@@ -17,5 +17,10 @@
  "youtube": "https://www.youtube.com/watch?v=IucmJeE1rJg&t=1245s",
  "before": "../Кадры/B01215.jpg",
  "after": "../Кадры/B01245.jpg",
- "audioSource": "Только видео по ссылке"
+ "audioSource": "Загруженное видео Бохан Games",
+ "mix": "../Звук/b12.m4a",
+ "interval": [
+  1243,
+  1247
+ ]
 }
