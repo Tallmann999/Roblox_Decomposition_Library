@@ -1,0 +1,87 @@
+﻿ID,Запись,Время,Эпизод,Звук,Разделы,Кадры
+P1-01,P1,00:00.000–00:10.890,"Карточка My Ambulance, запуск из браузера и подтверждение клиента",нет SRT,UI 1,P1 00:00.000
+P1-02,P1,00:11.220–00:21.120,"Белая вспышка, окно клиента и полоса загрузки MY AMBULANCE",нет SRT,UI 1,P1 00:14.520
+P1-03,P1,00:21.450–00:34.320,"Вступление с возможностью пропуска, падение спутника и просьба о помощи",нет SRT,"UI 2, Core-Loop 1, Entities 1, Visual-Language 1",P1 00:31.020
+P1-04,P1,00:34.650–00:58.740,"Вызов по телефону, приезд машины с маяками, бригада и разряд",нет SRT,"UI 2, Core-Loop 1, Entities 1, Visual-Language 1",P1 00:44.880 · P1 00:51.150 · P1 00:55.770
+P1-05,P1,00:59.070–01:19.200,"Спасённый встаёт, машина уезжает, герой выбирает роль",нет SRT,"UI 2, Core-Loop 1, Entities 1, Visual-Language 1",P1 01:14.580
+P1-06,P1,01:19.530–01:25.470,"Обучение у стойки, E, выбор Old Van и появление машины",нет SRT,"UI 3/4, Core-Loop 1, Entities 2, Systems 5, Level-Design 1, Visual-Language 2",P1 01:19.860 · P1 01:21.180 · P1 01:22.500
+P1-07,P1,01:25.800–01:31.740,"Подсветка двери, посадка, Cases заполняется вызовом Drowning",нет SRT,"UI 4/5, Core-Loop 2, Entities 2, Systems 5, Level-Design 1, Visual-Language 2",P1 01:25.800 · P1 01:29.430
+P1-08,P1,01:32.070–02:05.730,"Поездка по зелёной линии, развороты на мосту и съезд к воде",нет SRT,"UI 5/6, Core-Loop 2, Entities 2, Systems 2, Level-Design 2, Visual-Language 1",P1 01:39.660 · P1 01:44.610 · P1 01:53.190
+P1-09,P1,02:06.060–02:16.290,"Выход, заплыв под мост, Click to Pull и перенос на снег",нет SRT,"UI 5/7, Core-Loop 2, Entities 1, Systems 2, Level-Design 2, Visual-Language 3",P1 02:09.360 · P1 02:13.320
+P1-10,P1,02:16.620–02:25.530,"Панель пациента, стетоскоп и цель на груди",нет SRT,"UI 7, Core-Loop 3, Entities 3, Systems 2, Level-Design 2, Visual-Language 3",P1 02:17.940 · P1 02:21.900
+P1-11,P1,02:25.860–02:34.110,"Нажатия в ритм, Perfect и возвращение слабого пульса",нет SRT,"UI 8, Core-Loop 3, Entities 3, Systems 1/2, Level-Design 2, Visual-Language 5",P1 02:28.170 · P1 02:32.790
+P1-12,P1,02:34.440–02:49.290,"Руки заняты, подход к корме, дверь и загрузка на носилки",нет SRT,"UI 9, Core-Loop 4, Entities 2, Systems 3/2, Level-Design 2, Visual-Language 2",P1 02:39.060 · P1 02:45.000
+P1-13,P1,02:49.620–03:02.820,"Дорога в больницу, открытая корма, остановка и выход",нет SRT,"UI 9, Core-Loop 4, Entities 2, Systems 3, Level-Design 3, Visual-Language 1",P1 03:02.160
+P1-14,P1,03:03.150–03:15.030,Выгрузка и путь в деревянную палату по стрелкам,нет SRT,"UI 9, Core-Loop 4, Entities 4, Systems 3, Level-Design 3, Visual-Language 4",P1 03:14.700
+P1-15,P1,03:15.360–03:28.230,Переворот за плечо и серия нажатий по спине,нет SRT,"UI 7, Core-Loop 4, Entities 4, Systems 4, Level-Design 3, Visual-Language 4",P1 03:17.010
+P1-16,P1,03:28.560–03:38.130,"Маска, дыхание, конфетти и предложение Rookie",нет SRT,"UI 8, Core-Loop 4, Entities 3, Systems 4, Level-Design 3, Visual-Language 5",P1 03:34.500 · P1 03:36.810
+P1-17,P1,03:38.460–03:46.710,"Первое дело закрыто, S, деньги и кристаллы, восстановление на койке",нет SRT,"UI 10, Core-Loop 5, Entities 4, Systems 7/8, Level-Design 3, Visual-Language 5",P1 03:40.770 · P1 03:43.410 · P1 03:44.730
+P1-18,P1,03:47.040–03:52.650,Путь к щиту и покупка второго уровня больницы,нет SRT,"UI 3, Core-Loop 5, Entities 7, Systems 5, Level-Design 6, Visual-Language 5",P1 03:50.340
+P1-19,P1,03:52.980–04:01.560,"Возврат в машину, Tools и покупка дефибриллятора",нет SRT,"UI 11, Core-Loop 6, Entities 3, Systems 5, Level-Design 1, Visual-Language 2",P1 03:59.580 · P1 04:00.570
+P1-20,P1,04:01.890–04:20.040,"Завершение обучения, новый критический вызов и ночная дорога",нет SRT,"UI 12, Core-Loop 6, Entities 5, Systems 5, Level-Design 4, Visual-Language 1",P1 04:03.540 · P1 04:08.160
+P1-21,P1,04:20.370–04:24.990,"Всплывает недельный календарь, затем подход к пациенту",нет SRT,"UI 12, Core-Loop 6, Entities 5, Systems 4, Level-Design 4, Visual-Language 1",P1 04:21.030
+P1-22,P1,04:25.320–04:31.590,Нажатия в ритм и смена инструмента,нет SRT,"UI 8, Core-Loop 7, Entities 3, Systems 1, Level-Design 4, Visual-Language 6",P1 04:28.290
+P1-23,P1,04:31.920–04:49.740,"Два заряда, разряды и восстановление пульса",нет SRT,"UI 8, Core-Loop 7, Entities 3, Systems 6, Level-Design 4, Visual-Language 6",P1 04:36.540 · P1 04:42.150
+P1-24,P1,04:50.070–04:59.970,Перенос через тёмный перекрёсток и загрузка,нет SRT,"UI 9, Core-Loop 4, Entities 2, Systems 3, Level-Design 4, Visual-Language 2",P1 04:50.070 · P1 04:59.970
+P1-25,P1,05:00.300–05:28.350,"Развороты у воды, мост и возвращение к базе",нет SRT,"UI 5, Core-Loop 4, Entities 2, Systems 3, Level-Design 4, Visual-Language 1",P1 05:26.700
+P1-26,P1,05:28.680–05:42.870,Выгрузка и вход в обновлённую синюю палату,нет SRT,"UI 9, Core-Loop 4, Entities 4, Systems 3, Level-Design 3, Visual-Language 4",P1 05:28.680 · P1 05:42.870
+P1-27,P1,05:43.200–05:57.720,"Маска с заполнением шкалы, стетоскоп и успешный исход",нет SRT,"UI 7, Core-Loop 7, Entities 3, Systems 2, Level-Design 3, Visual-Language 4",P1 05:44.190 · P1 05:51.450
+P1-28,P1,05:58.050–06:07.950,"Кристаллы, оценка S, удвоение, восстановление и запрос уведомлений",нет SRT,"UI 13, Core-Loop 7, Entities 4/5, Systems 7/8/4, Level-Design 3, Visual-Language 5",P1 06:02.670 · P1 06:05.640
+P1-29,P1,06:08.280–06:15.870,Обучающая покупка Burn Gel и появление Burns,нет SRT,"UI 11, Core-Loop 6, Entities 3, Systems 9/8, Level-Design 3, Visual-Language 4",P1 06:08.940 · P1 06:11.910
+P1-30,P1,06:16.200–06:31.380,Выход со свободными руками и выезд из двора,нет SRT,"UI 5, Core-Loop 2, Entities 2, Systems 3, Level-Design 1, Visual-Language 2",P1 06:16.200 · P1 06:31.380
+P1-31,P1,06:31.710–06:49.200,"Мост, развилка и дым над домом",нет SRT,"UI 5, Core-Loop 2, Entities 2, Systems 9, Level-Design 5, Visual-Language 7",P1 06:47.220
+P1-32,P1,06:49.530–07:00.090,"Бег вдоль фасада, поиск входа и силуэт за стеной",нет SRT,"UI 14, Core-Loop 2, Entities 1, Systems 9, Level-Design 5, Visual-Language 7",P1 06:56.460
+P1-33,P1,07:00.420–07:05.370,Очаги пламени на теле и серия Tap,нет SRT,"UI 7, Core-Loop 8, Entities 6, Systems 2, Level-Design 5, Visual-Language 7",P1 07:02.070
+P1-34,P1,07:05.700–07:15.930,Вода с удержанием и подтверждение охлаждения,нет SRT,"UI 7, Core-Loop 8, Entities 6, Systems 2, Level-Design 5, Visual-Language 7",P1 07:09.000
+P1-35,P1,07:16.260–07:33.090,Вынос из огня мимо легковой машины и погрузка,нет SRT,"UI 9, Core-Loop 4, Entities 2, Systems 3, Level-Design 5, Visual-Language 7",P1 07:16.260 · P1 07:33.090
+P1-36,P1,07:33.420–07:55.200,"Дорога обратно, указатель больницы и остановка",нет SRT,"UI 5, Core-Loop 4, Entities 2, Systems 3, Level-Design 4, Visual-Language 1",P1 07:33.420 · P1 07:55.200
+P1-37,P1,07:55.530–08:08.070,"Выгрузка, перенос и укладка на койку",нет SRT,"UI 9, Core-Loop 4, Entities 4, Systems 3, Level-Design 3, Visual-Language 4",P1 07:55.530 · P1 08:08.070
+P1-38,P1,08:08.400–08:25.890,"Обработка трёх зон гелем, всплывает Meteor Shower",нет SRT,"UI 14, Core-Loop 8, Entities 6, Systems 10, Level-Design 3, Visual-Language 4",P1 08:09.720 · P1 08:16.980 · P1 08:19.950 · P1 08:20.610
+P1-39,P1,08:26.220–08:39.420,Перевязка круговыми движениями на трёх участках,нет SRT,"UI 7, Core-Loop 8, Entities 6, Systems 10, Level-Design 3, Visual-Language 4",P1 08:31.500
+P1-40,P1,08:39.750–08:48.330,"Эффект спасения, оценка A, серия и новый баланс",нет SRT,"UI 10, Core-Loop 9, Entities 5, Systems 7, Level-Design 3, Visual-Language 5",P1 08:44.370
+P1-41,P1,08:48.660–09:00.870,"Восстановление, подсказка о машине, осмотр Golden Room и Room 2",нет SRT,"UI 13, Core-Loop 9, Entities 7/5, Systems 8, Level-Design 6, Visual-Language 4",P1 08:49.320 · P1 08:57.570
+P1-42,P1,09:01.200–09:09.120,Маршрут вдоль здания в гараж,нет SRT,"UI 3, Core-Loop 9, Entities 7, Systems 5, Level-Design 6, Visual-Language 2",P1 09:07.140
+P1-43,P1,09:09.450–09:17.370,"Указатель модели, покупка Rookie Van и Spawn",нет SRT,"UI 15, Core-Loop 9, Entities 2, Systems 5, Level-Design 6, Visual-Language 2",P1 09:10.770 · P1 09:16.380
+P1-44,P1,09:17.700–09:24.630,Осмотр белого фургона и меню Roblox,нет SRT,"UI 15, Core-Loop 9, Entities 7, Systems 5, Level-Design 1, Visual-Language 2",P1 09:20.670
+Y1-01,Y1,00:00.000–00:24.090,Поездка с сенсорными кнопками по зелёной линии к дому,только видео,"UI 16, Core-Loop 2, Entities 2, Systems 3, Level-Design 7, Visual-Language 1",Y1 00:04.620
+Y1-02,Y1,00:24.420–00:43.230,"Пешком вдоль фасада, вход и поиск цели в гараже",только видео,"UI 16, Core-Loop 2, Entities 8, Systems 2, Level-Design 5, Visual-Language 4",Y1 00:24.420 · Y1 00:43.230
+Y1-03,Y1,00:43.560–00:54.120,"Интерактивный щит с кабелем и жестом, затем стетоскоп",только видео,"UI 16, Core-Loop 3, Entities 8, Systems 2, Level-Design 5, Visual-Language 6",Y1 00:44.880
+Y1-04,Y1,00:54.450–01:11.940,"Подтверждение стабилизации, перенос через дом, поиск машины",только видео,"UI 9, Core-Loop 4, Entities 1, Systems 3, Level-Design 7, Visual-Language 2",Y1 00:54.450 · Y1 01:11.940
+Y1-05,Y1,01:12.270–01:30.750,"Открытие кормы, носилки и посадка",только видео,"UI 9, Core-Loop 4, Entities 2, Systems 3, Level-Design 7, Visual-Language 2",Y1 01:12.270 · Y1 01:30.750
+Y1-06,Y1,01:31.080–02:30.150,"Шоссе, проезд мимо домов и моста к больнице",только видео,"UI 16, Core-Loop 4, Entities 2, Systems 3, Level-Design 4, Visual-Language 1",Y1 01:31.080 · Y1 02:30.150
+Y1-07,Y1,02:30.480–03:04.800,Выгрузка и поиск кровати через несколько дверей,только видео,"UI 9, Core-Loop 4, Entities 4, Systems 3, Level-Design 3, Visual-Language 4",Y1 02:30.480 · Y1 03:04.800
+Y1-08,Y1,03:05.130–03:17.670,"Электроды, заряд и импульс в палате",только видео,"UI 8, Core-Loop 7, Entities 8, Systems 6, Level-Design 3, Visual-Language 6",Y1 03:11.400
+Y1-09,Y1,03:18.000–03:34.500,Обработка двух зон гелем и проверка стетоскопом,только видео,"UI 7, Core-Loop 8, Entities 3, Systems 10, Level-Design 3, Visual-Language 4",Y1 03:18.000 · Y1 03:34.500
+Y1-10,Y1,03:34.830–03:45.390,"Праздничный эффект, чек A, восстановление",только видео,"UI 10, Core-Loop 5, Entities 4, Systems 7, Level-Design 3, Visual-Language 5",Y1 03:34.830 · Y1 03:45.390
+Y1-11,Y1,03:45.720–04:17.070,"Выход и повторное открытие гаража, сравнение моделей",только видео,"UI 4, Core-Loop 9, Entities 2, Systems 11, Level-Design 1, Visual-Language 2",Y1 04:04.200
+Y1-12,Y1,04:17.400–05:14.490,"Кнопки вождения, ночная поездка к полю",только видео,"UI 16, Core-Loop 2, Entities 2, Systems 3, Level-Design 4, Visual-Language 1",Y1 04:17.400 · Y1 05:14.490
+Y1-13,Y1,05:14.820–05:23.730,Подход к сидящему человеку у футбольных ворот,только видео,"UI 16, Core-Loop 10, Entities 1, Systems 2, Level-Design 7, Visual-Language 8",Y1 05:14.820 · Y1 05:23.730
+Y1-14,Y1,05:24.060–06:02.010,"Смена подсказок у лёгких, 0/3, 1/3 и 2/3, красная рамка",только видео,"UI 17, Core-Loop 10, Entities 3, Systems 2, Level-Design 7, Visual-Language 8",Y1 05:36.270 · Y1 06:01.680
+Y1-15,Y1,06:02.340–06:07.950,"Ноль времени, обесцвечивание, окно поражения и возврат к полю",только видео,"UI 17, Core-Loop 10, Entities 1, Systems 2, Level-Design 7, Visual-Language 8",Y1 06:03.660 · Y1 06:05.310 · Y1 06:07.950
+Y1-16,Y1,06:08.280–07:23.520,"Обратно к машине, езда по дорогам и газонам",только видео,"UI 16, Core-Loop 10, Entities 2, Systems 3, Level-Design 4, Visual-Language 1",Y1 06:08.280 · Y1 07:23.520
+Y1-17,Y1,07:23.850–07:36.390,Спуск к воде и предложение нового инструмента,только видео,"UI 11, Core-Loop 11, Entities 3, Systems 11, Level-Design 7, Visual-Language 3",Y1 07:23.850 · Y1 07:36.390
+Y1-18,Y1,07:36.720–07:39.030,Покупка Stitch Kit и закрытие Tools,только видео,"UI 11, Core-Loop 11, Entities 3, Systems 11, Level-Design 7, Visual-Language 3",Y1 07:37.710
+Y1-19,Y1,07:39.360–08:15.330,"Пересечение воды и парка пешком, переход дороги",только видео,"UI 16, Core-Loop 2, Entities 1, Systems 3, Level-Design 7, Visual-Language 3",Y1 07:39.360 · Y1 08:15.330
+Y1-20,Y1,08:15.660–08:24.570,"Вход в дом, цель у кухонной мебели",только видео,"UI 16, Core-Loop 2, Entities 9, Systems 3, Level-Design 5, Visual-Language 4",Y1 08:15.660 · Y1 08:24.570
+Y1-21,Y1,08:24.900–08:33.810,"Big Cut, удержание на ране и переход к переноске",только видео,"UI 7, Core-Loop 11, Entities 9, Systems 2, Level-Design 5, Visual-Language 4",Y1 08:27.870
+Y1-22,Y1,08:34.140–09:38.820,Долгий путь на руках через парк и воду,только видео,"UI 9, Core-Loop 4, Entities 1, Systems 3, Level-Design 7, Visual-Language 3",Y1 08:44.040
+Y1-23,Y1,09:39.150–09:53.670,"Поиск кормы, погрузка и посадка на берегу",только видео,"UI 9, Core-Loop 4, Entities 2, Systems 3, Level-Design 7, Visual-Language 2",Y1 09:46.410
+Y1-24,Y1,09:54.000–10:16.770,Поездка и манёвр в гараже,только видео,"UI 16, Core-Loop 4, Entities 2, Systems 3, Level-Design 7, Visual-Language 1",Y1 09:54.000 · Y1 10:16.770
+Y1-25,Y1,10:17.100–10:39.870,Выгрузка и путь по коридору к койке,только видео,"UI 9, Core-Loop 4, Entities 4, Systems 3, Level-Design 3, Visual-Language 4",Y1 10:17.100 · Y1 10:39.870
+Y1-26,Y1,10:40.200–10:56.370,Четыре стежка от золотой к зелёной точке,только видео,"UI 7, Core-Loop 11, Entities 9, Systems 12, Level-Design 3, Visual-Language 4",Y1 10:49.770
+Y1-27,Y1,10:56.700–11:08.250,"Обводка повязкой, конфетти и чек A",только видео,"UI 10, Core-Loop 11, Entities 9, Systems 12, Level-Design 3, Visual-Language 5",Y1 10:59.670
+Y1-28,Y1,11:08.580–11:31.350,Возвращение к улице и маркерам новых дел,только видео,"UI 5, Core-Loop 2, Entities 2, Systems 9, Level-Design 4, Visual-Language 1",Y1 11:08.580 · Y1 11:31.350
+Y2-01,Y2,00:00.000–00:06.600,Стойка и вызов старого фургона без пролога,только видео,"UI 4, Core-Loop 1, Entities 2, Systems 5, Level-Design 1, Visual-Language 2",Y2 00:00.000 · Y2 00:06.600
+Y2-02,Y2,00:06.930–00:18.480,Короткий выезд прямо на песчаный берег,только видео,"UI 5, Core-Loop 2, Entities 2, Systems 3, Level-Design 8, Visual-Language 3",Y2 00:14.520
+Y2-03,Y2,00:18.810–00:32.670,Вытягивание из воды и переход к стетоскопу,только видео,"UI 7, Core-Loop 2, Entities 1, Systems 2, Level-Design 8, Visual-Language 3",Y2 00:20.790
+Y2-04,Y2,00:33.000–00:42.900,Ритм и слабый пульс,только видео,"UI 8, Core-Loop 3, Entities 3, Systems 1, Level-Design 8, Visual-Language 5",Y2 00:33.000 · Y2 00:42.900
+Y2-05,Y2,00:43.230–00:59.400,"Перенос, загрузка и посадка",только видео,"UI 9, Core-Loop 4, Entities 2, Systems 3, Level-Design 8, Visual-Language 2",Y2 00:43.230 · Y2 00:59.400
+Y2-06,Y2,00:59.730–01:19.860,"Ночная поездка на базу, выход и выгрузка",только видео,"UI 5, Core-Loop 4, Entities 2, Systems 3, Level-Design 3, Visual-Language 1",Y2 00:59.730 · Y2 01:19.860
+Y2-07,Y2,01:20.190–01:32.730,"Перенос, укладка и разворот на кровати",только видео,"UI 9, Core-Loop 4, Entities 4, Systems 3, Level-Design 3, Visual-Language 4",Y2 01:20.190 · Y2 01:32.730
+Y2-08,Y2,01:33.060–01:48.900,"Удары, маска и восстановление дыхания",только видео,"UI 7, Core-Loop 4, Entities 3, Systems 4, Level-Design 3, Visual-Language 5",Y2 01:33.060 · Y2 01:48.900
+Y2-09,Y2,01:49.230–01:56.160,"Карточка доступной машины, каталог и результат A",только видео,"UI 10, Core-Loop 5, Entities 5, Systems 13, Level-Design 3, Visual-Language 5",Y2 01:55.500
+Y2-10,Y2,01:56.490–02:07.380,Щит улучшения и площадка награды за сообщество,только видео,"UI 3, Core-Loop 5, Entities 10, Systems 5, Level-Design 6, Visual-Language 5",Y2 02:07.380
+Y2-11,Y2,02:07.710–02:13.320,"Инструменты и календарь, получение 2x Cash",только видео,"UI 18, Core-Loop 6, Entities 10, Systems 13, Level-Design 1, Visual-Language 5",Y2 02:10.680 · Y2 02:12.330
+Y2-12,Y2,02:13.650–02:48.960,Выезд при активном усилении и подъезд к парку,только видео,"UI 5, Core-Loop 2, Entities 2, Systems 3, Level-Design 4, Visual-Language 1",Y2 02:13.650 · Y2 02:48.960
+Y2-13,Y2,02:49.290–02:59.190,Подход и ритм у второго пациента,только видео,"UI 8, Core-Loop 7, Entities 1, Systems 1, Level-Design 4, Visual-Language 9",Y2 02:49.290 · Y2 02:59.190
+Y2-14,Y2,02:59.520–03:14.040,"Два заряда, No Rhythm и Heartbeat, конец на стабилизации",только видео,"UI 8, Core-Loop 12, Entities 3, Systems 6, Level-Design 4, Visual-Language 9",Y2 03:04.800 · Y2 03:10.410 · Y2 03:14.040
