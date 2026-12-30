@@ -7,14 +7,89 @@ body{padding:24px 4%}header{font-size:15px}#viewer{margin:18px 0;background:#103
 </style><header><a href="../../Концепт.html">Концепт игры ↗</a><a href="../index.html">← Все механики</a><span>Выбор оборудования · E032</span></header><section id="viewer"><small>THE HOUSE　 /　 <span id="stamp"></span></small><h2 id="focus" tabindex="-1"></h2><p id="look"></p>
 <video id="clip" playsinline controls preload="metadata"></video>
 <nav><button id="replay">▶ Смотреть с начала</button><button id="compare" hidden></button><button id="reset">Сброс</button><a id="raw" download>Скачать MP4</a><a id="source" rel="noopener" target="_blank">YouTube ↗</a></nav>
-<p id="status" role="status">Общий звук записи · 1280×720 · 60 кадров/с · стерео. Реплики и эффекты сохранены вместе.</p><a id="jump">К механике в концепте →</a></section><article><section><small>ДО</small><p>За лестницей стоит Turbo Vacuum за $6 000.</p><small>ДЕЙСТВИЕ</small><p>Накопить деньги и перейти на оранжевый прибор.</p></section><section><small>РЕЗУЛЬТАТ</small><p>При прежней таре сбор снова ограничен вместимостью.</p><small>ГРАНИЦА НАБЛЮДЕНИЯ</small><p>Точную транзакцию нельзя восстановить из монтажной смены камер.</p></section></article><p>i_roblox_queen · <a href="https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=605s">10:05</a> · <a href="https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=645s">10:45</a></p><footer>В ролике слышны комментарии авторов. Звуки игры отдельно не подтверждены. <a href="card.md">Карточка E032</a></footer><script>const items=[{"id": "32", "title": "Турбопылесос", "feedback": "К 10:45 дневник показывает 340 шаров/с", "range": [603, 609, 642, 648], "img": "event.webp", "url": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t="}];
+<p id="status" role="status">Общий звук записи · 1280×720 · 60 кадров/с · стерео. Реплики и эффекты сохранены вместе.</p><a id="jump">К механике в концепте →</a></section><article><section><small>ДО</small><p>За лестницей стоит Turbo Vacuum за $6 000.</p><small>ДЕЙСТВИЕ</small><p>Накопить деньги и перейти на оранжевый прибор.</p></section><section><small>РЕЗУЛЬТАТ</small><p>При прежней таре сбор снова ограничен вместимостью.</p><small>ГРАНИЦА НАБЛЮДЕНИЯ</small><p>Точную транзакцию нельзя восстановить из монтажной смены камер.</p></section></article><p>i_roblox_queen · <a href="https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=605s">10:05</a> · <a href="https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=645s">10:45</a></p><footer>В ролике слышны комментарии авторов. Звуки игры отдельно не подтверждены. <a href="card.md">Карточка E032</a></footer><style>.abbox{background:#e8f4f1;color:#123841;display:grid;gap:10px;border-radius:14px;padding:clamp(12px,1.3vw,20px);margin:14px 0;font:15px/1.45 'Segoe UI',sans-serif;min-width:0}
+.abbox .abhead,.abbox .abrow,.abbox label{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.abbox .abhead{justify-content:space-between;font-size:16px}
+.abbox button{border:1px solid #9dbdb6;background:white;color:#123541;cursor:pointer;padding:9px 14px;border-radius:9px;font:inherit;line-height:1.35}
+.abbox button.listenA,.abbox button.listenB{font-weight:bold;flex:1}
+.abbox button.listenA{color:white;background:#155a58}
+.abbox button.listenB{background:#ffd163;border-color:#efbb43;color:#182f3b}
+.abbox button:hover{filter:brightness(.93)}.abbox button[aria-pressed=true]{outline:3px solid #078976;outline-offset:2px}
+.abbox .abvol,#viewer .abbox .abvol{width:105px;border:none;padding:0;accent-color:#087d70;background:transparent}
+.abbox .abstate{font-size:13px;color:#365963}
+.abbox .absave,.primary .abbox .absave,#viewer .abbox .absave{color:#005d5a;font-weight:600;text-decoration:underline}
+.abbox audio{display:none!important}.abbox .abtext{font-size:14px}
+@media(max-width:600px){.abbox button.listenA,.abbox button.listenB{flex-basis:100%}.abbox .abrow{gap:7px}.abbox label{font-size:13px}}
+</style><script>
+function attachAB(video,model,which=0){
+ if(video._ab)video._ab.dispose();
+ const box=document.createElement('div'), ac=new AbortController(), listen=(el,name,fn)=>el.addEventListener(name,fn,{signal:ac.signal});
+ box.className='abbox'; video.after(box);
+ const sound=document.createElement('audio');sound.preload='auto';sound.src=model.src;sound.hidden=true;
+ box.innerHTML='<div class="abhead"><b>Сравнить звук</b><span></span></div><div class="abrow"><button type="button" class="listenA">A　▶ Оригинал</button><button type="button" class="listenB">B　▶ Без голосов</button><button class="abstop" type="button">■ Стоп</button></div><div class="abrow"><button type="button" class="abmute">Без звука</button><label>Громкость <input class="abvol" type="range" min="0" max="1" value=".68" step=".01"></label><a class="absave" download>↓ WAV без речи</a></div><div class="abtext"></div><div role="status" class="abstate"></div>';
+ box.append(sound);
+ let find=s=>box.querySelector(s), A=find('.listenA'),B=find('.listenB'),line=find('.abstate'),mute=find('.abmute'),vol=find('.abvol');
+ find('.abhead span').textContent='B · '+model.seconds.toFixed(2).replace('.',',')+' с';
+ find('.abtext').textContent=model.label+'. '+model.origin+'.';
+ find('.absave').href=model.src;find('.absave').download=model.id+' — '+model.title+'.wav';
+ const offset=model.offsets[which]??model.offsets[0],end=offset+model.seconds;
+ const original='А — общий звук записи. B — авторский вариант без реплик. Оба начинаются на '+offset.toFixed(2).replace('.',',')+' с фрагмента.';
+ line.textContent=original;
+ let mode='',run=0,frame=0,muted=false,detached=false;
+ function setLevel(){
+  video.volume=sound.volume=Number(vol.value);
+  video.muted=muted||mode==='B';sound.muted=muted;
+  mute.textContent=muted?'Включить звук':'Без звука';
+ }
+ function reset(stop=true){
+  ++run;cancelAnimationFrame(frame);mode='';sound.pause();sound.currentTime=0;
+  if(stop)video.pause();video.controls=true;setLevel();
+  A.setAttribute('aria-pressed','false');B.setAttribute('aria-pressed','false');
+  line.textContent=original
+ }
+ function play(which){
+  reset();mode=which;const token=run;
+  const alt=mode==='B',noVideo=!!video.error;
+  if(noVideo&&!alt){reset();line.textContent='Для A нужен файл MP4. Можно прослушать B отдельно.';return}
+  video.controls=false;setLevel();
+  (alt?B:A).setAttribute('aria-pressed','true');
+  line.textContent=alt?'B · Только эффект без голосов'+(noVideo?' · без MP4':''):'A · Оригинал с комментариями';
+  function tick(){
+   if(token!==run||detached)return;
+   if(!video.isConnected||(!noVideo&&video.currentTime>=end)||(alt&&sound.ended)){reset();return}
+   if(alt&&!noVideo&&video.readyState>=2&&!video.seeking&&Math.abs(video.currentTime-offset-sound.currentTime)>.13)
+     video.currentTime=Math.max(0,offset+sound.currentTime);
+   frame=requestAnimationFrame(tick)
+  }
+  if(!noVideo){
+    video.currentTime=offset;
+    video.play().catch(e=>{if(token===run&&e.name!=='AbortError'&&!alt){reset();line.textContent='Видео не открылось. Проверьте MP4.'}})
+  }
+  if(alt)sound.play().catch(e=>{if(token===run&&e.name!=='AbortError'){reset();line.textContent='Не удалось открыть WAV.'}});
+  tick()
+ }
+ listen(A,'click',()=>play('A'));listen(B,'click',()=>play('B'));listen(find('.abstop'),'click',()=>reset());
+ listen(vol,'input',setLevel);listen(mute,'click',()=>{muted=!muted;setLevel()});
+ listen(video,'volumechange',()=>{if(mode==='B'&&!video.muted)video.muted=true;
+  if(!mode){muted=video.muted;vol.value=video.volume;sound.volume=video.volume;mute.textContent=muted?'Включить звук':'Без звука'}});
+ listen(video,'pause',()=>{if(mode&&video.paused&&!video.error)reset(false)});
+ listen(video,'ended',()=>{if(mode)reset(false)});
+ listen(document,'visibilitychange',()=>{if(document.hidden)reset()});
+ listen(window,'pagehide',()=>reset());
+ listen(document,'click',e=>{if(mode&&!box.contains(e.target))reset()},true);
+ setLevel();
+ const ctl={reset,dispose(){if(detached)return;detached=true;reset();ac.abort();box.remove();sound.removeAttribute('src');video._ab=null}};
+ video._ab=ctl;return ctl
+}
+
+const items=[{"id":"32","title":"Турбопылесос","feedback":"К 10:45 дневник показывает 340 шаров/с","range":[603,609,642,648],"img":"event.webp","url":"https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=","ab":{"id":"32","title":"Турбопылесос","label":"Разгон турбопылесоса с частыми попаданиями","offsets":[1.27,1.5],"seconds":2.168,"origin":"Собственный процедурный синтез","src":"alternative.wav"}}];
 
 const $=s=>document.querySelector(s),v=$('#clip'),msg=$('#status'),info=msg.textContent;
 let current=0,scene=0;
 const t=s=>String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');
 const buttons=Array.from(document.querySelectorAll('[data-play]'));
 function selectItem(i,j,play){
- v.pause();current=i;scene=j;
+ v._ab?.dispose();v.pause();current=i;scene=j;
  let m=items[i],a=m.range[j],b=m.range[j+1];
  let base=m.img.slice(0,-10);
  $('#focus').textContent=m.id+' · '+m.title;$('#stamp').textContent=t(a)+'–'+t(b)+' · '+(b-a)+' с';
@@ -24,11 +99,11 @@ function selectItem(i,j,play){
  $('#jump').href='../../Концепт.html#m'+Number(m.id);msg.textContent=info;
  buttons.forEach((b,k)=>k===i?b.setAttribute('aria-current','true'):b.removeAttribute('aria-current'));
  v.removeAttribute('poster');v.src=base+(j?'compare':'event')+'.mp4';
- $('#raw').href=v.src;
+ $('#raw').href=v.src;attachAB(v,m.ab,j/2);
  if(play)v.play().catch(()=>{});
 }
 v.onerror=()=>{msg.textContent='Поместите файлы MP4 рядом с карточкой или откройте исходную сцену на YouTube.';v.poster=items[current].img};
-$('#reset').onclick=()=>{v.pause();v.currentTime=0};
+$('#reset').onclick=()=>{v._ab?.reset();v.pause();v.currentTime=0};
 $('#replay').onclick=()=>{v.currentTime=0;v.play().catch(()=>{})};
 $('#compare').onclick=()=>selectItem(current,scene?0:2,true);
 buttons.forEach((b,i)=>b.onclick=()=>{selectItem(i,0,true);$('#viewer').scrollIntoView();$('#focus').focus({preventScroll:true})});

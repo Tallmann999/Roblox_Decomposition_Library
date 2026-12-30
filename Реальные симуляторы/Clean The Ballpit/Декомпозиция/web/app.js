@@ -219,7 +219,7 @@ function catalog(audio){
   tools.append(mode,save);main.append(tools,div('split',left,right))
   function clear(){
     if(cleanup){cleanup();cleanup=null}
-    const a=right.querySelector('audio,video');if(a)a.pause()
+    const a=right.querySelector('audio,video');if(a){a._ab?.dispose();a.pause()}
     right.replaceChildren()
   }
   function filter(){
@@ -258,6 +258,7 @@ function catalog(audio){
     else if(audio){
       const player=el('video');player.playsInline=true;player.style.cssText='display:block;width:100%;border-radius:12px;background:#102634';player.controls=true;player.preload='metadata';player.src=a.file
       right.append(player,bar(btn('▶ Повторить',()=>{player.currentTime=0;player.play()}),anchor('Карточка механики ↗',a.file.replace('event.mp4','index.html')),anchor('В концепте ↗','../Концепт.html#m'+Number(a.id.slice(1)))))
+      attachAB(player,sourceAB[Number(a.id.slice(1))-1]);
       player.onerror=()=>{if(player.isConnected)right.append(sub('Браузер не поддерживает эту запись. Скачайте файл для прослушивания.'))}
     }else if(pictureFile(a)){
       const pic=picture(a)
