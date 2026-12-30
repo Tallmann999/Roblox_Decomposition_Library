@@ -1,6 +1,8 @@
 {
  "id": "ranch-simulator",
  "title": "Ranch Simulator",
+ "platform": "Steam",
+ "device": "PC",
  "aliases": [
   "Ранчо",
   "Симулятор ранчо",

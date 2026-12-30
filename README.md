@@ -1,12 +1,16 @@
 # Roblox Decomposition
 
-Архив разобранных игр для проектирования оригинальных игр в Roblox. Начните с того, **что игрок должен почувствовать или сделать**, и перейдите от идеи к конкретному жесту, отклику и кадру.
+Архив разборов игр с разных платформ для проектирования оригинальных игр в Roblox. Игры для ПК собраны в разделе [Steam](Steam/README.md). Начните с того, **что игрок должен почувствовать или сделать**, и перейдите от идеи к конкретному жесту, отклику и кадру.
 
 **[Карта игр и тегов](Архив/README.md)** · **[Связи между механиками](Архив/Связи.md)** · [Как добавить игру](GUIDE.md) · [Инструкция для Codex](AGENTS.md)
 
-## [Steam проекты](Steam%20проекты/README.md)
+## [Steam · игры для ПК](Steam/README.md)
 
-[Forest Ranger Simulator](Steam%20проекты/Forest%20Ranger%20Simulator/README.md) · [Ranger’s Path National Park Simulator](Steam%20проекты/Ranger%E2%80%99s%20Path%20National%20Park%20Simulator/README.md) · 144 карточки с примерами звука.
+| Игра | Что внутри | Механики |
+| --- | --- | --- |
+| [Ranch Simulator](Steam/Ranch%20Simulator/README.md) | [Рабочий день, 11 игровых циклов и развитие ранчо](Steam/Ranch%20Simulator/Декомпозиция/video/joe.md) | [217 карточек](Steam/Ranch%20Simulator/Механики/README.md) |
+| [Forest Ranger Simulator](Steam%20проекты/Forest%20Ranger%20Simulator/README.md) | Очистка стоянок и сортировка находок | [61 карточка](Steam%20проекты/Forest%20Ranger%20Simulator/Механики/README.md) |
+| [Ranger’s Path National Park Simulator](Steam%20проекты/Ranger%E2%80%99s%20Path%20National%20Park%20Simulator/README.md) | Патрулирование, ремонт и проверка пропусков | [83 карточки](Steam%20проекты/Ranger%E2%80%99s%20Path%20National%20Park%20Simulator/Механики/README.md) |
 
 ## Реальные симуляторы
 

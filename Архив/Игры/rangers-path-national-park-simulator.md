@@ -193,7 +193,7 @@
 
 ### Сходство по тегам · время, обучение
 
-[Ranch Simulator · c01 Сон и сохранение на старте · 00:03:38](../../Steam%20проекты/Ranch%20Simulator/Механики/c01%20Сон%20и%20сохранение%20на%20старте/README.md) ↔ [Ranger’s Path National Park Simulator · 57 Граница смены · 48:50](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/57%20Граница%20смены/README.md)
+[Ranch Simulator · c01 Сон и сохранение на старте · 00:03:38](../../Steam/Ranch%20Simulator/Механики/c01%20Сон%20и%20сохранение%20на%20старте/README.md) ↔ [Ranger’s Path National Park Simulator · 57 Граница смены · 48:50](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/57%20Граница%20смены/README.md)
 
 Автоподсказка по тегам «время, обучение». Сравните действия и результат в обеих карточках.
 
@@ -265,7 +265,7 @@
 
 ### Сходство по тегам · время, транспорт
 
-[Ranch Simulator · 118 Перегон комбайна · 01:08:00](../../Steam%20проекты/Ranch%20Simulator/Механики/118%20Перегон%20комбайна/README.md) ↔ [Ranger’s Path National Park Simulator · 56 Возврат на машине · 48:10](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/56%20Возврат%20на%20машине/README.md)
+[Ranch Simulator · 118 Перегон комбайна · 01:08:00](../../Steam/Ranch%20Simulator/Механики/118%20Перегон%20комбайна/README.md) ↔ [Ranger’s Path National Park Simulator · 56 Возврат на машине · 48:10](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/56%20Возврат%20на%20машине/README.md)
 
 Автоподсказка по тегам «время, транспорт». Сравните действия и результат в обеих карточках.
 
@@ -307,7 +307,7 @@
 
 ### Сходство по тегам · обучение, прогрессия
 
-[Ranch Simulator · c06 Выход из вводной цепочки · 00:19:27](../../Steam%20проекты/Ranch%20Simulator/Механики/c06%20Выход%20из%20вводной%20цепочки/README.md) ↔ [Ranger’s Path National Park Simulator · 19 Обслуживание маршрутов · 21:40](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/19%20Обслуживание%20маршрутов/README.md)
+[Ranch Simulator · c06 Выход из вводной цепочки · 00:19:27](../../Steam/Ranch%20Simulator/Механики/c06%20Выход%20из%20вводной%20цепочки/README.md) ↔ [Ranger’s Path National Park Simulator · 19 Обслуживание маршрутов · 21:40](../../Steam%20проекты/Ranger’s%20Path%20National%20Park%20Simulator/Механики/19%20Обслуживание%20маршрутов/README.md)
 
 Автоподсказка по тегам «обучение, прогрессия». Сравните действия и результат в обеих карточках.
 
