@@ -41,6 +41,8 @@ function openReader(){
         const th=el('th','',name);th.scope='row'
         table.append(el('tr','',th,el('td','',value)))
       }
+      const passGridSound=el('th','','Звуки')
+      table.append(el('tr','',passGridSound,el('td','',anchor('119 эффектов · слушать','audio.html'),el('br'),anchor('Сцены A/B, меню и UI','../Концепт.html#sounds'))))
       lead.append(table)
     }
     const cover=div('readCover',lead)
