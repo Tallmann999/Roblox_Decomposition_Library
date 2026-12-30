@@ -1,6 +1,6 @@
 # Steam · игры для ПК
 
-[Forest Ranger Simulator](Forest%20Ranger%20Simulator/README.md) · [Ranger’s Path National Park Simulator](Ranger%E2%80%99s%20Path%20National%20Park%20Simulator/README.md) · [Ranch Simulator](Ranch%20Simulator/README.md)
+[Forest Ranger Simulator](Forest%20Ranger%20Simulator/README.md) · [Ranger’s Path National Park Simulator](Ranger%E2%80%99s%20Path%20National%20Park%20Simulator/README.md) · [Ranch Simulator](Ranch%20Simulator/README.md) · [Trash Goblin](Trash%20Goblin/README.md)
 
 ## [Ranch Simulator](Ranch%20Simulator/README.md)
 
@@ -16,6 +16,12 @@
 | Границы анализа | [Что видно в записях и что ещё проверить](Ranch%20Simulator/Декомпозиция/tables/028.csv) |
 
 Для интерактивного просмотра сохраните папку игры целиком. Откройте в браузере **Декомпозиция/index.html** и выберите **Core · 11 циклов**. Для просмотра карточек отдельно откройте **Механики/index.html**. Переходы к оригинальным сценам YouTube работают при подключении к интернету.
+
+## [Trash Goblin](Trash%20Goblin/README.md)
+
+Реставрация предметов в фэнтезийной лавке. Игрок вскрывает корку, очищает находку, собирает составные вещи и решает, кому их продать.
+
+[Декомпозиция](Trash%20Goblin/Декомпозиция/README.md) · [42 механики](Trash%20Goblin/Механики/README.md) · [Карточки и видео в библиотеке механик](https://github.com/Tallmann999/Game_Mechanical/tree/main/Steam/Trash%20Goblin)
 
 ## Две игры о рейнджерах
 

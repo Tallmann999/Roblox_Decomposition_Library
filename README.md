@@ -11,6 +11,7 @@
 | [Ranch Simulator](Steam/Ranch%20Simulator/README.md) | [Рабочий день, 11 игровых циклов и развитие ранчо](Steam/Ranch%20Simulator/Декомпозиция/video/joe.md) | [217 карточек](Steam/Ranch%20Simulator/Механики/README.md) |
 | [Forest Ranger Simulator](Steam/Forest%20Ranger%20Simulator/README.md) | Очистка стоянок и сортировка находок | [61 карточка](Steam/Forest%20Ranger%20Simulator/Механики/README.md) |
 | [Ranger’s Path National Park Simulator](Steam/Ranger%E2%80%99s%20Path%20National%20Park%20Simulator/README.md) | Патрулирование, ремонт и проверка пропусков | [83 карточки](Steam/Ranger%E2%80%99s%20Path%20National%20Park%20Simulator/Механики/README.md) |
+| [Trash Goblin](Steam/Trash%20Goblin/README.md) | Фэнтезийная лавка, реставрация, продажа, репутация и обустройство | [Концепт и связи](Архив/Игры/trash-goblin.md) · [42 механики](Steam/Trash%20Goblin/Механики/README.md) |
 
 ## Реальные симуляторы
 
@@ -18,7 +19,6 @@
 
 | Игра | Что можно изучить | Быстрый вход |
 | --- | --- | --- |
-| [Trash Goblin](Реальные%20симуляторы/Trash%20Goblin/README.md) | Фэнтезийная лавка, реставрация, продажа, репутация и обустройство | [Концепт и связи](Архив/Игры/trash-goblin.md) · [42 механики](Реальные%20симуляторы/Trash%20Goblin/Механики/README.md) |
 | [Играть за полицию](Реальные%20симуляторы/Играть%20за%20полицию/README.md) | Патруль, диспетчер, работа с людьми, город, развитие и экипировка | [Концепт и связи](Архив/Игры/police.md) · [48 механик](Реальные%20симуляторы/Играть%20за%20полицию/Механики/README.md) |
 
 ## Попробовать на примере
