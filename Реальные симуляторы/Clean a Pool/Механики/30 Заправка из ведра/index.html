@@ -22,8 +22,8 @@ details{margin:14px 0}summary{cursor:pointer;font-weight:bold}details article{ba
 <div class="bar" id="choices"><button type="button" aria-pressed="true">Пополнение воды<span>08:08–08:17</span></button></div>
 <div class="bar"><a id="source" target="_blank" rel="noopener">Открыть на YouTube ↗</a><button type="button" id="again">↻ Повторить</button><button type="button" id="halt">Стоп</button></div>
 <p id="info" role="status"></p>
-<p>Общий звук записи. Реплики автора и звуки игры слышны вместе. Визуальный отклик показан в самой игре.</p>
-<label id="selectfile">Можно выбрать полный ролик со звуком (18:56) на устройстве. Файл останется на вашем компьютере.<br><input type="file" id="movie" accept="video/*"></label>
+<p><strong>Общий звук записи · 08:12–08:17</strong>　Вероятно</p><p>Под репликой о пополнении слышен короткий влажный шум и высокий призвук. Момент полного бака лучше проверять по индикатору.</p><audio id="original" controls preload="metadata" aria-label="Общий звук записи" style="width:100%;margin:6px 0" src="original.mp3"></audio><a href="original.mp3" download>↓ Скачать MP3</a>
+<label hidden id="selectfile">Можно выбрать полный ролик со звуком (18:56) на устройстве. Файл останется на вашем компьютере.<br><input type="file" id="movie" accept="video/*"></label>
 </div>
 <section>
 <article><dt>Условие</dt><dd>Резервуар пуст, ведро на дне</dd><dt>Отклик игры</dt><dd>У капли команда пополнения, рядом отдельное F для переноски</dd><dt>Результат</dt><dd>После обслуживания пистолет снова распыляет воду</dd><dt>Граница наблюдения</dt><dd>Пополнение инструмента и наполнение всей чаши имеют разные цели</dd><dt>Видеосвидетельства</dt><a href="https://www.youtube.com/watch?v=alP7wMpYKDY&t=491s">08:11</a> · <a href="https://www.youtube.com/watch?v=alP7wMpYKDY&t=495s">08:15</a> · <a href="https://www.youtube.com/watch?v=alP7wMpYKDY&t=500s">08:20</a></article></section>
@@ -64,14 +64,14 @@ $('#stopper').onclick=reset;window.onpagehide=reset;reset()
 </script>
 <script>
 (()=>{
-const list=[{"a": 488, "b": 497, "label": "Пополнение воды", "name": "clip-01.mp4", "stamp": "08:08–08:17", "url": "https://www.youtube.com/watch?v=alP7wMpYKDY&t=488s"}], packed=false, screen=$('#screen'), poster=$('#open'), file=$('#movie'), msg=$('#info'), demo=$('details'), again=$('#again'), stop=$('#halt'), options=[...document.querySelectorAll('#choices button')];
+const list=[{"a": 488, "b": 497, "label": "Пополнение воды", "name": "clip-01.mp4", "stamp": "08:08–08:17", "url": "https://www.youtube.com/watch?v=alP7wMpYKDY&t=488s"}], packed=true, screen=$('#screen'), poster=$('#open'), file=$('#movie'), msg=$('#info'), demo=$('details'), again=$('#again'), stop=$('#halt'), options=[...document.querySelectorAll('#choices button')];
 const web=/^https?:$/.test(location.protocol);
 let selected=0,local='',media=null;
 function clear(){
   if(media instanceof HTMLVideoElement){media.pause();media.removeAttribute('src');media.load()}
   screen.replaceChildren();media=null
 }
-function show(index,start){
+function show(index,start){$('#original').pause();
   clear();selected=index;
   if(start){reset();demo.open=false}
   const {a,b,name,url,stamp}=list[index];
@@ -124,6 +124,10 @@ file.onchange=()=>{if(local)URL.revokeObjectURL(local);local=file.files.length?U
 demo.ontoggle=()=>{if(!demo.open)reset();else if(media)show(selected,false)};
 $('#go').addEventListener('click',()=>{if(media instanceof HTMLVideoElement)media.pause()});
 window.addEventListener('pagehide',()=>{if(media instanceof HTMLVideoElement)media.pause()});
+const original=$('#original')
+original.onplay=()=>{reset();demo.open=false;if(media instanceof HTMLVideoElement)media.pause()}
+document.addEventListener('play',e=>{if(e.target!==original)original.pause()},true)
+window.addEventListener('pagehide',()=>original.pause())
 show(0,false)
 })()
 </script></html>

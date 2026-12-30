@@ -22,8 +22,8 @@ details{margin:14px 0}summary{cursor:pointer;font-weight:bold}details article{ba
 <div class="bar" id="choices"><button type="button" aria-pressed="true">Начало уборки<span>16:22–16:32</span></button><button type="button" aria-pressed="false">Работа комплектом<span>16:42–16:51</span></button></div>
 <div class="bar"><a id="source" target="_blank" rel="noopener">Открыть на YouTube ↗</a><button type="button" id="again">↻ Повторить</button><button type="button" id="halt">Стоп</button></div>
 <p id="info" role="status"></p>
-<p>Общий звук записи. Реплики автора и звуки игры слышны вместе. Визуальный отклик показан в самой игре.</p>
-<label id="selectfile">Можно выбрать полный ролик со звуком (18:56) на устройстве. Файл останется на вашем компьютере.<br><input type="file" id="movie" accept="video/*"></label>
+<p><strong>Общий звук записи · 16:24–16:30</strong>　Вероятно</p><p>Между репликами слышен короткий мягкий всплеск. Взмах сети и получение предметов по звуку раздельно не определяются.</p><audio id="original" controls preload="metadata" aria-label="Общий звук записи" style="width:100%;margin:6px 0" src="original.mp3"></audio><a href="original.mp3" download>↓ Скачать MP3</a>
+<label hidden id="selectfile">Можно выбрать полный ролик со звуком (18:56) на устройстве. Файл останется на вашем компьютере.<br><input type="file" id="movie" accept="video/*"></label>
 </div>
 <section>
 <article><dt>Условие</dt><dd>Основная чаша заполняется</dd><dt>Отклик игры</dt><dd>В 16:25 в сети 24/80, в 16:47 малая чаша чистая, 78/125 и 64,7% по заказу</dd><dt>Результат</dt><dd>Улучшенный комплект используется в пределах одного заказа повторно</dd><dt>Граница наблюдения</dt><dd>Монтаж и меньший размер мешают отдельно измерить выгоду улучшений</dd><dt>Видеосвидетельства</dt><a href="https://www.youtube.com/watch?v=alP7wMpYKDY&t=978s">16:18</a> · <a href="https://www.youtube.com/watch?v=alP7wMpYKDY&t=985s">16:25</a> · <a href="https://www.youtube.com/watch?v=alP7wMpYKDY&t=1007s">16:47</a> · <a href="https://www.youtube.com/watch?v=alP7wMpYKDY&t=1015s">16:55</a></article></section>
@@ -64,14 +64,14 @@ $('#stopper').onclick=reset;window.onpagehide=reset;reset()
 </script>
 <script>
 (()=>{
-const list=[{"a": 982, "b": 992, "label": "Начало уборки", "name": "clip-01.mp4", "stamp": "16:22–16:32", "url": "https://www.youtube.com/watch?v=alP7wMpYKDY&t=982s"}, {"a": 1002, "b": 1011, "label": "Работа комплектом", "name": "clip-02.mp4", "stamp": "16:42–16:51", "url": "https://www.youtube.com/watch?v=alP7wMpYKDY&t=1002s"}], packed=false, screen=$('#screen'), poster=$('#open'), file=$('#movie'), msg=$('#info'), demo=$('details'), again=$('#again'), stop=$('#halt'), options=[...document.querySelectorAll('#choices button')];
+const list=[{"a": 982, "b": 992, "label": "Начало уборки", "name": "clip-01.mp4", "stamp": "16:22–16:32", "url": "https://www.youtube.com/watch?v=alP7wMpYKDY&t=982s"}, {"a": 1002, "b": 1011, "label": "Работа комплектом", "name": "clip-02.mp4", "stamp": "16:42–16:51", "url": "https://www.youtube.com/watch?v=alP7wMpYKDY&t=1002s"}], packed=true, screen=$('#screen'), poster=$('#open'), file=$('#movie'), msg=$('#info'), demo=$('details'), again=$('#again'), stop=$('#halt'), options=[...document.querySelectorAll('#choices button')];
 const web=/^https?:$/.test(location.protocol);
 let selected=0,local='',media=null;
 function clear(){
   if(media instanceof HTMLVideoElement){media.pause();media.removeAttribute('src');media.load()}
   screen.replaceChildren();media=null
 }
-function show(index,start){
+function show(index,start){$('#original').pause();
   clear();selected=index;
   if(start){reset();demo.open=false}
   const {a,b,name,url,stamp}=list[index];
@@ -124,6 +124,10 @@ file.onchange=()=>{if(local)URL.revokeObjectURL(local);local=file.files.length?U
 demo.ontoggle=()=>{if(!demo.open)reset();else if(media)show(selected,false)};
 $('#go').addEventListener('click',()=>{if(media instanceof HTMLVideoElement)media.pause()});
 window.addEventListener('pagehide',()=>{if(media instanceof HTMLVideoElement)media.pause()});
+const original=$('#original')
+original.onplay=()=>{reset();demo.open=false;if(media instanceof HTMLVideoElement)media.pause()}
+document.addEventListener('play',e=>{if(e.target!==original)original.pause()},true)
+window.addEventListener('pagehide',()=>original.pause())
 show(0,false)
 })()
 </script></html>

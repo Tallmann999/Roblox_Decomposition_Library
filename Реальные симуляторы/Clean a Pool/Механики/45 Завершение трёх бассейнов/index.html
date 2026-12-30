@@ -22,8 +22,8 @@ details{margin:14px 0}summary{cursor:pointer;font-weight:bold}details article{ba
 <div class="bar" id="choices"><button type="button" aria-pressed="true">Последняя чаша<span>18:03–18:11</span></button><button type="button" aria-pressed="false">Завершение работ<span>18:23–18:29</span></button><button type="button" aria-pressed="false">Итог заказа<span>18:36–18:41</span></button></div>
 <div class="bar"><a id="source" target="_blank" rel="noopener">Открыть на YouTube ↗</a><button type="button" id="again">↻ Повторить</button><button type="button" id="halt">Стоп</button></div>
 <p id="info" role="status"></p>
-<p>Общий звук записи. Реплики автора и звуки игры слышны вместе. Визуальный отклик показан в самой игре.</p>
-<label id="selectfile">Можно выбрать полный ролик со звуком (18:56) на устройстве. Файл останется на вашем компьютере.<br><input type="file" id="movie" accept="video/*"></label>
+<p><strong>Общий звук записи · 18:23–18:29</strong>　Различимо</p><p>Перед репликой о завершении слышен яркий звон, затем плеск и короткий писк. Перелив итогового экрана звучит позже.</p><audio id="original" controls preload="metadata" aria-label="Общий звук записи" style="width:100%;margin:6px 0" src="original.mp3"></audio><a href="original.mp3" download>↓ Скачать MP3</a>
+<label hidden id="selectfile">Можно выбрать полный ролик со звуком (18:56) на устройстве. Файл останется на вашем компьютере.<br><input type="file" id="movie" accept="video/*"></label>
 </div>
 <section>
 <article><dt>Условие</dt><dd>Последняя чаша отмыта</dd><dt>Отклик игры</dt><dd>Появляется достижение «Пальмовая баня восстановлена» с +8 изумрудов в лобби и значок Roblox</dd><dt>Результат</dt><dd>В сводке заказа показаны 100%, 07:57 и уровень 2</dd><dt>Граница наблюдения</dt><dd>В начале анимации выдачи видны нули. Нельзя считать их итогом</dd><dt>Видеосвидетельства</dt><a href="https://www.youtube.com/watch?v=alP7wMpYKDY&t=1080s">18:00</a> · <a href="https://www.youtube.com/watch?v=alP7wMpYKDY&t=1106s">18:26</a> · <a href="https://www.youtube.com/watch?v=alP7wMpYKDY&t=1117s">18:37</a></article></section>
@@ -64,14 +64,14 @@ $('#stopper').onclick=reset;window.onpagehide=reset;reset()
 </script>
 <script>
 (()=>{
-const list=[{"a": 1083, "b": 1091, "label": "Последняя чаша", "name": "clip-01.mp4", "stamp": "18:03–18:11", "url": "https://www.youtube.com/watch?v=alP7wMpYKDY&t=1083s"}, {"a": 1103, "b": 1109, "label": "Завершение работ", "name": "clip-02.mp4", "stamp": "18:23–18:29", "url": "https://www.youtube.com/watch?v=alP7wMpYKDY&t=1103s"}, {"a": 1116, "b": 1121, "label": "Итог заказа", "name": "clip-03.mp4", "stamp": "18:36–18:41", "url": "https://www.youtube.com/watch?v=alP7wMpYKDY&t=1116s"}], packed=false, screen=$('#screen'), poster=$('#open'), file=$('#movie'), msg=$('#info'), demo=$('details'), again=$('#again'), stop=$('#halt'), options=[...document.querySelectorAll('#choices button')];
+const list=[{"a": 1083, "b": 1091, "label": "Последняя чаша", "name": "clip-01.mp4", "stamp": "18:03–18:11", "url": "https://www.youtube.com/watch?v=alP7wMpYKDY&t=1083s"}, {"a": 1103, "b": 1109, "label": "Завершение работ", "name": "clip-02.mp4", "stamp": "18:23–18:29", "url": "https://www.youtube.com/watch?v=alP7wMpYKDY&t=1103s"}, {"a": 1116, "b": 1121, "label": "Итог заказа", "name": "clip-03.mp4", "stamp": "18:36–18:41", "url": "https://www.youtube.com/watch?v=alP7wMpYKDY&t=1116s"}], packed=true, screen=$('#screen'), poster=$('#open'), file=$('#movie'), msg=$('#info'), demo=$('details'), again=$('#again'), stop=$('#halt'), options=[...document.querySelectorAll('#choices button')];
 const web=/^https?:$/.test(location.protocol);
 let selected=0,local='',media=null;
 function clear(){
   if(media instanceof HTMLVideoElement){media.pause();media.removeAttribute('src');media.load()}
   screen.replaceChildren();media=null
 }
-function show(index,start){
+function show(index,start){$('#original').pause();
   clear();selected=index;
   if(start){reset();demo.open=false}
   const {a,b,name,url,stamp}=list[index];
@@ -124,6 +124,10 @@ file.onchange=()=>{if(local)URL.revokeObjectURL(local);local=file.files.length?U
 demo.ontoggle=()=>{if(!demo.open)reset();else if(media)show(selected,false)};
 $('#go').addEventListener('click',()=>{if(media instanceof HTMLVideoElement)media.pause()});
 window.addEventListener('pagehide',()=>{if(media instanceof HTMLVideoElement)media.pause()});
+const original=$('#original')
+original.onplay=()=>{reset();demo.open=false;if(media instanceof HTMLVideoElement)media.pause()}
+document.addEventListener('play',e=>{if(e.target!==original)original.pause()},true)
+window.addEventListener('pagehide',()=>original.pause())
 show(0,false)
 })()
 </script></html>

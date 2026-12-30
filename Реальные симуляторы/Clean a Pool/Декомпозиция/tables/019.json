@@ -1,0 +1,68 @@
+[
+ {
+  "status": "observed",
+  "evidence": "E006",
+  "role": "Крышка",
+  "hex": "#A69147",
+  "frame": "F000165000",
+  "x": "505",
+  "y": "340",
+  "radius": "4",
+  "lighting": "двор, дневной свет"
+ },
+ {
+  "status": "observed",
+  "evidence": "E006",
+  "role": "Бак",
+  "hex": "#839AB8",
+  "frame": "F000165000",
+  "x": "456",
+  "y": "474",
+  "radius": "4",
+  "lighting": "двор, дневной свет"
+ },
+ {
+  "status": "observed",
+  "evidence": "E015",
+  "role": "Налёт",
+  "hex": "#284333",
+  "frame": "F000324000",
+  "x": "420",
+  "y": "345",
+  "radius": "4",
+  "lighting": "двор, дневной свет"
+ },
+ {
+  "status": "observed",
+  "evidence": "E015",
+  "role": "Голубой след",
+  "hex": "#1991D0",
+  "frame": "F000324000",
+  "x": "655",
+  "y": "372",
+  "radius": "4",
+  "lighting": "двор, дневной свет"
+ },
+ {
+  "status": "observed",
+  "evidence": "E034",
+  "role": "Вода",
+  "hex": "#419FDC",
+  "frame": "F000578000",
+  "x": "485",
+  "y": "430",
+  "radius": "4",
+  "lighting": "двор, дневной свет"
+ },
+ {
+  "status": "observed",
+  "evidence": "E034",
+  "role": "Снег",
+  "hex": "#CEE5F7",
+  "frame": "F000578000",
+  "x": "404",
+  "y": "607",
+  "radius": "4",
+  "lighting": "двор, дневной свет"
+ }
+]

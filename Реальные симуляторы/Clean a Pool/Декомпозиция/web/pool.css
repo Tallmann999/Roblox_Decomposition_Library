@@ -1,0 +1,29 @@
+.poolGrid{display:grid;grid-template-columns:minmax(265px,30%) 1fr;gap:clamp(18px,3vw,40px);padding:clamp(14px,2vw,28px)}
+.poolRail,.poolDetail,.poolResult{display:flex;flex-direction:column;gap:12px;min-width:0}
+.poolRail{position:sticky;top:15px;align-self:start}
+.poolRail input,.poolRail select{width:100%;min-width:0}
+.poolRows{display:grid;position:relative;max-height:62vh;overflow:auto;gap:5px;align-content:start;padding-right:4px}
+.poolRows button{display:grid;white-space:normal;text-align:left;justify-content:stretch;line-height:1.35;padding:12px 14px;gap:5px;background:#f1f5f1;border:1px solid transparent;color:var(--ink)}
+.poolRows small,.poolRail>small{font:12px/1.35 Consolas,monospace;color:#456865}
+.poolGrid button[aria-pressed=true]{background:#075c54;color:white;border-color:#075c54}
+.poolGrid button[aria-pressed=true] small{color:#c8f385}
+.poolVideo{aspect-ratio:16/9;width:100%;border-radius:12px;background:#102d38;display:block;max-height:62vh;object-fit:contain}
+.poolDetail h2,.poolResult h3,.poolHeading h2{margin:0;line-height:1.13;font-size:clamp(23px,2.1vw,34px);letter-spacing:-.03em}
+.poolDetail .bar button{white-space:normal;text-align:left}
+.poolDetail .meta{grid-template-columns:minmax(90px,22%) 1fr;gap:10px;font-size:15px}
+.poolState,.poolSound{background:#e8f4ef;border-radius:12px;padding:14px 18px}
+.poolState{display:flex;justify-content:space-between;align-items:center;gap:10px;color:#045c52}
+.poolState span{font-size:23px}
+.poolSound{background:#f8f2e4}.poolSound p{margin:6px 0}
+.poolHeading{padding:clamp(18px,2.5vw,36px)}.poolHeading .prose{max-width:90ch;margin:12px 0}.poolHeading .readLabel{margin-bottom:10px}
+.poolResults{display:grid;grid-template-columns:1fr 1fr;gap:18px;padding:0 2.5%}
+.poolResult{border-radius:14px;padding:16px;background:#f1f5f1}
+.poolResult h3{font-size:23px}
+.poolScroll{overflow:auto;margin:22px 2.5% 0}
+.poolMatrix{width:100%;border-collapse:collapse}
+.poolMatrix td,.poolMatrix th{padding:12px;text-align:left;font-variant-numeric:tabular-nums;border-bottom:1px solid var(--line);white-space:normal}
+.poolMatrix tr:first-child th{background:var(--nav);color:white}
+.poolMatrix td:last-child{font-weight:bold;color:#065d50}
+.poolQuick{display:flex;gap:9px;flex-wrap:wrap;margin-top:18px}
+@media(min-width:1000px){.readNav{flex-wrap:wrap}}
+@media(max-width:780px){.poolGrid,.poolResults{grid-template-columns:100%}.poolRail{position:static}.poolRows{max-height:180px}.poolDetail .meta{grid-template-columns:1fr;gap:6px}.poolDetail{scroll-margin:10px}.poolResults{gap:12px}.poolState{font-size:14px}.poolMatrix td,.poolMatrix th{padding:7px;font-size:13px}}

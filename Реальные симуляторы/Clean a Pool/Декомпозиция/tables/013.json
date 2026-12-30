@@ -1,0 +1,191 @@
+[
+ {
+  "status": "observed",
+  "evidence": "E004",
+  "metric": "Обучение",
+  "value": "3",
+  "unit": "предмета",
+  "condition": "старт",
+  "note": "локальная цель"
+ },
+ {
+  "status": "observed",
+  "evidence": "E005",
+  "metric": "Сеть",
+  "value": "25",
+  "unit": "предметов",
+  "condition": "база",
+  "note": "возврат к баку"
+ },
+ {
+  "status": "observed",
+  "evidence": "E006",
+  "metric": "Баланс",
+  "value": "2.7",
+  "unit": "монеты",
+  "condition": "после разгрузки",
+  "note": "до улучшения"
+ },
+ {
+  "status": "derived",
+  "evidence": "E110",
+  "metric": "Партия 1 → 2",
+  "value": "2",
+  "unit": "монеты",
+  "condition": "по разности",
+  "note": "2,7 − 0,7"
+ },
+ {
+  "status": "observed",
+  "evidence": "E008",
+  "metric": "Скорость сети",
+  "value": "1.15",
+  "unit": "×",
+  "condition": "за 3 монеты",
+  "note": "предложение"
+ },
+ {
+  "status": "observed",
+  "evidence": "E009",
+  "metric": "Вместимость",
+  "value": "35",
+  "unit": "предметов",
+  "condition": "за 2,5 монеты",
+  "note": "предложение"
+ },
+ {
+  "status": "observed",
+  "evidence": "E014",
+  "metric": "Мощь губки",
+  "value": "3",
+  "unit": "слоя",
+  "condition": "после покупки",
+  "note": "2 → 3"
+ },
+ {
+  "status": "observed",
+  "evidence": "E016",
+  "metric": "Порог промывки",
+  "value": "100",
+  "unit": "% грязи",
+  "condition": "появился маршрут",
+  "note": "05:15"
+ },
+ {
+  "status": "observed",
+  "evidence": "E019",
+  "metric": "Баланс",
+  "value": "103.3",
+  "unit": "монеты",
+  "condition": "11% мойки",
+  "note": "0/79"
+ },
+ {
+  "status": "observed",
+  "evidence": "E028",
+  "metric": "Мощь пистолета",
+  "value": "4",
+  "unit": "×",
+  "condition": "3/3",
+  "note": "максимум"
+ },
+ {
+  "status": "observed",
+  "evidence": "E031",
+  "metric": "Мойка",
+  "value": "75",
+  "unit": "%",
+  "condition": "10/79",
+  "note": "08:11"
+ },
+ {
+  "status": "derived",
+  "evidence": "E111",
+  "metric": "Доля готовых секций",
+  "value": "12.66",
+  "unit": "%",
+  "condition": "10/79",
+  "note": "не совпадает с мойкой"
+ },
+ {
+  "status": "observed",
+  "evidence": "E033",
+  "metric": "Надбавка",
+  "value": "0.1",
+  "unit": "% к доходу",
+  "condition": "одна плашка",
+  "note": "всего +8,2% в 09:18"
+ },
+ {
+  "status": "observed",
+  "evidence": "E035",
+  "metric": "Быстрое погружение",
+  "value": "45",
+  "unit": "минут",
+  "condition": "не более",
+  "note": "+5 в лобби"
+ },
+ {
+  "status": "observed",
+  "evidence": "E037",
+  "metric": "Второй заказ",
+  "value": "125",
+  "unit": "секций",
+  "condition": "три чаши",
+  "note": "общий счётчик"
+ },
+ {
+  "status": "observed",
+  "evidence": "E059",
+  "metric": "Сеть в бане",
+  "value": "80",
+  "unit": "предметов",
+  "condition": "4/4",
+  "note": "×1,6 и 4 за взмах"
+ },
+ {
+  "status": "observed",
+  "evidence": "E036",
+  "metric": "Двор",
+  "value": "250",
+  "unit": "опыт уровня",
+  "condition": "07:30",
+  "note": "+10 изумрудов"
+ },
+ {
+  "status": "observed",
+  "evidence": "E048",
+  "metric": "Баня",
+  "value": "400",
+  "unit": "опыт уровня",
+  "condition": "07:57",
+  "note": "+20 изумрудов"
+ },
+ {
+  "status": "observed",
+  "evidence": "E058",
+  "metric": "Завершить восстановление",
+  "value": "150",
+  "unit": "опыт пропуска",
+  "condition": "ежедневное",
+  "note": "отдельная шкала"
+ },
+ {
+  "status": "observed",
+  "evidence": "E049",
+  "metric": "Лобби",
+  "value": "35",
+  "unit": "изумрудов",
+  "condition": "после второго итога",
+  "note": "весь баланс"
+ },
+ {
+  "status": "observed",
+  "evidence": "E042",
+  "metric": "Основная чаша",
+  "value": "57.2",
+  "unit": "% мойки",
+  "condition": "уже заливается",
+  "note": "45/125"
+ }
+]

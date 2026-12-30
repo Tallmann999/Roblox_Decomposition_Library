@@ -1,0 +1,212 @@
+[
+ {
+  "status": "observed",
+  "evidence": "E007",
+  "shop": "Tab",
+  "item": "Партия 2 → 3",
+  "price": "4",
+  "currency": "монеты",
+  "extra_cost": "",
+  "condition": "сеть"
+ },
+ {
+  "status": "observed",
+  "evidence": "E008",
+  "shop": "Tab",
+  "item": "Скорость ×1,15",
+  "price": "3",
+  "currency": "монеты",
+  "extra_cost": "",
+  "condition": "сеть"
+ },
+ {
+  "status": "observed",
+  "evidence": "E009",
+  "shop": "Tab",
+  "item": "Вместимость 35",
+  "price": "2.5",
+  "currency": "монеты",
+  "extra_cost": "",
+  "condition": "сеть"
+ },
+ {
+  "status": "observed",
+  "evidence": "E014",
+  "shop": "Tab",
+  "item": "Скорость губки",
+  "price": "4",
+  "currency": "монеты",
+  "extra_cost": "",
+  "condition": "база"
+ },
+ {
+  "status": "observed",
+  "evidence": "E014",
+  "shop": "Tab",
+  "item": "Мощь губки",
+  "price": "6",
+  "currency": "монеты",
+  "extra_cost": "",
+  "condition": "база"
+ },
+ {
+  "status": "observed",
+  "evidence": "E014",
+  "shop": "Tab",
+  "item": "Работа 20 → 25",
+  "price": "5",
+  "currency": "монеты",
+  "extra_cost": "",
+  "condition": "губка"
+ },
+ {
+  "status": "observed",
+  "evidence": "E022",
+  "shop": "Tab",
+  "item": "Щётка",
+  "price": "100",
+  "currency": "монеты",
+  "extra_cost": "",
+  "condition": "подтверждение"
+ },
+ {
+  "status": "observed",
+  "evidence": "E025",
+  "shop": "Tab",
+  "item": "Водный пистолет",
+  "price": "250",
+  "currency": "монеты",
+  "extra_cost": "",
+  "condition": "двор"
+ },
+ {
+  "status": "observed",
+  "evidence": "E040",
+  "shop": "Tab",
+  "item": "Водный пистолет",
+  "price": "350",
+  "currency": "монеты",
+  "extra_cost": "",
+  "condition": "баня"
+ },
+ {
+  "status": "observed",
+  "evidence": "E041",
+  "shop": "Tab",
+  "item": "Скорость ×1,12",
+  "price": "12",
+  "currency": "монеты",
+  "extra_cost": "",
+  "condition": "баня"
+ },
+ {
+  "status": "observed",
+  "evidence": "E041",
+  "shop": "Tab",
+  "item": "Мощь ×1,5",
+  "price": "8",
+  "currency": "монеты",
+  "extra_cost": "",
+  "condition": "баня"
+ },
+ {
+  "status": "observed",
+  "evidence": "E041",
+  "shop": "Tab",
+  "item": "Вода 25 → 35",
+  "price": "12",
+  "currency": "монеты",
+  "extra_cost": "",
+  "condition": "баня"
+ },
+ {
+  "status": "observed",
+  "evidence": "E028",
+  "shop": "Tab",
+  "item": "Скорость ×1,6",
+  "price": "100",
+  "currency": "монеты",
+  "extra_cost": "",
+  "condition": "пистолет 3/4"
+ },
+ {
+  "status": "observed",
+  "evidence": "E029",
+  "shop": "Tab",
+  "item": "Вода 45 → 60",
+  "price": "45",
+  "currency": "монеты",
+  "extra_cost": "",
+  "condition": "пистолет 2/4"
+ },
+ {
+  "status": "observed",
+  "evidence": "E029",
+  "shop": "Tab",
+  "item": "Гидроциклон",
+  "price": "1800",
+  "currency": "монеты",
+  "extra_cost": "",
+  "condition": "витрина"
+ },
+ {
+  "status": "observed",
+  "evidence": "E007",
+  "shop": "Витрина",
+  "item": "Вихревой пылесос",
+  "price": "49",
+  "currency": "Robux",
+  "extra_cost": "",
+  "condition": "непрерывный сбор"
+ },
+ {
+  "status": "observed",
+  "evidence": "E007",
+  "shop": "Витрина",
+  "item": "Магнит для бассейна",
+  "price": "179",
+  "currency": "Robux",
+  "extra_cost": "",
+  "condition": "10 предметов за импульс"
+ },
+ {
+  "status": "observed",
+  "evidence": "E025",
+  "shop": "Витрина",
+  "item": "Водный пистолет",
+  "price": "49",
+  "currency": "Robux",
+  "extra_cost": "",
+  "condition": "альтернатива монетам"
+ },
+ {
+  "status": "observed",
+  "evidence": "E028",
+  "shop": "Витрина",
+  "item": "Золотой водный пистолет",
+  "price": "149",
+  "currency": "Robux",
+  "extra_cost": "",
+  "condition": "витрина"
+ },
+ {
+  "status": "observed",
+  "evidence": "E028",
+  "shop": "Витрина",
+  "item": "Водный мини-пистолет",
+  "price": "199",
+  "currency": "Robux",
+  "extra_cost": "",
+  "condition": "витрина"
+ },
+ {
+  "status": "observed",
+  "evidence": "E051",
+  "shop": "Витрина",
+  "item": "Стартовый набор",
+  "price": "9",
+  "currency": "Robux",
+  "extra_cost": "",
+  "condition": "таймер в лобби"
+ }
+]

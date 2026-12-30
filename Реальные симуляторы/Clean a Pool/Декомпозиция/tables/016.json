@@ -1,0 +1,65 @@
+[
+ {
+  "status": "observed",
+  "evidence": "E003",
+  "location": "Фургон",
+  "connects_to": "Двор",
+  "landmark": "рампа",
+  "access": "стрелки",
+  "object_role": "обучение"
+ },
+ {
+  "status": "observed",
+  "evidence": "E006",
+  "location": "Чаша",
+  "connects_to": "Бак",
+  "landmark": "жёлтая крышка",
+  "access": "E",
+  "object_role": "разгрузка"
+ },
+ {
+  "status": "observed",
+  "evidence": "E012",
+  "location": "Двор",
+  "connects_to": "Клапан",
+  "landmark": "капля",
+  "access": "E",
+  "object_role": "слив"
+ },
+ {
+  "status": "observed",
+  "evidence": "E018",
+  "location": "Витрины",
+  "connects_to": "Дно",
+  "landmark": "ведро",
+  "access": "F",
+  "object_role": "перенос"
+ },
+ {
+  "status": "observed",
+  "evidence": "E034",
+  "location": "Чаша",
+  "connects_to": "Строение",
+  "landmark": "труба",
+  "access": "E",
+  "object_role": "заливка"
+ },
+ {
+  "status": "observed",
+  "evidence": "E042",
+  "location": "Основная",
+  "connects_to": "Малая",
+  "landmark": "ступени",
+  "access": "пешком",
+  "object_role": "следующая чаша"
+ },
+ {
+  "status": "observed",
+  "evidence": "E043",
+  "location": "Малая",
+  "connects_to": "Дальняя",
+  "landmark": "пальмы",
+  "access": "проход",
+  "object_role": "финал"
+ }
+]

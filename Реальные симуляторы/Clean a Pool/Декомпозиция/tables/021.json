@@ -1,0 +1,92 @@
+[
+ {
+  "status": "observed",
+  "evidence": "E004",
+  "element": "Обучение",
+  "screen": "Заказ",
+  "location": "верх",
+  "state": "0/3",
+  "feedback": "подсветка",
+  "friction": "крупный текст"
+ },
+ {
+  "status": "observed",
+  "evidence": "E005",
+  "element": "Ресурс",
+  "screen": "Заказ",
+  "location": "слева внизу",
+  "state": "25/25",
+  "feedback": "красный",
+  "friction": "смена единиц"
+ },
+ {
+  "status": "observed",
+  "evidence": "E007",
+  "element": "Tab",
+  "screen": "Заказ",
+  "location": "слева",
+  "state": "покупка",
+  "feedback": "уровни",
+  "friction": "путают ветки"
+ },
+ {
+  "status": "observed",
+  "evidence": "E021",
+  "element": "Магазин",
+  "screen": "Заказ",
+  "location": "слева",
+  "state": "B",
+  "feedback": "E у полки",
+  "friction": "рядом с Tab"
+ },
+ {
+  "status": "observed",
+  "evidence": "E025",
+  "element": "Диалог",
+  "screen": "Заказ",
+  "location": "центр",
+  "state": "две валюты",
+  "feedback": "отмена и проба",
+  "friction": "срок пробы неизвестен"
+ },
+ {
+  "status": "observed",
+  "evidence": "E030",
+  "element": "Ведро",
+  "screen": "Заказ",
+  "location": "центр",
+  "state": "E или F",
+  "feedback": "капля",
+  "friction": "две команды"
+ },
+ {
+  "status": "observed",
+  "evidence": "E031",
+  "element": "Шкалы",
+  "screen": "Заказ",
+  "location": "справа",
+  "state": "10/79",
+  "feedback": "75%",
+  "friction": "разные измерения"
+ },
+ {
+  "status": "observed",
+  "evidence": "E032",
+  "element": "Сканирование",
+  "screen": "Заказ",
+  "location": "справа",
+  "state": "H",
+  "feedback": "кнопка",
+  "friction": "активация не проверена"
+ },
+ {
+  "status": "observed",
+  "evidence": "E035",
+  "element": "Таймер",
+  "screen": "Заказ",
+  "location": "справа внизу",
+  "state": "07:29",
+  "feedback": "идёт время",
+  "friction": "монтаж"
+ }
+]

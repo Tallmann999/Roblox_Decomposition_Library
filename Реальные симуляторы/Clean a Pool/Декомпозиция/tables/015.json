@@ -1,0 +1,58 @@
+[
+ {
+  "status": "observed",
+  "evidence": "E004",
+  "item": "Сеть",
+  "acquisition": "слот 1",
+  "effect": "сбор",
+  "limits": "25 на старте"
+ },
+ {
+  "status": "observed",
+  "evidence": "E015",
+  "item": "Губка",
+  "acquisition": "слот 2",
+  "effect": "контакт",
+  "limits": "грязь"
+ },
+ {
+  "status": "observed",
+  "evidence": "E018",
+  "item": "Ведро",
+  "acquisition": "F",
+  "effect": "обслуживание",
+  "limits": "нужна близость"
+ },
+ {
+  "status": "observed",
+  "evidence": "E022",
+  "item": "Щётка",
+  "acquisition": "100 монет",
+  "effect": "широкая головка",
+  "limits": "грязь"
+ },
+ {
+  "status": "observed",
+  "evidence": "E025",
+  "item": "Пистолет",
+  "acquisition": "диалог покупки",
+  "effect": "струя",
+  "limits": "запас воды"
+ },
+ {
+  "status": "observed",
+  "evidence": "E027",
+  "item": "Веер",
+  "acquisition": "улучшения",
+  "effect": "широкая струя",
+  "limits": "можно снять"
+ },
+ {
+  "status": "observed",
+  "evidence": "E035",
+  "item": "Изумруды",
+  "acquisition": "забрать в лобби",
+  "effect": "награда",
+  "limits": "расход неизвестен"
+ }
+]

@@ -1,0 +1,62 @@
+[
+ {
+  "status": "observed",
+  "evidence": "E001",
+  "event": "Вечеринка",
+  "category": "мир",
+  "observed_trigger": "вступление",
+  "effect": "загрязнение",
+  "reward": "",
+  "limits": "сценка"
+ },
+ {
+  "status": "observed",
+  "evidence": "E016",
+  "event": "Губка заполнена",
+  "category": "личное",
+  "observed_trigger": "100%",
+  "effect": "маршрут",
+  "reward": "",
+  "limits": "промывка"
+ },
+ {
+  "status": "observed",
+  "evidence": "E024",
+  "event": "Задача",
+  "category": "личное",
+  "observed_trigger": "100 единиц",
+  "effect": "уведомление",
+  "reward": "опыт пропуска",
+  "limits": "плашка"
+ },
+ {
+  "status": "observed",
+  "evidence": "E033",
+  "event": "Раздел",
+  "category": "личное",
+  "observed_trigger": "завершение",
+  "effect": "бонус",
+  "reward": "+0,1%",
+  "limits": "формула неизвестна"
+ },
+ {
+  "status": "observed",
+  "evidence": "E035",
+  "event": "Достижение",
+  "category": "личное",
+  "observed_trigger": "до 45 минут",
+  "effect": "уведомление",
+  "reward": "+5 изумрудов",
+  "limits": "в лобби"
+ },
+ {
+  "status": "observed",
+  "evidence": "E015",
+  "event": "Помощь",
+  "category": "другой игрок",
+  "observed_trigger": "контакт губки со стенкой",
+  "effect": "голубое пятно",
+  "reward": "",
+  "limits": "раздел награды неизвестен"
+ }
+]

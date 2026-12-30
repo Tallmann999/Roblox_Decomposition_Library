@@ -1,0 +1,8 @@
+﻿status,evidence,location,connects_to,landmark,access,object_role
+observed,E003,Фургон,Двор,рампа,стрелки,обучение
+observed,E006,Чаша,Бак,жёлтая крышка,E,разгрузка
+observed,E012,Двор,Клапан,капля,E,слив
+observed,E018,Витрины,Дно,ведро,F,перенос
+observed,E034,Чаша,Строение,труба,E,заливка
+observed,E042,Основная,Малая,ступени,пешком,следующая чаша
+observed,E043,Малая,Дальняя,пальмы,проход,финал

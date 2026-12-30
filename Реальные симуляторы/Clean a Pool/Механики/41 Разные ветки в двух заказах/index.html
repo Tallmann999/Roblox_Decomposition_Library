@@ -22,8 +22,8 @@ details{margin:14px 0}summary{cursor:pointer;font-weight:bold}details article{ba
 <div class="bar" id="choices"><button type="button" aria-pressed="true">Первый заказ<span>08:01–08:06</span></button><button type="button" aria-pressed="false">Второй заказ<span>14:27–14:32</span></button><button type="button" aria-pressed="false">Ступени улучшений<span>14:39–14:45</span></button></div>
 <div class="bar"><a id="source" target="_blank" rel="noopener">Открыть на YouTube ↗</a><button type="button" id="again">↻ Повторить</button><button type="button" id="halt">Стоп</button></div>
 <p id="info" role="status"></p>
-<p>Общий звук записи. Реплики автора и звуки игры слышны вместе. Визуальный отклик показан в самой игре.</p>
-<label id="selectfile">Можно выбрать полный ролик со звуком (18:56) на устройстве. Файл останется на вашем компьютере.<br><input type="file" id="movie" accept="video/*"></label>
+<p><strong>Общий звук записи · 14:27–14:32</strong>　Неясно</p><p>Слышен одиночный тон подтверждения. Он совпадает с покупкой, но не указывает на число ступеней или цену следующего улучшения.</p><audio id="original" controls preload="metadata" aria-label="Общий звук записи" style="width:100%;margin:6px 0" src="original.mp3"></audio><a href="original.mp3" download>↓ Скачать MP3</a>
+<label hidden id="selectfile">Можно выбрать полный ролик со звуком (18:56) на устройстве. Файл останется на вашем компьютере.<br><input type="file" id="movie" accept="video/*"></label>
 </div>
 <section>
 <article><dt>Условие</dt><dd>Пистолет получен заново</dd><dt>Отклик игры</dt><dd>У двора потолки 4/3/4, у бань 5/6/7. Первые цены в банях 12/8/12</dd><dt>Результат</dt><dd>Новый сеанс начинается с базовых параметров ×1, ×1 и 25 воды</dd><dt>Граница наблюдения</dt><dd>Показаны варианты интерфейса. Зависимость от размера карты или уровня игрока требует третьего заказа</dd><dt>Видеосвидетельства</dt><a href="https://www.youtube.com/watch?v=alP7wMpYKDY&t=483s">08:03</a> · <a href="https://www.youtube.com/watch?v=alP7wMpYKDY&t=869s">14:29</a> · <a href="https://www.youtube.com/watch?v=alP7wMpYKDY&t=882s">14:42</a></article></section>
@@ -64,14 +64,14 @@ $('#stopper').onclick=reset;window.onpagehide=reset;reset()
 </script>
 <script>
 (()=>{
-const list=[{"a": 481, "b": 486, "label": "Первый заказ", "name": "clip-01.mp4", "stamp": "08:01–08:06", "url": "https://www.youtube.com/watch?v=alP7wMpYKDY&t=481s"}, {"a": 867, "b": 872, "label": "Второй заказ", "name": "clip-02.mp4", "stamp": "14:27–14:32", "url": "https://www.youtube.com/watch?v=alP7wMpYKDY&t=867s"}, {"a": 879, "b": 885, "label": "Ступени улучшений", "name": "clip-03.mp4", "stamp": "14:39–14:45", "url": "https://www.youtube.com/watch?v=alP7wMpYKDY&t=879s"}], packed=false, screen=$('#screen'), poster=$('#open'), file=$('#movie'), msg=$('#info'), demo=$('details'), again=$('#again'), stop=$('#halt'), options=[...document.querySelectorAll('#choices button')];
+const list=[{"a": 481, "b": 486, "label": "Первый заказ", "name": "clip-01.mp4", "stamp": "08:01–08:06", "url": "https://www.youtube.com/watch?v=alP7wMpYKDY&t=481s"}, {"a": 867, "b": 872, "label": "Второй заказ", "name": "clip-02.mp4", "stamp": "14:27–14:32", "url": "https://www.youtube.com/watch?v=alP7wMpYKDY&t=867s"}, {"a": 879, "b": 885, "label": "Ступени улучшений", "name": "clip-03.mp4", "stamp": "14:39–14:45", "url": "https://www.youtube.com/watch?v=alP7wMpYKDY&t=879s"}], packed=true, screen=$('#screen'), poster=$('#open'), file=$('#movie'), msg=$('#info'), demo=$('details'), again=$('#again'), stop=$('#halt'), options=[...document.querySelectorAll('#choices button')];
 const web=/^https?:$/.test(location.protocol);
 let selected=0,local='',media=null;
 function clear(){
   if(media instanceof HTMLVideoElement){media.pause();media.removeAttribute('src');media.load()}
   screen.replaceChildren();media=null
 }
-function show(index,start){
+function show(index,start){$('#original').pause();
   clear();selected=index;
   if(start){reset();demo.open=false}
   const {a,b,name,url,stamp}=list[index];
@@ -124,6 +124,10 @@ file.onchange=()=>{if(local)URL.revokeObjectURL(local);local=file.files.length?U
 demo.ontoggle=()=>{if(!demo.open)reset();else if(media)show(selected,false)};
 $('#go').addEventListener('click',()=>{if(media instanceof HTMLVideoElement)media.pause()});
 window.addEventListener('pagehide',()=>{if(media instanceof HTMLVideoElement)media.pause()});
+const original=$('#original')
+original.onplay=()=>{reset();demo.open=false;if(media instanceof HTMLVideoElement)media.pause()}
+document.addEventListener('play',e=>{if(e.target!==original)original.pause()},true)
+window.addEventListener('pagehide',()=>original.pause())
 show(0,false)
 })()
 </script></html>

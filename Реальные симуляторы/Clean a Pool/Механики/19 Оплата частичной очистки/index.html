@@ -22,8 +22,8 @@ details{margin:14px 0}summary{cursor:pointer;font-weight:bold}details article{ba
 <div class="bar" id="choices"><button type="button" aria-pressed="true">Первая выплата<span>05:09–05:14</span></button><button type="button" aria-pressed="false">Следующее начисление<span>06:39–06:45</span></button></div>
 <div class="bar"><a id="source" target="_blank" rel="noopener">Открыть на YouTube ↗</a><button type="button" id="again">↻ Повторить</button><button type="button" id="halt">Стоп</button></div>
 <p id="info" role="status"></p>
-<p>Общий звук записи. Реплики автора и звуки игры слышны вместе. Визуальный отклик показан в самой игре.</p>
-<label id="selectfile">Можно выбрать полный ролик со звуком (18:56) на устройстве. Файл останется на вашем компьютере.<br><input type="file" id="movie" accept="video/*"></label>
+<p><strong>Общий звук записи · 05:09–05:14</strong>　Различимо</p><p>При чистке слышна короткая россыпь высоких металлических звуков. Похожий звон повторяется на щётке около 07:10 и при работе струёй около 08:19.</p><audio id="original" controls preload="metadata" aria-label="Общий звук записи" style="width:100%;margin:6px 0" src="original.mp3"></audio><a href="original.mp3" download>↓ Скачать MP3</a>
+<label hidden id="selectfile">Можно выбрать полный ролик со звуком (18:56) на устройстве. Файл останется на вашем компьютере.<br><input type="file" id="movie" accept="video/*"></label>
 </div>
 <section>
 <article><dt>Условие</dt><dd>До завершения секции ещё далеко</dd><dt>Отклик игры</dt><dd>У прицела видны +1 и позднее +3,5, монеты летят к балансу</dd><dt>Результат</dt><dd>При 0/79 и 11% накоплено 103,3 монеты</dd><dt>Граница наблюдения</dt><dd>Всплывающее число может объединять несколько тиков</dd><dt>Видеосвидетельства</dt><a href="https://www.youtube.com/watch?v=alP7wMpYKDY&t=312s">05:12</a> · <a href="https://www.youtube.com/watch?v=alP7wMpYKDY&t=359s">05:59</a> · <a href="https://www.youtube.com/watch?v=alP7wMpYKDY&t=403s">06:43</a></article></section>
@@ -64,14 +64,14 @@ $('#stopper').onclick=reset;window.onpagehide=reset;reset()
 </script>
 <script>
 (()=>{
-const list=[{"a": 309, "b": 314, "label": "Первая выплата", "name": "clip-01.mp4", "stamp": "05:09–05:14", "url": "https://www.youtube.com/watch?v=alP7wMpYKDY&t=309s"}, {"a": 399, "b": 405, "label": "Следующее начисление", "name": "clip-02.mp4", "stamp": "06:39–06:45", "url": "https://www.youtube.com/watch?v=alP7wMpYKDY&t=399s"}], packed=false, screen=$('#screen'), poster=$('#open'), file=$('#movie'), msg=$('#info'), demo=$('details'), again=$('#again'), stop=$('#halt'), options=[...document.querySelectorAll('#choices button')];
+const list=[{"a": 309, "b": 314, "label": "Первая выплата", "name": "clip-01.mp4", "stamp": "05:09–05:14", "url": "https://www.youtube.com/watch?v=alP7wMpYKDY&t=309s"}, {"a": 399, "b": 405, "label": "Следующее начисление", "name": "clip-02.mp4", "stamp": "06:39–06:45", "url": "https://www.youtube.com/watch?v=alP7wMpYKDY&t=399s"}], packed=true, screen=$('#screen'), poster=$('#open'), file=$('#movie'), msg=$('#info'), demo=$('details'), again=$('#again'), stop=$('#halt'), options=[...document.querySelectorAll('#choices button')];
 const web=/^https?:$/.test(location.protocol);
 let selected=0,local='',media=null;
 function clear(){
   if(media instanceof HTMLVideoElement){media.pause();media.removeAttribute('src');media.load()}
   screen.replaceChildren();media=null
 }
-function show(index,start){
+function show(index,start){$('#original').pause();
   clear();selected=index;
   if(start){reset();demo.open=false}
   const {a,b,name,url,stamp}=list[index];
@@ -124,6 +124,10 @@ file.onchange=()=>{if(local)URL.revokeObjectURL(local);local=file.files.length?U
 demo.ontoggle=()=>{if(!demo.open)reset();else if(media)show(selected,false)};
 $('#go').addEventListener('click',()=>{if(media instanceof HTMLVideoElement)media.pause()});
 window.addEventListener('pagehide',()=>{if(media instanceof HTMLVideoElement)media.pause()});
+const original=$('#original')
+original.onplay=()=>{reset();demo.open=false;if(media instanceof HTMLVideoElement)media.pause()}
+document.addEventListener('play',e=>{if(e.target!==original)original.pause()},true)
+window.addEventListener('pagehide',()=>original.pause())
 show(0,false)
 })()
 </script></html>

@@ -1,0 +1,72 @@
+[
+ {
+  "status": "observed",
+  "evidence": "E007",
+  "offer": "Вихревой пылесос",
+  "price": "49",
+  "currency": "Robux",
+  "benefit": "непрерывный сбор",
+  "duration": "не установлено",
+  "note": "Предложение. Списание Robux не показано"
+ },
+ {
+  "status": "observed",
+  "evidence": "E007",
+  "offer": "Магнит для бассейна",
+  "price": "179",
+  "currency": "Robux",
+  "benefit": "10 предметов за импульс",
+  "duration": "не установлено",
+  "note": "Предложение. Списание Robux не показано"
+ },
+ {
+  "status": "observed",
+  "evidence": "E025",
+  "offer": "Водный пистолет",
+  "price": "49",
+  "currency": "Robux",
+  "benefit": "альтернатива монетам",
+  "duration": "сеанс",
+  "note": "Предложение. Списание Robux не показано"
+ },
+ {
+  "status": "observed",
+  "evidence": "E028",
+  "offer": "Золотой водный пистолет",
+  "price": "149",
+  "currency": "Robux",
+  "benefit": "витрина",
+  "duration": "не установлено",
+  "note": "Предложение. Списание Robux не показано"
+ },
+ {
+  "status": "observed",
+  "evidence": "E028",
+  "offer": "Водный мини-пистолет",
+  "price": "199",
+  "currency": "Robux",
+  "benefit": "витрина",
+  "duration": "не установлено",
+  "note": "Предложение. Списание Robux не показано"
+ },
+ {
+  "status": "observed",
+  "evidence": "E051",
+  "offer": "Стартовый набор",
+  "price": "9",
+  "currency": "Robux",
+  "benefit": "таймер в лобби",
+  "duration": "не установлено",
+  "note": "Предложение. Списание Robux не показано"
+ },
+ {
+  "status": "unknown",
+  "evidence": "",
+  "offer": "Реальная выручка",
+  "price": "",
+  "currency": "",
+  "benefit": "",
+  "duration": "",
+  "note": "Нужны платёжные данные"
+ }
+]
