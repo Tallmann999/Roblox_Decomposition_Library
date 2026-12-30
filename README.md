@@ -1,5 +1,7 @@
 # Roblox Decomposition
 
+**[Оценки 16 декомпозиций до и после доработки](Ratings/)** · [HTML](Ratings/comparison.html) · [CSV](Ratings/ratings.csv)
+
 **[Повторная проверка 16 игр · 46 сравнений по кадрам и список исходников](Повторная-проверка.md)**
 
 **[17 интерактивных разборов по образцу My Ambulance](Переход-на-новый-формат.md)** · [Методика Game Decomposition Studio](https://github.com/Tallmann999/Game-Design-Analyzer-Decomposition-/blob/main/docs/DESIGN.md)
