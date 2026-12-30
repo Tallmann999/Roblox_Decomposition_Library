@@ -1,0 +1,28 @@
+.pasture{margin:0 0 24px;overflow:hidden;border-radius:19px;background:#103b39;color:white;scroll-margin:12px;box-shadow:0 5px 18px #1231350b}
+.pasture small,.pasture h2,.pasture h3,.pasture p,.pasture figure{margin:0}
+.pasture small{display:block;font-size:11px;font-weight:750;letter-spacing:1.3px;color:#bce790}
+.pasture h2{font-size:clamp(23px,2.3vw,35px);line-height:1.12;letter-spacing:-.65px;margin:6px 0}
+.pasture h3{font-size:clamp(19px,1.65vw,26px);line-height:1.23;letter-spacing:-.3px}
+.pasture a{color:inherit;text-decoration:none}.pasture a:hover{text-decoration:underline}
+.pasture button,.choices a{cursor:pointer;line-height:1.25;text-align:left;font:600 14px/1.22 "Segoe UI",sans-serif;white-space:normal;padding:11px 14px;border-radius:9px;background:#ffffff0b;color:#fff;border:1px solid #ffffff47;max-width:100%}
+.pasture button:hover,.choices a:hover{background:#275955;color:white}.pasture :focus-visible{outline:3px solid #e89729;outline-offset:2px}
+.pasture button[aria-pressed=true],.choices a:first-child,.pasture .go{background:#cdf197;color:#15352e;border-color:transparent}
+.trail,.picks,.track,.scene,.scene figcaption,.act,.return,.meadow,.choices{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.trail,.scene figcaption,.return,.meadow{justify-content:space-between}
+.trail{padding:18px 24px 12px;font-size:13px}.picks{padding:0 24px 22px}
+.farm{background:#fff;color:#173531;padding:23px;border:1px solid #d5e4dc;border-radius:0 0 19px 19px}
+.farm small{color:#126552}.turn p,.inspect p{color:#415c59;font-size:16px;max-width:88ch}
+.track{margin:19px 0;gap:5px}.track button{background:#edf3ef;color:#31534d;border-color:#e2ece6;flex:auto;text-align:center}.track button[aria-pressed=true]{background:#046357;color:white}
+.scene{display:grid;gap:clamp(16px,2vw,36px);grid-template-columns:minmax(0,1.27fr) minmax(0,1fr)}
+.scene figure{min-width:0}.scene img{width:100%;height:auto;aspect-ratio:16/9;display:block;border-radius:12px;background:#173832;object-fit:contain}
+.scene figcaption{padding-top:8px;color:#09695c;font-size:13px;font-weight:600}
+.inspect{display:grid;gap:13px;align-content:center}.inspect .test{font-size:14px;color:#066b5c;text-decoration:underline}
+.act{margin-top:4px}.act .back{background:#edf3ef;color:#103b39}.act .go{flex:auto;text-align:center;background:#123e3c;color:white}.act .go:hover,.return button:hover{background:#096b5c;color:white}
+.return{background:#f4eedc;border-radius:12px;margin:21px 0 12px;padding:18px;gap:16px}.return div{flex:1 1 420px}.return button{background:#fff;border-color:#cfdfd6;color:#124d46}.return small{color:#7e5a24;margin-bottom:5px}
+.farm details{font-size:14px;color:#526964;border:0;padding:4px;background:none}.farm summary{cursor:pointer;font-weight:600}
+.meadow{background:linear-gradient(110deg,#103b39,#185847);padding:clamp(20px,3vw,40px);gap:22px}.meadow>div:first-child{flex:2 1 480px}.meadow p{color:#e3f3e7;max-width:69ch}.meadow .choices{flex:1 1 305px}
+@media(max-width:800px){.scene{grid-template-columns:minmax(0,1fr)}.trail{padding:15px 14px 10px}.picks{padding:0 14px 14px;gap:5px}.pasture button{padding:10px;font-size:13px}.farm{padding:15px}.inspect{gap:9px}.return{padding:14px}.turn p,.inspect p{font-size:15px}.picks button{flex:1 0 auto;text-align:center}.track{margin:12px 0}.scene figcaption{font-size:12px}}
+body[data-chapter=core] .readNav,body[data-chapter=meta] .readNav{position:relative;top:auto}
+.pasture .fork{display:flex;gap:7px;flex-wrap:wrap}
+.pasture .fork a{padding:7px 10px;border-radius:8px;font-size:14px;color:#075b50;background:#edf5e4;font-weight:600}
+@media print{.pasture{background:white;color:#123}.picks,.act,.trail,.track,.return button,.choices{display:none}.meadow p{color:#132}.farm{border:0;padding:4px}}

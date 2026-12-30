@@ -1,6 +1,6 @@
 # Ranch Simulator · Декомпозиция
 
-[Концепт](index.html) · [Баланс](balance.html) · [Графика и UI](assets.html) · [Звуки](audio.html) · [Механики](../Механики/README.md)
+[11 циклов](index.html#core) · [Joe Speen](video/joe.md) · [Концепт](index.html) · [Баланс](balance.html) · [Графика и UI](assets.html) · [Звуки](audio.html) · [Механики](../Механики/README.md)
 
 Для чтения на GitHub откройте [отчёт](video/report.md), [поминутный обзор](video/coverage.csv) или [второе прохождение](video/second.md).
 
@@ -36,5 +36,9 @@ Ranch Simulator превращает запущенную усадьбу в ра
 - [Хронология по минутам](tables/020.csv) · 81
 - [Звук в контексте](tables/021.csv) · 145
 - [Области интерфейса](tables/022.csv) · 90
-- [Концепт по главам](tables/023.csv) · 40
+- [Концепт по главам](tables/023.csv) · 50
 - [Реестр свидетельств](tables/024.csv) · 353
+- [Joe Speen · действия и результат](tables/025.csv) · 29
+- [Joe Speen · проверка цифр](tables/026.csv) · 20
+- [Циклы · условия переходов](tables/027.csv) · 61
+- [Что подтверждено и как проверить остальное](tables/028.csv) · 10

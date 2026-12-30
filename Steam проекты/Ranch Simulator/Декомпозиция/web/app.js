@@ -80,11 +80,14 @@ function picture(f){
   return wrap
 }
 function frameLink(v){
+  if(/^https:\/\/www\.youtube\.com\/watch\?/.test(str(v)))return anchor('Видео ↗',v)
+  if(/^[CD]\d{3,4}$/.test(str(v)))return anchor(v,'video/joe/'+v[0]+v.slice(1).padStart(5,'0')+'.jpg')
+
   return /^F\d{9,}$/.test(str(v))?anchor(v,'index.html#'+v):str(v)
 }
 document.title=d.title+' · '+document.title
 document.querySelector('h1').textContent=d.title
-document.querySelector('#source').textContent=d.sources.map(s=>s.kind).join('  /  ')+'   ·   '+document.querySelector('nav [aria-current]').lastChild.textContent
+document.querySelector('#source').textContent='STEAM　 /　 4 ЗАПИСИ　 /　 441 КАДР'+'   ·   '+document.querySelector('nav [aria-current]').lastChild.textContent
 if(page==='index')overview()
 else if(page==='balance')balance()
 else catalog(page==='audio')
@@ -92,7 +95,7 @@ else catalog(page==='audio')
 function overview(){
   actions.append(dl('↓ Данные JSON','data/story.json'),btn('Печать / PDF',()=>print()))
   const stats=div('stats')
-  ;['Кадры','Таблицы','Визуальные объекты','Звук'].forEach((name,i)=>{
+  ;['Шкала А','Таблицы','Визуальные объекты','Звук'].forEach((name,i)=>{
     const a=i===0&&!d.frames.length&&!d.screens.length?div('stat panel',name):
       anchor(name,['#timeline','balance.html','assets.html','audio.html'][i],'stat panel')
     a.append(el('strong','',fmt(d.counts[i])));stats.append(a)
@@ -268,6 +271,7 @@ function catalog(audio){
     }else right.append(sub('Для этого формата доступно скачивание. Интерактивный просмотр поддерживает автономные GLB и геометрию OBJ.'))
     if(/^F\d+$/.test(a.source))right.append(anchor('Открыть в хронологии →','index.html#'+a.source))
     const marked=/^([FB])(\d+)/.exec(a.source||'')
+    if(a.watch)right.append(anchor('К моменту на YouTube ↗',a.watch,'btn'))
     if(marked)right.append(anchor('К моменту на YouTube ↗','https://www.youtube.com/watch?v='+(marked[1]==='B'?'IucmJeE1rJg':'WdIPCxkMsZY')+'&t='+Math.floor(+marked[2]/(marked[1]==='B'?1:1000))+'s','btn'))
     right.append(meta({'Источник':a.source,'ID источника':a.uid,'Размер файла':a.bytes?fmt(a.bytes)+' байт':'','Пиксели':a.width&&a.height?a.width+' × '+a.height:'','Вершины':a.vertices,'Треугольники':a.triangles,...a.properties}))
   }

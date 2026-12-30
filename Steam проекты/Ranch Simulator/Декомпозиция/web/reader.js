@@ -68,7 +68,7 @@ function openReader(){
         part.append(p)
         const source=bar(sub(block.source))
         if(block.frame)source.append(frameLink(block.frame))
-        if(block.url)source.append(anchor('YouTube ↗',block.url,'btn'),anchor('Кадр Б ↗',block.file,'btn'))
+        if(block.url)source.append(anchor('YouTube ↗',block.url,'btn'),anchor('Кадр '+(block.author||'Б')+' ↗',block.file,'btn'))
         part.append(source)
       }
       if(!c.blocks.length){
@@ -89,6 +89,7 @@ function openReader(){
     else body.classList.add('plain')
     body.append(story)
     doc.replaceChildren(cover,body)
+    window.mountRanch(doc,id,location.hash.slice(1))
   }
 
   function showTopic(t){
@@ -103,6 +104,7 @@ function openReader(){
       const pics=div('bar topicPics')
       for(const [name,v] of Object.entries(row)){
         if(str(v)==='')continue
+        if(typeof v==='string'&&v.startsWith('https://www.youtube.com/watch?')){fields.append(anchor('Видео ↗',v,'btn'));continue}
         const frame=frames.get(v),pic=typeof v==='string'&&Object.hasOwn(t.images,v)?t.images[v]:null
         if(frame||pic){
           const href=frame?'#'+v:pic.asset?'assets.html#'+pic.asset:pic.file
@@ -121,8 +123,9 @@ function openReader(){
     const raw=location.hash.slice(1)
     const part=/^(concept|core|meta)-[0-9]+$/.exec(raw)
     const frame=frames.has(raw)
-    const key=frame?'timeline':part?part[1]:pages.has(raw)?raw:'concept'
-    const changing=key!==active
+    const jump=/^(core|meta)\//.test(raw)
+    const key=jump?raw.split('/')[0]:frame?'timeline':part?part[1]:pages.has(raw)?raw:'concept'
+    const changing=key!==active||jump
     if(changing){
       active=key
       document.title=d.title+' · '+pages.get(key).title

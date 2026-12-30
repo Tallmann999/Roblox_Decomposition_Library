@@ -156,9 +156,9 @@
  {
   "title": "Концепт по главам",
   "source": "Ranch Simulator · разбор записи",
-  "count": 40,
   "file": "tables/023.csv",
-  "json": "tables/023.json"
+  "json": "tables/023.json",
+  "count": 50
  },
  {
   "title": "Реестр свидетельств",
@@ -166,5 +166,33 @@
   "count": 353,
   "file": "tables/024.csv",
   "json": "tables/024.json"
+ },
+ {
+  "title": "Joe Speen · действия и результат",
+  "source": "Ranch Simulator · анализ четырёх записей",
+  "file": "tables/025.csv",
+  "json": "tables/025.json",
+  "count": 29
+ },
+ {
+  "title": "Joe Speen · проверка цифр",
+  "source": "Ranch Simulator · анализ четырёх записей",
+  "file": "tables/026.csv",
+  "json": "tables/026.json",
+  "count": 20
+ },
+ {
+  "title": "Циклы · условия переходов",
+  "source": "Ranch Simulator · анализ четырёх записей",
+  "file": "tables/027.csv",
+  "json": "tables/027.json",
+  "count": 61
+ },
+ {
+  "title": "Что подтверждено и как проверить остальное",
+  "source": "Ranch Simulator · анализ четырёх записей",
+  "file": "tables/028.csv",
+  "json": "tables/028.json",
+  "count": 10
  }
 ]
