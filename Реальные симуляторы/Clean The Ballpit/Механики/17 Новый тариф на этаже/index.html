@@ -4,69 +4,35 @@ figure{height:150px;position:relative;margin:10px 0;overflow:hidden}figure i{pos
 </style><style>
 body{padding:24px 4%}header{font-size:15px}#viewer{margin:18px 0;background:#103744;color:white;scroll-margin-top:12px;padding:clamp(14px,3vw,26px)}#viewer h2{margin:6px 0;font-size:clamp(21px,3vw,32px);line-height:1.15}#viewer small,#caption{color:#abdedb}#viewer p{margin:9px 0}#viewer a#source{display:inline-block;background:#ffcd5b;color:#102f3c;text-decoration:none;padding:11px 15px;border-radius:10px;font-weight:700}#viewer a#source:hover{background:#ffdf92}#viewer nav{margin:12px 0}#viewer input{color:white;background:#1f4957;border-color:#65818b;font-size:14px}#viewer video,#still img{display:block;width:100%;max-width:760px;background:#06242f;border-radius:10px}#viewer video{aspect-ratio:16/9}#still{display:block;color:white;text-decoration:none;max-width:560px}#caption,#status{font-size:14px;display:block;margin-top:8px}#viewer label{flex-wrap:wrap;font-size:14px}#viewer [hidden]{display:none!important}.tile{padding:17px;border-top:4px solid #138980;display:flex;flex-direction:column;gap:12px}.tile h3,.tile p{margin:0}.tile p{font-size:15px;flex:1}.tile nav{margin:0}.tile a{padding:0;border:0;text-decoration:underline;color:#075d60;border-radius:0}.tile button{font-size:15px;font-weight:600}.tile button[aria-current]{background:#ffcd5b}#focus:focus{outline:none}#viewer .control{padding-top:12px;margin-top:14px;border-top:1px solid #3e626e}#viewer a{color:#cef1ec}h1{overflow-wrap:anywhere}
 .tile[hidden]{display:none}
-</style><header><a href="../index.html">← Все механики</a><span>Выбор оборудования · E017</span></header><section id="viewer"><small>THE HOUSE　 /　 <span id="stamp"></span></small><h2 id="focus" tabindex="-1"></h2><p id="look"></p>
-<nav><a id="source" rel="noopener" target="_blank">▶ Оригинал со звуком · YouTube ↗</a><button id="compare" hidden></button><button id="replay" hidden>▶ Повторить</button></nav>
-<a id="still" rel="noopener" target="_blank" hidden><img width="480" id="preview" alt=""><span id="caption"></span></a>
-<video id="clip" playsinline controls hidden></video>
-<div class="control"><label>Оригинал с устройства · 26:08 <input type="file" id="pick" accept="video/*"></label>
-<span id="status" role="status"></span> <small>Файл остаётся на устройстве. В конце отрывка плеер остановится.</small></div></section><article><section><small>ДО</small><p>Дверь спальни открыта.</p><small>ДЕЙСТВИЕ</small><p>Пройти к новой точке сдачи.</p></section><section><small>РЕЗУЛЬТАТ</small><p>За ту же единицу предлагают больше, чем у корзины.</p><small>ГРАНИЦА НАБЛЮДЕНИЯ</small><p>Продажу старого груза по новому тарифу не проверяли.</p></section></article><p>i_roblox_queen · <a href="https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=165s">02:45</a> · <a href="https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=295s">04:55</a></p><footer>В ролике слышны комментарии авторов. Звуки игры отдельно не подтверждены. <a href="card.md">Карточка E017</a></footer><script>const items=[{"id": "17", "title": "Новый тариф на этаже", "feedback": "За дверью у сундука указано $0,77 за шар", "range": [292, 299, 163, 168], "img": "event.webp", "url": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t="}];
-(()=>{
-const $=s=>document.querySelector(s), player=$('#clip'), box=$('#viewer'), source=$('#source'), status=$('#status'), replay=$('#replay'), focus=$('#focus'), still=$('#still'), pick=$('#pick'), compare=$('#compare');
-let row, start, end, objectUrl, frame, last, ready=false;
-const time=n=>String(Math.floor(n/60)).padStart(2,'0')+':'+String(n%60).padStart(2,'0');
-function stop(){cancelAnimationFrame(frame);player.pause()}
-function watch(){
- if(player.paused)return;
- if(player.currentTime>=end){stop();player.currentTime=end;status.textContent='Конец примера. Нажмите «Повторить» для нового просмотра.'}
- else frame=requestAnimationFrame(watch);
+</style><header><a href="../../Концепт.html">Концепт игры ↗</a><a href="../index.html">← Все механики</a><span>Выбор оборудования · E017</span></header><section id="viewer"><small>THE HOUSE　 /　 <span id="stamp"></span></small><h2 id="focus" tabindex="-1"></h2><p id="look"></p>
+<video id="clip" playsinline controls preload="metadata"></video>
+<nav><button id="replay">▶ Смотреть с начала</button><button id="compare" hidden></button><button id="reset">Сброс</button><a id="raw" download>Скачать MP4</a><a id="source" rel="noopener" target="_blank">YouTube ↗</a></nav>
+<p id="status" role="status">Общий звук записи · 1280×720 · 60 кадров/с · стерео. Реплики и эффекты сохранены вместе.</p><a id="jump">К механике в концепте →</a></section><article><section><small>ДО</small><p>Дверь спальни открыта.</p><small>ДЕЙСТВИЕ</small><p>Пройти к новой точке сдачи.</p></section><section><small>РЕЗУЛЬТАТ</small><p>За ту же единицу предлагают больше, чем у корзины.</p><small>ГРАНИЦА НАБЛЮДЕНИЯ</small><p>Продажу старого груза по новому тарифу не проверяли.</p></section></article><p>i_roblox_queen · <a href="https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=165s">02:45</a> · <a href="https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=295s">04:55</a></p><footer>В ролике слышны комментарии авторов. Звуки игры отдельно не подтверждены. <a href="card.md">Карточка E017</a></footer><script>const items=[{"id": "17", "title": "Новый тариф на этаже", "feedback": "За дверью у сундука указано $0,77 за шар", "range": [292, 299, 163, 168], "img": "event.webp", "url": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t="}];
+
+const $=s=>document.querySelector(s),v=$('#clip'),msg=$('#status'),info=msg.textContent;
+let current=0,scene=0;
+const t=s=>String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');
+const buttons=Array.from(document.querySelectorAll('[data-play]'));
+function selectItem(i,j,play){
+ v.pause();current=i;scene=j;
+ let m=items[i],a=m.range[j],b=m.range[j+1];
+ let base=m.img.slice(0,-10);
+ $('#focus').textContent=m.id+' · '+m.title;$('#stamp').textContent=t(a)+'–'+t(b)+' · '+(b-a)+' с';
+ $('#look').textContent=m.feedback+'.';$('#source').href=m.url+a+'s';
+ $('#compare').hidden=m.range.length<4;
+ $('#compare').textContent=j?'← Первая сцена':'Сравнить · '+t(m.range[2]||0);
+ $('#jump').href='../../Концепт.html#m'+Number(m.id);msg.textContent=info;
+ buttons.forEach((b,k)=>k===i?b.setAttribute('aria-current','true'):b.removeAttribute('aria-current'));
+ v.removeAttribute('poster');v.src=base+(j?'compare':'event')+'.mp4';
+ $('#raw').href=v.src;
+ if(play)v.play().catch(()=>{});
 }
-function showLocal(){
- const ok=ready && player.duration>=end;
- player.hidden=!ok;still.hidden=ok || !row.img || start!==row.range[0];replay.hidden=!ok;
- if(ok){player.currentTime=start;status.textContent='Общий звук выбранной записи. Громкость и пауза доступны в плеере.'}
- else status.textContent=ready?'Файл короче выбранного фрагмента. Нужна полная версия 26:08.':'Для просмотра со звуком откройте YouTube или выберите исходную запись на устройстве.';
- return ok
-}
-function play(){
- if(!showLocal())return;
- player.play().catch(e=>{if(e.name!=='AbortError')status.textContent='Нажмите ▶ в плеере или выберите другой файл.'})
-}
-function select(item,second=false,auto=false){
- stop();row=item;
- [start,end]=item.range.slice(second?2:0);
- focus.textContent=item.id+'   /   '+item.title;
- $('#stamp').textContent=time(start)+'–'+time(end)+'  ·  '+(end-start)+' с';
- $('#look').textContent=item.feedback+'.';
- source.href=item.url+start+'s';still.href=source.href;
- if(item.img){$('#preview').src=item.img;$('#preview').alt=item.title+' · '+item.feedback}
- $('#caption').textContent='Превью '+time(item.range[0])+'–'+time(item.range[1])+' без звука. Нажмите, чтобы открыть '+(second?'вторую сцену':'оригинал')+' на YouTube.';
- compare.hidden=item.range.length<4;
- compare.textContent=second?'К первой сцене':'Сравнить · '+time(item.range[2]||0);
- compare.onclick=()=>select(item,!second,true);
- if(auto&&ready)play();else showLocal()
-}
-player.onplay=()=>{if(player.currentTime<start||player.currentTime>=end)player.currentTime=start;cancelAnimationFrame(frame);watch()};
-player.ontimeupdate=()=>{if(!player.paused && player.currentTime>=end)watch()};
-player.onseeking=()=>{if(ready && end<=player.duration && (player.currentTime<start-.05 || player.currentTime>end+.05))player.currentTime=start};
-player.onloadedmetadata=()=>{ready=true;play()};
-player.onerror=()=>{ready=false;showLocal();status.textContent='Браузер не открыл видео. Выберите MP4 (H.264 с AAC) или смотрите на YouTube.'};
-replay.onclick=play;
-pick.onchange=()=>{
- const file=pick.files[0];if(!file)return;
- stop();ready=false;
- if(objectUrl)URL.revokeObjectURL(objectUrl);
- objectUrl=URL.createObjectURL(file);player.src=objectUrl;player.load()
-};
-source.onclick=still.onclick=stop;
-document.addEventListener('visibilitychange',()=>{if(document.hidden)stop()});
-window.addEventListener('pagehide',e=>{stop();if(!e.persisted&&objectUrl)URL.revokeObjectURL(objectUrl)});
-const buttons=[...document.querySelectorAll('[data-play]')];
-buttons.forEach((b,i)=>b.onclick=()=>{
- if(last)last.removeAttribute('aria-current');
- last=b;b.setAttribute('aria-current','true');
- select(items[i],false,true);box.scrollIntoView({block:'start'});focus.focus({preventScroll:true})
-});
-if(buttons.length){last=buttons[0];last.setAttribute('aria-current','true')}
-select(items[0]);
-})();
+v.onerror=()=>{msg.textContent='Поместите файлы MP4 рядом с карточкой или откройте исходную сцену на YouTube.';v.poster=items[current].img};
+$('#reset').onclick=()=>{v.pause();v.currentTime=0};
+$('#replay').onclick=()=>{v.currentTime=0;v.play().catch(()=>{})};
+$('#compare').onclick=()=>selectItem(current,scene?0:2,true);
+buttons.forEach((b,i)=>b.onclick=()=>{selectItem(i,0,true);$('#viewer').scrollIntoView();$('#focus').focus({preventScroll:true})});
+document.addEventListener('visibilitychange',()=>{if(document.hidden)v.pause()});
+window.addEventListener('pagehide',()=>v.pause());
+selectItem(0,0,false);
 </script></html>

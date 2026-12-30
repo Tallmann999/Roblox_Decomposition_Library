@@ -1,0 +1,101 @@
+[
+ {
+  "role": "Красный шар",
+  "hex": "#ED150C",
+  "frame": "F000835000",
+  "x": "110",
+  "y": "565",
+  "radius": "4",
+  "lighting": "Кадр, медиана 9×9",
+  "status": "observed",
+  "evidence": "E045"
+ },
+ {
+  "role": "Жёлтый шар",
+  "hex": "#ECD318",
+  "frame": "F000835000",
+  "x": "375",
+  "y": "455",
+  "radius": "4",
+  "lighting": "Кадр, медиана 9×9",
+  "status": "observed",
+  "evidence": "E045"
+ },
+ {
+  "role": "Синий шар",
+  "hex": "#0173D3",
+  "frame": "F000835000",
+  "x": "75",
+  "y": "480",
+  "radius": "4",
+  "lighting": "Кадр, медиана 9×9",
+  "status": "observed",
+  "evidence": "E045"
+ },
+ {
+  "role": "Зелёный бак",
+  "hex": "#17532E",
+  "frame": "F000835000",
+  "x": "929",
+  "y": "312",
+  "radius": "4",
+  "lighting": "Кадр, медиана 9×9",
+  "status": "observed",
+  "evidence": "E045"
+ },
+ {
+  "role": "Небо",
+  "hex": "#53C1DD",
+  "frame": "F000835000",
+  "x": "734",
+  "y": "74",
+  "radius": "4",
+  "lighting": "Кадр, медиана 9×9",
+  "status": "observed",
+  "evidence": "E045"
+ },
+ {
+  "role": "Пол",
+  "hex": "#A33800",
+  "frame": "F000600000",
+  "x": "291",
+  "y": "562",
+  "radius": "4",
+  "lighting": "Кадр, медиана 9×9",
+  "status": "observed",
+  "evidence": "E030"
+ },
+ {
+  "role": "Корпус пылесоса",
+  "hex": "#00B48F",
+  "frame": "F000600000",
+  "x": "779",
+  "y": "508",
+  "radius": "4",
+  "lighting": "Кадр, медиана 9×9",
+  "status": "observed",
+  "evidence": "E030"
+ },
+ {
+  "role": "Кузов",
+  "hex": "#6C93B3",
+  "frame": "F001273500",
+  "x": "572",
+  "y": "320",
+  "radius": "4",
+  "lighting": "Кадр, медиана 9×9",
+  "status": "observed",
+  "evidence": "E064"
+ },
+ {
+  "role": "Асфальт",
+  "hex": "#1C3043",
+  "frame": "F001273500",
+  "x": "222",
+  "y": "527",
+  "radius": "4",
+  "lighting": "Кадр, медиана 9×9",
+  "status": "observed",
+  "evidence": "E064"
+ }
+]

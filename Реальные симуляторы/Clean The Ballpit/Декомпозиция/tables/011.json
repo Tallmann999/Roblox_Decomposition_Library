@@ -1,0 +1,152 @@
+[
+ {
+  "item": "Ручной подбор",
+  "acquisition": "Навести точку на шар и подобрать",
+  "effect": "Выделяется гранёный контур, предмет исчезает",
+  "limits": "Промежутки между кадрами не задают частоту кликов",
+  "status": "observed",
+  "evidence": "E004",
+  "frame": "F000135000",
+  "source": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=135s"
+ },
+ {
+  "item": "Захват Grabber Claw",
+  "acquisition": "Выбрать захват вместо рук",
+  "effect": "В кадре жёлтые клещи, в дневнике характеристика 4 за раз",
+  "limits": "Четыре за действие не означают четыре в секунду",
+  "status": "observed",
+  "evidence": "E011",
+  "frame": "F000190000",
+  "source": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=190s"
+ },
+ {
+  "item": "Широкий совок",
+  "acquisition": "Взять совок в спальне",
+  "effect": "У второго игрока появляется жёлтое полотно",
+  "limits": "У напарника лимит 30, второй полный взмах в него не помещается",
+  "status": "observed",
+  "evidence": "E014",
+  "frame": "F000250000",
+  "source": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=250s"
+ },
+ {
+  "item": "Сравнение с NEXT",
+  "acquisition": "Сравнить с соседней карточкой",
+  "effect": "Справа Ball Rake на 36 за $250",
+  "limits": "NEXT у другого игрока позже предлагает пропущенный совок",
+  "status": "observed",
+  "evidence": "E018",
+  "frame": "F000350000",
+  "source": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=350s"
+ },
+ {
+  "item": "Мини-пылесос",
+  "acquisition": "Выбрать Mini Vacuum и вести по куче",
+  "effect": "К 06:55 в руке появляется цилиндр, открывается пол",
+  "limits": "Реальный поток зависит от наличия шаров",
+  "status": "observed",
+  "evidence": "E023",
+  "frame": "F000410000",
+  "source": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=410s"
+ },
+ {
+  "item": "Редкий теннисный мяч",
+  "acquisition": "Следить за левой плашкой при сдаче",
+  "effect": "Появляются НОВОЕ, изображение мяча и редкость",
+  "limits": "Совпадение с продажей не доказывает момент выпадения",
+  "status": "observed",
+  "evidence": "E029",
+  "frame": "F000600000",
+  "source": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=600s"
+ },
+ {
+  "item": "Турбопылесос",
+  "acquisition": "Накопить деньги и перейти на оранжевый прибор",
+  "effect": "К 10:45 дневник показывает 340 шаров/с",
+  "limits": "Точную транзакцию нельзя восстановить из монтажной смены камер",
+  "status": "observed",
+  "evidence": "E032",
+  "frame": "F000605000",
+  "source": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=605s"
+ },
+ {
+  "item": "Расчистка вокруг машины",
+  "acquisition": "Провести пылесосом вдоль капота и стен",
+  "effect": "Открываются кузов, пол и предмет на коврике",
+  "limits": "Вождение и получение машины в собственность не показаны",
+  "status": "observed",
+  "evidence": "E037",
+  "frame": "F000725000",
+  "source": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=725s"
+ },
+ {
+  "item": "Управление питомцем",
+  "acquisition": "Подойти к Мистеру Усику",
+  "effect": "У кота возникает F Manage",
+  "limits": "Приобретение кота за деньги не показано",
+  "status": "observed",
+  "evidence": "E041",
+  "frame": "F000775000",
+  "source": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=775s"
+ },
+ {
+  "item": "Прыжок на кучу",
+  "acquisition": "Взять питомца с собой к шарам",
+  "effect": "Текст описывает прыжки, в 16:43 автор говорит о помощи",
+  "limits": "Вклад питомца в проценты и доход не измерен",
+  "status": "observed",
+  "evidence": "E043",
+  "frame": "F000795000",
+  "source": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=795s"
+ },
+ {
+  "item": "Возврат потерянной вещи",
+  "acquisition": "Расчистить место и обнаружить игрушечную мышь",
+  "effect": "Записка от Mom с рисунком и +$171,70",
+  "limits": "Вероятность и постоянство места неизвестны",
+  "status": "observed",
+  "evidence": "E047",
+  "frame": "F000885000",
+  "source": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=885s"
+ },
+ {
+  "item": "Находка напарника",
+  "acquisition": "Вскрыть спрятанный тапок",
+  "effect": "В сообщении указан нашедший filktop, текст от Mom и +$222,20",
+  "limits": "Распределение выплаты между игроками не установлено",
+  "status": "observed",
+  "evidence": "E056",
+  "frame": "F001120000",
+  "source": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1120s"
+ },
+ {
+  "item": "Возврат за Mega Vacuum",
+  "acquisition": "Вернуться к стенду в гараже и выбрать E Buy",
+  "effect": "На стойке $40 000, к 19:40 в руках фиолетовая модель",
+  "limits": "Покупка помощника и покупка хозяйки являются разными событиями",
+  "status": "observed",
+  "evidence": "E059",
+  "frame": "F001170000",
+  "source": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1170s"
+ },
+ {
+  "item": "Семейная фотография",
+  "acquisition": "Обследовать место возле лавок",
+  "effect": "Плашка о фотографии бабушки с именем помощника",
+  "limits": "Момент приблизительный, точная сумма не зафиксирована",
+  "status": "observed",
+  "evidence": "E067",
+  "frame": "F001425000",
+  "source": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1425s"
+ },
+ {
+  "item": "Последний инструмент",
+  "acquisition": "Проверить текущий инструмент в Upgrades",
+  "effect": "Black Hole, 600 шаров/с и сообщение о наличии всех местных инструментов",
+  "limits": "600 является номиналом, время заполнения не замерялось",
+  "status": "observed",
+  "evidence": "E068",
+  "frame": "F001501500",
+  "source": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1501s"
+ }
+]

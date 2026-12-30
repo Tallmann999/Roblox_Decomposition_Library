@@ -1,8 +1,8 @@
 {
   "title": "Clean The Ballpit! · The House",
   "source": "https://www.youtube.com/watch?v=IEa6jYaDRPQ",
-  "duration": 1568.1,
-  "scope": "Проверены 27 минутных интервалов с разной полнотой. До 22:37 — локальные кадры 1280×720 с шагом 5 с и дополнительными точками. Далее — выборочные наблюдения в плеере до 25:36 с приблизительными отметками и автосубтитры до прощания. Аудиодорожка не анализировалась.",
+  "duration": 1568.2,
+  "scope": "Разбор по одной смонтированной записи, 26:08. Кадры сняты с шагом 5 секунд и в ключевые моменты. В клипах сохранён общий звук записи с комментариями. Отдельные сигналы игры не выделены.",
   "segments": [
     {
       "id": "S0001",
@@ -143,1156 +143,2897 @@
   "frames": {
     "F000000000": {
       "requested_seconds": 0.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=0s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=0s",
+      "file": "video/frames/F000000000.jpg"
     },
     "F000005000": {
       "requested_seconds": 5.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=5s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=5s",
+      "file": "video/frames/F000005000.jpg"
     },
     "F000010000": {
       "requested_seconds": 10.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=10s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=10s",
+      "file": "video/frames/F000010000.jpg"
     },
     "F000015000": {
       "requested_seconds": 15.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=15s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=15s",
+      "file": "video/frames/F000015000.jpg"
     },
     "F000020000": {
       "requested_seconds": 20.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=20s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=20s",
+      "file": "video/frames/F000020000.jpg"
     },
     "F000025000": {
       "requested_seconds": 25.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=25s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=25s",
+      "file": "video/frames/F000025000.jpg"
     },
     "F000030000": {
       "requested_seconds": 30.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=30s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=30s",
+      "file": "video/frames/F000030000.jpg"
     },
     "F000035000": {
       "requested_seconds": 35.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=35s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=35s",
+      "file": "video/frames/F000035000.jpg"
     },
     "F000040000": {
       "requested_seconds": 40.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=40s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=40s",
+      "file": "video/frames/F000040000.jpg"
     },
     "F000045000": {
       "requested_seconds": 45.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=45s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=45s",
+      "file": "video/frames/F000045000.jpg"
     },
     "F000050000": {
       "requested_seconds": 50.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=50s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=50s",
+      "file": "video/frames/F000050000.jpg"
     },
     "F000055000": {
       "requested_seconds": 55.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=55s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=55s",
+      "file": "video/frames/F000055000.jpg"
     },
     "F000060000": {
       "requested_seconds": 60.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=60s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=60s",
+      "file": "video/frames/F000060000.jpg"
     },
     "F000065000": {
       "requested_seconds": 65.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=65s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=65s",
+      "file": "video/frames/F000065000.jpg"
     },
     "F000070000": {
       "requested_seconds": 70.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=70s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=70s",
+      "file": "video/frames/F000070000.jpg"
     },
     "F000075000": {
       "requested_seconds": 75.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=75s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=75s",
+      "file": "video/frames/F000075000.jpg"
     },
     "F000080000": {
       "requested_seconds": 80.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=80s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=80s",
+      "file": "video/frames/F000080000.jpg"
     },
     "F000085000": {
       "requested_seconds": 85.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=85s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=85s",
+      "file": "video/frames/F000085000.jpg"
     },
     "F000090000": {
       "requested_seconds": 90.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=90s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=90s",
+      "file": "video/frames/F000090000.jpg"
     },
     "F000095000": {
       "requested_seconds": 95.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=95s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=95s",
+      "file": "video/frames/F000095000.jpg"
     },
     "F000100000": {
       "requested_seconds": 100.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=100s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=100s",
+      "file": "video/frames/F000100000.jpg"
     },
     "F000105000": {
       "requested_seconds": 105.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=105s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=105s",
+      "file": "video/frames/F000105000.jpg"
     },
     "F000110000": {
       "requested_seconds": 110.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=110s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=110s",
+      "file": "video/frames/F000110000.jpg"
     },
     "F000115000": {
       "requested_seconds": 115.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=115s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=115s",
+      "file": "video/frames/F000115000.jpg"
     },
     "F000120000": {
       "requested_seconds": 120.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=120s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=120s",
+      "file": "video/frames/F000120000.jpg"
     },
     "F000125000": {
       "requested_seconds": 125.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=125s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=125s",
+      "file": "video/frames/F000125000.jpg"
     },
     "F000130000": {
       "requested_seconds": 130.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=130s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=130s",
+      "file": "video/frames/F000130000.jpg"
     },
     "F000135000": {
       "requested_seconds": 135.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=135s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=135s",
+      "file": "video/frames/F000135000.jpg"
     },
     "F000140000": {
       "requested_seconds": 140.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=140s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=140s",
+      "file": "video/frames/F000140000.jpg"
     },
     "F000145000": {
       "requested_seconds": 145.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=145s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=145s",
+      "file": "video/frames/F000145000.jpg"
     },
     "F000150000": {
       "requested_seconds": 150.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=150s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=150s",
+      "file": "video/frames/F000150000.jpg"
     },
     "F000155000": {
       "requested_seconds": 155.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=155s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=155s",
+      "file": "video/frames/F000155000.jpg"
     },
     "F000160000": {
       "requested_seconds": 160.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=160s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=160s",
+      "file": "video/frames/F000160000.jpg"
     },
     "F000165000": {
       "requested_seconds": 165.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=165s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=165s",
+      "file": "video/frames/F000165000.jpg"
     },
     "F000170000": {
       "requested_seconds": 170.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=170s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=170s",
+      "file": "video/frames/F000170000.jpg"
     },
     "F000175000": {
       "requested_seconds": 175.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=175s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=175s",
+      "file": "video/frames/F000175000.jpg"
     },
     "F000180000": {
       "requested_seconds": 180.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=180s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=180s",
+      "file": "video/frames/F000180000.jpg"
     },
     "F000185000": {
       "requested_seconds": 185.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=185s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=185s",
+      "file": "video/frames/F000185000.jpg"
     },
     "F000190000": {
       "requested_seconds": 190.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=190s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=190s",
+      "file": "video/frames/F000190000.jpg"
     },
     "F000195000": {
       "requested_seconds": 195.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=195s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=195s",
+      "file": "video/frames/F000195000.jpg"
     },
     "F000200000": {
       "requested_seconds": 200.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=200s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=200s",
+      "file": "video/frames/F000200000.jpg"
     },
     "F000205000": {
       "requested_seconds": 205.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=205s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=205s",
+      "file": "video/frames/F000205000.jpg"
     },
     "F000210000": {
       "requested_seconds": 210.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=210s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=210s",
+      "file": "video/frames/F000210000.jpg"
     },
     "F000215000": {
       "requested_seconds": 215.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=215s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=215s",
+      "file": "video/frames/F000215000.jpg"
     },
     "F000220000": {
       "requested_seconds": 220.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=220s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=220s",
+      "file": "video/frames/F000220000.jpg"
     },
     "F000225000": {
       "requested_seconds": 225.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=225s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=225s",
+      "file": "video/frames/F000225000.jpg"
     },
     "F000230000": {
       "requested_seconds": 230.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=230s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=230s",
+      "file": "video/frames/F000230000.jpg"
     },
     "F000235000": {
       "requested_seconds": 235.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=235s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=235s",
+      "file": "video/frames/F000235000.jpg"
     },
     "F000240000": {
       "requested_seconds": 240.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=240s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=240s",
+      "file": "video/frames/F000240000.jpg"
     },
     "F000245000": {
       "requested_seconds": 245.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=245s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=245s",
+      "file": "video/frames/F000245000.jpg"
     },
     "F000250000": {
       "requested_seconds": 250.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=250s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=250s",
+      "file": "video/frames/F000250000.jpg"
     },
     "F000255000": {
       "requested_seconds": 255.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=255s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=255s",
+      "file": "video/frames/F000255000.jpg"
     },
     "F000260000": {
       "requested_seconds": 260.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=260s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=260s",
+      "file": "video/frames/F000260000.jpg"
     },
     "F000265000": {
       "requested_seconds": 265.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=265s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=265s",
+      "file": "video/frames/F000265000.jpg"
     },
     "F000270000": {
       "requested_seconds": 270.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=270s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=270s",
+      "file": "video/frames/F000270000.jpg"
     },
     "F000275000": {
       "requested_seconds": 275.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=275s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=275s",
+      "file": "video/frames/F000275000.jpg"
     },
     "F000280000": {
       "requested_seconds": 280.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=280s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=280s",
+      "file": "video/frames/F000280000.jpg"
     },
     "F000285000": {
       "requested_seconds": 285.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=285s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=285s",
+      "file": "video/frames/F000285000.jpg"
     },
     "F000290000": {
       "requested_seconds": 290.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=290s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=290s",
+      "file": "video/frames/F000290000.jpg"
     },
     "F000295000": {
       "requested_seconds": 295.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=295s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=295s",
+      "file": "video/frames/F000295000.jpg"
     },
     "F000300000": {
       "requested_seconds": 300.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=300s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=300s",
+      "file": "video/frames/F000300000.jpg"
     },
     "F000305000": {
       "requested_seconds": 305.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=305s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=305s",
+      "file": "video/frames/F000305000.jpg"
     },
     "F000310000": {
       "requested_seconds": 310.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=310s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=310s",
+      "file": "video/frames/F000310000.jpg"
     },
     "F000315000": {
       "requested_seconds": 315.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=315s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=315s",
+      "file": "video/frames/F000315000.jpg"
     },
     "F000320000": {
       "requested_seconds": 320.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=320s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=320s",
+      "file": "video/frames/F000320000.jpg"
     },
     "F000325000": {
       "requested_seconds": 325.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=325s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=325s",
+      "file": "video/frames/F000325000.jpg"
     },
     "F000330000": {
       "requested_seconds": 330.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=330s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=330s",
+      "file": "video/frames/F000330000.jpg"
     },
     "F000335000": {
       "requested_seconds": 335.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=335s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=335s",
+      "file": "video/frames/F000335000.jpg"
     },
     "F000340000": {
       "requested_seconds": 340.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=340s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=340s",
+      "file": "video/frames/F000340000.jpg"
     },
     "F000345000": {
       "requested_seconds": 345.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=345s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=345s",
+      "file": "video/frames/F000345000.jpg"
     },
     "F000350000": {
       "requested_seconds": 350.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=350s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=350s",
+      "file": "video/frames/F000350000.jpg"
     },
     "F000355000": {
       "requested_seconds": 355.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=355s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=355s",
+      "file": "video/frames/F000355000.jpg"
     },
     "F000360000": {
       "requested_seconds": 360.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=360s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=360s",
+      "file": "video/frames/F000360000.jpg"
     },
     "F000365000": {
       "requested_seconds": 365.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=365s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=365s",
+      "file": "video/frames/F000365000.jpg"
     },
     "F000370000": {
       "requested_seconds": 370.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=370s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=370s",
+      "file": "video/frames/F000370000.jpg"
     },
     "F000375000": {
       "requested_seconds": 375.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=375s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=375s",
+      "file": "video/frames/F000375000.jpg"
     },
     "F000380000": {
       "requested_seconds": 380.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=380s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=380s",
+      "file": "video/frames/F000380000.jpg"
     },
     "F000385000": {
       "requested_seconds": 385.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=385s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=385s",
+      "file": "video/frames/F000385000.jpg"
     },
     "F000390000": {
       "requested_seconds": 390.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=390s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=390s",
+      "file": "video/frames/F000390000.jpg"
     },
     "F000395000": {
       "requested_seconds": 395.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=395s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=395s",
+      "file": "video/frames/F000395000.jpg"
     },
     "F000400000": {
       "requested_seconds": 400.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=400s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=400s",
+      "file": "video/frames/F000400000.jpg"
     },
     "F000405000": {
       "requested_seconds": 405.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=405s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=405s",
+      "file": "video/frames/F000405000.jpg"
     },
     "F000410000": {
       "requested_seconds": 410.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=410s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=410s",
+      "file": "video/frames/F000410000.jpg"
     },
     "F000415000": {
       "requested_seconds": 415.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=415s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=415s",
+      "file": "video/frames/F000415000.jpg"
     },
     "F000420000": {
       "requested_seconds": 420.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=420s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=420s",
+      "file": "video/frames/F000420000.jpg"
     },
     "F000425000": {
       "requested_seconds": 425.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=425s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=425s",
+      "file": "video/frames/F000425000.jpg"
     },
     "F000430000": {
       "requested_seconds": 430.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=430s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=430s",
+      "file": "video/frames/F000430000.jpg"
     },
     "F000435000": {
       "requested_seconds": 435.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=435s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=435s",
+      "file": "video/frames/F000435000.jpg"
     },
     "F000440000": {
       "requested_seconds": 440.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=440s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=440s",
+      "file": "video/frames/F000440000.jpg"
     },
     "F000445000": {
       "requested_seconds": 445.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=445s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=445s",
+      "file": "video/frames/F000445000.jpg"
     },
     "F000450000": {
       "requested_seconds": 450.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=450s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=450s",
+      "file": "video/frames/F000450000.jpg"
     },
     "F000455000": {
       "requested_seconds": 455.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=455s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=455s",
+      "file": "video/frames/F000455000.jpg"
     },
     "F000460000": {
       "requested_seconds": 460.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=460s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=460s",
+      "file": "video/frames/F000460000.jpg"
     },
     "F000465000": {
       "requested_seconds": 465.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=465s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=465s",
+      "file": "video/frames/F000465000.jpg"
     },
     "F000470000": {
       "requested_seconds": 470.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=470s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=470s",
+      "file": "video/frames/F000470000.jpg"
     },
     "F000475000": {
       "requested_seconds": 475.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=475s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=475s",
+      "file": "video/frames/F000475000.jpg"
     },
     "F000480000": {
       "requested_seconds": 480.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=480s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=480s",
+      "file": "video/frames/F000480000.jpg"
     },
     "F000485000": {
       "requested_seconds": 485.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=485s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=485s",
+      "file": "video/frames/F000485000.jpg"
     },
     "F000490000": {
       "requested_seconds": 490.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=490s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=490s",
+      "file": "video/frames/F000490000.jpg"
     },
     "F000495000": {
       "requested_seconds": 495.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=495s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=495s",
+      "file": "video/frames/F000495000.jpg"
     },
     "F000500000": {
       "requested_seconds": 500.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=500s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=500s",
+      "file": "video/frames/F000500000.jpg"
     },
     "F000505000": {
       "requested_seconds": 505.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=505s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=505s",
+      "file": "video/frames/F000505000.jpg"
     },
     "F000510000": {
       "requested_seconds": 510.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=510s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=510s",
+      "file": "video/frames/F000510000.jpg"
     },
     "F000515000": {
       "requested_seconds": 515.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=515s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=515s",
+      "file": "video/frames/F000515000.jpg"
     },
     "F000520000": {
       "requested_seconds": 520.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=520s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=520s",
+      "file": "video/frames/F000520000.jpg"
     },
     "F000525000": {
       "requested_seconds": 525.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=525s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=525s",
+      "file": "video/frames/F000525000.jpg"
     },
     "F000530000": {
       "requested_seconds": 530.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=530s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=530s",
+      "file": "video/frames/F000530000.jpg"
     },
     "F000535000": {
       "requested_seconds": 535.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=535s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=535s",
+      "file": "video/frames/F000535000.jpg"
     },
     "F000540000": {
       "requested_seconds": 540.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=540s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=540s",
+      "file": "video/frames/F000540000.jpg"
     },
     "F000545000": {
       "requested_seconds": 545.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=545s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=545s",
+      "file": "video/frames/F000545000.jpg"
     },
     "F000550000": {
       "requested_seconds": 550.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=550s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=550s",
+      "file": "video/frames/F000550000.jpg"
     },
     "F000555000": {
       "requested_seconds": 555.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=555s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=555s",
+      "file": "video/frames/F000555000.jpg"
     },
     "F000560000": {
       "requested_seconds": 560.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=560s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=560s",
+      "file": "video/frames/F000560000.jpg"
     },
     "F000565000": {
       "requested_seconds": 565.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=565s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=565s",
+      "file": "video/frames/F000565000.jpg"
     },
     "F000570000": {
       "requested_seconds": 570.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=570s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=570s",
+      "file": "video/frames/F000570000.jpg"
     },
     "F000575000": {
       "requested_seconds": 575.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=575s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=575s",
+      "file": "video/frames/F000575000.jpg"
     },
     "F000580000": {
       "requested_seconds": 580.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=580s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=580s",
+      "file": "video/frames/F000580000.jpg"
     },
     "F000585000": {
       "requested_seconds": 585.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=585s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=585s",
+      "file": "video/frames/F000585000.jpg"
     },
     "F000590000": {
       "requested_seconds": 590.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=590s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=590s",
+      "file": "video/frames/F000590000.jpg"
     },
     "F000595000": {
       "requested_seconds": 595.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=595s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=595s",
+      "file": "video/frames/F000595000.jpg"
     },
     "F000600000": {
       "requested_seconds": 600.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=600s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=600s",
+      "file": "video/frames/F000600000.jpg"
     },
     "F000605000": {
       "requested_seconds": 605.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=605s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=605s",
+      "file": "video/frames/F000605000.jpg"
     },
     "F000610000": {
       "requested_seconds": 610.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=610s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=610s",
+      "file": "video/frames/F000610000.jpg"
     },
     "F000615000": {
       "requested_seconds": 615.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=615s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=615s",
+      "file": "video/frames/F000615000.jpg"
     },
     "F000620000": {
       "requested_seconds": 620.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=620s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=620s",
+      "file": "video/frames/F000620000.jpg"
     },
     "F000625000": {
       "requested_seconds": 625.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=625s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=625s",
+      "file": "video/frames/F000625000.jpg"
     },
     "F000630000": {
       "requested_seconds": 630.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=630s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=630s",
+      "file": "video/frames/F000630000.jpg"
     },
     "F000635000": {
       "requested_seconds": 635.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=635s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=635s",
+      "file": "video/frames/F000635000.jpg"
     },
     "F000640000": {
       "requested_seconds": 640.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=640s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=640s",
+      "file": "video/frames/F000640000.jpg"
     },
     "F000645000": {
       "requested_seconds": 645.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=645s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=645s",
+      "file": "video/frames/F000645000.jpg"
     },
     "F000650000": {
       "requested_seconds": 650.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=650s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=650s",
+      "file": "video/frames/F000650000.jpg"
     },
     "F000655000": {
       "requested_seconds": 655.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=655s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=655s",
+      "file": "video/frames/F000655000.jpg"
     },
     "F000660000": {
       "requested_seconds": 660.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=660s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=660s",
+      "file": "video/frames/F000660000.jpg"
     },
     "F000665000": {
       "requested_seconds": 665.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=665s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=665s",
+      "file": "video/frames/F000665000.jpg"
     },
     "F000670000": {
       "requested_seconds": 670.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=670s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=670s",
+      "file": "video/frames/F000670000.jpg"
     },
     "F000675000": {
       "requested_seconds": 675.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=675s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=675s",
+      "file": "video/frames/F000675000.jpg"
     },
     "F000680000": {
       "requested_seconds": 680.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=680s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=680s",
+      "file": "video/frames/F000680000.jpg"
     },
     "F000685000": {
       "requested_seconds": 685.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=685s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=685s",
+      "file": "video/frames/F000685000.jpg"
     },
     "F000690000": {
       "requested_seconds": 690.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=690s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=690s",
+      "file": "video/frames/F000690000.jpg"
     },
     "F000695000": {
       "requested_seconds": 695.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=695s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=695s",
+      "file": "video/frames/F000695000.jpg"
     },
     "F000700000": {
       "requested_seconds": 700.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=700s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=700s",
+      "file": "video/frames/F000700000.jpg"
     },
     "F000705000": {
       "requested_seconds": 705.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=705s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=705s",
+      "file": "video/frames/F000705000.jpg"
     },
     "F000710000": {
       "requested_seconds": 710.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=710s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=710s",
+      "file": "video/frames/F000710000.jpg"
     },
     "F000715000": {
       "requested_seconds": 715.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=715s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=715s",
+      "file": "video/frames/F000715000.jpg"
     },
     "F000720000": {
       "requested_seconds": 720.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=720s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=720s",
+      "file": "video/frames/F000720000.jpg"
     },
     "F000725000": {
       "requested_seconds": 725.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=725s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=725s",
+      "file": "video/frames/F000725000.jpg"
     },
     "F000730000": {
       "requested_seconds": 730.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=730s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=730s",
+      "file": "video/frames/F000730000.jpg"
     },
     "F000735000": {
       "requested_seconds": 735.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=735s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=735s",
+      "file": "video/frames/F000735000.jpg"
     },
     "F000740000": {
       "requested_seconds": 740.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=740s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=740s",
+      "file": "video/frames/F000740000.jpg"
     },
     "F000745000": {
       "requested_seconds": 745.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=745s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=745s",
+      "file": "video/frames/F000745000.jpg"
     },
     "F000750000": {
       "requested_seconds": 750.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=750s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=750s",
+      "file": "video/frames/F000750000.jpg"
     },
     "F000755000": {
       "requested_seconds": 755.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=755s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=755s",
+      "file": "video/frames/F000755000.jpg"
     },
     "F000760000": {
       "requested_seconds": 760.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=760s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=760s",
+      "file": "video/frames/F000760000.jpg"
     },
     "F000765000": {
       "requested_seconds": 765.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=765s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=765s",
+      "file": "video/frames/F000765000.jpg"
     },
     "F000770000": {
       "requested_seconds": 770.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=770s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=770s",
+      "file": "video/frames/F000770000.jpg"
     },
     "F000775000": {
       "requested_seconds": 775.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=775s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=775s",
+      "file": "video/frames/F000775000.jpg"
     },
     "F000780000": {
       "requested_seconds": 780.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=780s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=780s",
+      "file": "video/frames/F000780000.jpg"
     },
     "F000785000": {
       "requested_seconds": 785.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=785s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=785s",
+      "file": "video/frames/F000785000.jpg"
     },
     "F000790000": {
       "requested_seconds": 790.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=790s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=790s",
+      "file": "video/frames/F000790000.jpg"
     },
     "F000795000": {
       "requested_seconds": 795.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=795s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=795s",
+      "file": "video/frames/F000795000.jpg"
     },
     "F000800000": {
       "requested_seconds": 800.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=800s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=800s",
+      "file": "video/frames/F000800000.jpg"
     },
     "F000805000": {
       "requested_seconds": 805.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=805s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=805s",
+      "file": "video/frames/F000805000.jpg"
     },
     "F000810000": {
       "requested_seconds": 810.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=810s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=810s",
+      "file": "video/frames/F000810000.jpg"
     },
     "F000815000": {
       "requested_seconds": 815.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=815s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=815s",
+      "file": "video/frames/F000815000.jpg"
     },
     "F000820000": {
       "requested_seconds": 820.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=820s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=820s",
+      "file": "video/frames/F000820000.jpg"
     },
     "F000825000": {
       "requested_seconds": 825.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=825s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=825s",
+      "file": "video/frames/F000825000.jpg"
     },
     "F000830000": {
       "requested_seconds": 830.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=830s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=830s",
+      "file": "video/frames/F000830000.jpg"
     },
     "F000835000": {
       "requested_seconds": 835.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=835s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=835s",
+      "file": "video/frames/F000835000.jpg"
     },
     "F000840000": {
       "requested_seconds": 840.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=840s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=840s",
+      "file": "video/frames/F000840000.jpg"
     },
     "F000845000": {
       "requested_seconds": 845.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=845s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=845s",
+      "file": "video/frames/F000845000.jpg"
     },
     "F000850000": {
       "requested_seconds": 850.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=850s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=850s",
+      "file": "video/frames/F000850000.jpg"
     },
     "F000855000": {
       "requested_seconds": 855.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=855s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=855s",
+      "file": "video/frames/F000855000.jpg"
     },
     "F000860000": {
       "requested_seconds": 860.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=860s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=860s",
+      "file": "video/frames/F000860000.jpg"
     },
     "F000865000": {
       "requested_seconds": 865.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=865s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=865s",
+      "file": "video/frames/F000865000.jpg"
     },
     "F000870000": {
       "requested_seconds": 870.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=870s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=870s",
+      "file": "video/frames/F000870000.jpg"
     },
     "F000875000": {
       "requested_seconds": 875.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=875s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=875s",
+      "file": "video/frames/F000875000.jpg"
     },
     "F000880000": {
       "requested_seconds": 880.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=880s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=880s",
+      "file": "video/frames/F000880000.jpg"
     },
     "F000885000": {
       "requested_seconds": 885.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=885s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=885s",
+      "file": "video/frames/F000885000.jpg"
     },
     "F000890000": {
       "requested_seconds": 890.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=890s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=890s",
+      "file": "video/frames/F000890000.jpg"
     },
     "F000895000": {
       "requested_seconds": 895.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=895s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=895s",
+      "file": "video/frames/F000895000.jpg"
     },
     "F000900000": {
       "requested_seconds": 900.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=900s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=900s",
+      "file": "video/frames/F000900000.jpg"
     },
     "F000905000": {
       "requested_seconds": 905.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=905s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=905s",
+      "file": "video/frames/F000905000.jpg"
     },
     "F000910000": {
       "requested_seconds": 910.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=910s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=910s",
+      "file": "video/frames/F000910000.jpg"
     },
     "F000915000": {
       "requested_seconds": 915.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=915s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=915s",
+      "file": "video/frames/F000915000.jpg"
     },
     "F000920000": {
       "requested_seconds": 920.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=920s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=920s",
+      "file": "video/frames/F000920000.jpg"
     },
     "F000925000": {
       "requested_seconds": 925.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=925s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=925s",
+      "file": "video/frames/F000925000.jpg"
     },
     "F000930000": {
       "requested_seconds": 930.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=930s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=930s",
+      "file": "video/frames/F000930000.jpg"
     },
     "F000935000": {
       "requested_seconds": 935.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=935s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=935s",
+      "file": "video/frames/F000935000.jpg"
     },
     "F000940000": {
       "requested_seconds": 940.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=940s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=940s",
+      "file": "video/frames/F000940000.jpg"
     },
     "F000945000": {
       "requested_seconds": 945.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=945s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=945s",
+      "file": "video/frames/F000945000.jpg"
     },
     "F000950000": {
       "requested_seconds": 950.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=950s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=950s",
+      "file": "video/frames/F000950000.jpg"
     },
     "F000955000": {
       "requested_seconds": 955.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=955s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=955s",
+      "file": "video/frames/F000955000.jpg"
     },
     "F000960000": {
       "requested_seconds": 960.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=960s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=960s",
+      "file": "video/frames/F000960000.jpg"
     },
     "F000965000": {
       "requested_seconds": 965.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=965s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=965s",
+      "file": "video/frames/F000965000.jpg"
     },
     "F000970000": {
       "requested_seconds": 970.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=970s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=970s",
+      "file": "video/frames/F000970000.jpg"
     },
     "F000975000": {
       "requested_seconds": 975.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=975s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=975s",
+      "file": "video/frames/F000975000.jpg"
     },
     "F000980000": {
       "requested_seconds": 980.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=980s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=980s",
+      "file": "video/frames/F000980000.jpg"
     },
     "F000985000": {
       "requested_seconds": 985.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=985s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=985s",
+      "file": "video/frames/F000985000.jpg"
     },
     "F000990000": {
       "requested_seconds": 990.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=990s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=990s",
+      "file": "video/frames/F000990000.jpg"
     },
     "F000995000": {
       "requested_seconds": 995.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=995s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=995s",
+      "file": "video/frames/F000995000.jpg"
     },
     "F001000000": {
       "requested_seconds": 1000.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1000s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1000s",
+      "file": "video/frames/F001000000.jpg"
     },
     "F001005000": {
       "requested_seconds": 1005.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1005s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1005s",
+      "file": "video/frames/F001005000.jpg"
     },
     "F001010000": {
       "requested_seconds": 1010.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1010s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1010s",
+      "file": "video/frames/F001010000.jpg"
     },
     "F001015000": {
       "requested_seconds": 1015.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1015s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1015s",
+      "file": "video/frames/F001015000.jpg"
     },
     "F001020000": {
       "requested_seconds": 1020.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1020s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1020s",
+      "file": "video/frames/F001020000.jpg"
     },
     "F001025000": {
       "requested_seconds": 1025.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1025s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1025s",
+      "file": "video/frames/F001025000.jpg"
     },
     "F001030000": {
       "requested_seconds": 1030.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1030s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1030s",
+      "file": "video/frames/F001030000.jpg"
     },
     "F001035000": {
       "requested_seconds": 1035.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1035s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1035s",
+      "file": "video/frames/F001035000.jpg"
     },
     "F001040000": {
       "requested_seconds": 1040.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1040s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1040s",
+      "file": "video/frames/F001040000.jpg"
     },
     "F001045000": {
       "requested_seconds": 1045.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1045s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1045s",
+      "file": "video/frames/F001045000.jpg"
     },
     "F001050000": {
       "requested_seconds": 1050.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1050s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1050s",
+      "file": "video/frames/F001050000.jpg"
     },
     "F001055000": {
       "requested_seconds": 1055.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1055s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1055s",
+      "file": "video/frames/F001055000.jpg"
     },
     "F001060000": {
       "requested_seconds": 1060.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1060s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1060s",
+      "file": "video/frames/F001060000.jpg"
     },
     "F001065000": {
       "requested_seconds": 1065.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1065s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1065s",
+      "file": "video/frames/F001065000.jpg"
     },
     "F001070000": {
       "requested_seconds": 1070.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1070s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1070s",
+      "file": "video/frames/F001070000.jpg"
     },
     "F001075000": {
       "requested_seconds": 1075.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1075s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1075s",
+      "file": "video/frames/F001075000.jpg"
     },
     "F001080000": {
       "requested_seconds": 1080.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1080s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1080s",
+      "file": "video/frames/F001080000.jpg"
     },
     "F001085000": {
       "requested_seconds": 1085.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1085s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1085s",
+      "file": "video/frames/F001085000.jpg"
     },
     "F001090000": {
       "requested_seconds": 1090.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1090s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1090s",
+      "file": "video/frames/F001090000.jpg"
     },
     "F001095000": {
       "requested_seconds": 1095.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1095s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1095s",
+      "file": "video/frames/F001095000.jpg"
     },
     "F001100000": {
       "requested_seconds": 1100.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1100s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1100s",
+      "file": "video/frames/F001100000.jpg"
     },
     "F001105000": {
       "requested_seconds": 1105.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1105s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1105s",
+      "file": "video/frames/F001105000.jpg"
     },
     "F001110000": {
       "requested_seconds": 1110.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1110s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1110s",
+      "file": "video/frames/F001110000.jpg"
     },
     "F001115000": {
       "requested_seconds": 1115.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1115s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1115s",
+      "file": "video/frames/F001115000.jpg"
     },
     "F001120000": {
       "requested_seconds": 1120.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1120s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1120s",
+      "file": "video/frames/F001120000.jpg"
     },
     "F001125000": {
       "requested_seconds": 1125.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1125s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1125s",
+      "file": "video/frames/F001125000.jpg"
     },
     "F001130000": {
       "requested_seconds": 1130.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1130s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1130s",
+      "file": "video/frames/F001130000.jpg"
     },
     "F001135000": {
       "requested_seconds": 1135.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1135s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1135s",
+      "file": "video/frames/F001135000.jpg"
     },
     "F001140000": {
       "requested_seconds": 1140.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1140s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1140s",
+      "file": "video/frames/F001140000.jpg"
     },
     "F001145000": {
       "requested_seconds": 1145.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1145s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1145s",
+      "file": "video/frames/F001145000.jpg"
     },
     "F001150000": {
       "requested_seconds": 1150.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1150s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1150s",
+      "file": "video/frames/F001150000.jpg"
     },
     "F001155000": {
       "requested_seconds": 1155.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1155s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1155s",
+      "file": "video/frames/F001155000.jpg"
     },
     "F001160000": {
       "requested_seconds": 1160.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1160s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1160s",
+      "file": "video/frames/F001160000.jpg"
     },
     "F001165000": {
       "requested_seconds": 1165.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1165s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1165s",
+      "file": "video/frames/F001165000.jpg"
     },
     "F001170000": {
       "requested_seconds": 1170.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1170s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1170s",
+      "file": "video/frames/F001170000.jpg"
     },
     "F001175000": {
       "requested_seconds": 1175.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1175s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1175s",
+      "file": "video/frames/F001175000.jpg"
     },
     "F001180000": {
       "requested_seconds": 1180.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1180s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1180s",
+      "file": "video/frames/F001180000.jpg"
     },
     "F001185000": {
       "requested_seconds": 1185.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1185s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1185s",
+      "file": "video/frames/F001185000.jpg"
     },
     "F001190000": {
       "requested_seconds": 1190.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1190s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1190s",
+      "file": "video/frames/F001190000.jpg"
     },
     "F001195000": {
       "requested_seconds": 1195.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1195s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1195s",
+      "file": "video/frames/F001195000.jpg"
     },
     "F001200000": {
       "requested_seconds": 1200.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1200s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1200s",
+      "file": "video/frames/F001200000.jpg"
     },
     "F001205000": {
       "requested_seconds": 1205.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1205s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1205s",
+      "file": "video/frames/F001205000.jpg"
     },
     "F001210000": {
       "requested_seconds": 1210.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1210s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1210s",
+      "file": "video/frames/F001210000.jpg"
     },
     "F001215000": {
       "requested_seconds": 1215.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1215s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1215s",
+      "file": "video/frames/F001215000.jpg"
     },
     "F001220000": {
       "requested_seconds": 1220.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1220s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1220s",
+      "file": "video/frames/F001220000.jpg"
     },
     "F001225000": {
       "requested_seconds": 1225.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1225s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1225s",
+      "file": "video/frames/F001225000.jpg"
     },
     "F001230000": {
       "requested_seconds": 1230.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1230s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1230s",
+      "file": "video/frames/F001230000.jpg"
     },
     "F001235000": {
       "requested_seconds": 1235.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1235s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1235s",
+      "file": "video/frames/F001235000.jpg"
     },
     "F001240000": {
       "requested_seconds": 1240.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1240s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1240s",
+      "file": "video/frames/F001240000.jpg"
     },
     "F001245000": {
       "requested_seconds": 1245.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1245s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1245s",
+      "file": "video/frames/F001245000.jpg"
     },
     "F001250000": {
       "requested_seconds": 1250.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1250s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1250s",
+      "file": "video/frames/F001250000.jpg"
     },
     "F001255000": {
       "requested_seconds": 1255.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1255s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1255s",
+      "file": "video/frames/F001255000.jpg"
     },
     "F001260000": {
       "requested_seconds": 1260.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1260s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1260s",
+      "file": "video/frames/F001260000.jpg"
     },
     "F001265000": {
       "requested_seconds": 1265.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1265s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1265s",
+      "file": "video/frames/F001265000.jpg"
     },
     "F001270000": {
       "requested_seconds": 1270.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1270s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1270s",
+      "file": "video/frames/F001270000.jpg"
     },
     "F001275000": {
       "requested_seconds": 1275.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1275s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1275s",
+      "file": "video/frames/F001275000.jpg"
     },
     "F001280000": {
       "requested_seconds": 1280.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1280s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1280s",
+      "file": "video/frames/F001280000.jpg"
     },
     "F001285000": {
       "requested_seconds": 1285.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1285s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1285s",
+      "file": "video/frames/F001285000.jpg"
     },
     "F001290000": {
       "requested_seconds": 1290.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1290s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1290s",
+      "file": "video/frames/F001290000.jpg"
     },
     "F001295000": {
       "requested_seconds": 1295.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1295s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1295s",
+      "file": "video/frames/F001295000.jpg"
     },
     "F001300000": {
       "requested_seconds": 1300.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1300s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1300s",
+      "file": "video/frames/F001300000.jpg"
     },
     "F001305000": {
       "requested_seconds": 1305.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1305s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1305s",
+      "file": "video/frames/F001305000.jpg"
     },
     "F001310000": {
       "requested_seconds": 1310.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1310s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1310s",
+      "file": "video/frames/F001310000.jpg"
     },
     "F001315000": {
       "requested_seconds": 1315.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1315s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1315s",
+      "file": "video/frames/F001315000.jpg"
     },
     "F001320000": {
       "requested_seconds": 1320.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1320s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1320s",
+      "file": "video/frames/F001320000.jpg"
     },
     "F001325000": {
       "requested_seconds": 1325.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1325s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1325s",
+      "file": "video/frames/F001325000.jpg"
     },
     "F001330000": {
       "requested_seconds": 1330.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1330s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1330s",
+      "file": "video/frames/F001330000.jpg"
     },
     "F001335000": {
       "requested_seconds": 1335.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1335s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1335s",
+      "file": "video/frames/F001335000.jpg"
     },
     "F001340000": {
       "requested_seconds": 1340.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1340s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1340s",
+      "file": "video/frames/F001340000.jpg"
     },
     "F001345000": {
       "requested_seconds": 1345.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1345s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1345s",
+      "file": "video/frames/F001345000.jpg"
     },
     "F001350000": {
       "requested_seconds": 1350.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1350s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1350s",
+      "file": "video/frames/F001350000.jpg"
     },
     "F001355000": {
       "requested_seconds": 1355.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1355s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1355s",
+      "file": "video/frames/F001355000.jpg"
     },
     "F001357117": {
       "requested_seconds": 1357.117,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1357s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1357s",
+      "file": "video/frames/F001357117.jpg"
     },
     "F000134000": {
       "requested_seconds": 134.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=134s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=134s",
+      "file": "video/frames/F000134000.jpg"
     },
     "F000136000": {
       "requested_seconds": 136.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=136s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=136s",
+      "file": "video/frames/F000136000.jpg"
     },
     "F000159500": {
       "requested_seconds": 159.5,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=159s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=159s",
+      "file": "video/frames/F000159500.jpg"
     },
     "F000161000": {
       "requested_seconds": 161.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=161s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=161s",
+      "file": "video/frames/F000161000.jpg"
     },
     "F000177000": {
       "requested_seconds": 177.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=177s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=177s",
+      "file": "video/frames/F000177000.jpg"
     },
     "F000248000": {
       "requested_seconds": 248.0,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=248s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=248s",
+      "file": "video/frames/F000248000.jpg"
     },
     "F000741500": {
       "requested_seconds": 741.5,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=741s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=741s",
+      "file": "video/frames/F000741500.jpg"
     },
     "F000742500": {
       "requested_seconds": 742.5,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=742s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=742s",
+      "file": "video/frames/F000742500.jpg"
     },
     "F000743500": {
       "requested_seconds": 743.5,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=743s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=743s",
+      "file": "video/frames/F000743500.jpg"
     },
     "F001093500": {
       "requested_seconds": 1093.5,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1093s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1093s",
+      "file": "video/frames/F001093500.jpg"
     },
     "F001146500": {
       "requested_seconds": 1146.5,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1146s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1146s",
+      "file": "video/frames/F001146500.jpg"
     },
     "F001147500": {
       "requested_seconds": 1147.5,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1147s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1147s",
+      "file": "video/frames/F001147500.jpg"
     },
     "F001241500": {
       "requested_seconds": 1241.5,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1241s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1241s",
+      "file": "video/frames/F001241500.jpg"
     },
     "F001272500": {
       "requested_seconds": 1272.5,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1272s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1272s",
+      "file": "video/frames/F001272500.jpg"
     },
     "F001273500": {
       "requested_seconds": 1273.5,
-      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1273s"
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1273s",
+      "file": "video/frames/F001273500.jpg"
+    },
+    "F001357000": {
+      "requested_seconds": 1357,
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1357s",
+      "file": "video/frames/F001357000.jpg"
+    },
+    "F001360000": {
+      "requested_seconds": 1360,
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1360s",
+      "file": "video/frames/F001360000.jpg"
+    },
+    "F001365000": {
+      "requested_seconds": 1365,
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1365s",
+      "file": "video/frames/F001365000.jpg"
+    },
+    "F001370000": {
+      "requested_seconds": 1370,
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1370s",
+      "file": "video/frames/F001370000.jpg"
+    },
+    "F001375000": {
+      "requested_seconds": 1375,
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1375s",
+      "file": "video/frames/F001375000.jpg"
+    },
+    "F001380000": {
+      "requested_seconds": 1380,
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1380s",
+      "file": "video/frames/F001380000.jpg"
+    },
+    "F001385000": {
+      "requested_seconds": 1385,
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1385s",
+      "file": "video/frames/F001385000.jpg"
+    },
+    "F001390000": {
+      "requested_seconds": 1390,
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1390s",
+      "file": "video/frames/F001390000.jpg"
+    },
+    "F001395000": {
+      "requested_seconds": 1395,
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1395s",
+      "file": "video/frames/F001395000.jpg"
+    },
+    "F001400000": {
+      "requested_seconds": 1400,
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1400s",
+      "file": "video/frames/F001400000.jpg"
+    },
+    "F001405000": {
+      "requested_seconds": 1405,
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1405s",
+      "file": "video/frames/F001405000.jpg"
+    },
+    "F001409500": {
+      "requested_seconds": 1409.5,
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1409s",
+      "file": "video/frames/F001409500.jpg"
+    },
+    "F001410000": {
+      "requested_seconds": 1410,
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1410s",
+      "file": "video/frames/F001410000.jpg"
+    },
+    "F001415000": {
+      "requested_seconds": 1415,
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1415s",
+      "file": "video/frames/F001415000.jpg"
+    },
+    "F001420000": {
+      "requested_seconds": 1420,
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1420s",
+      "file": "video/frames/F001420000.jpg"
+    },
+    "F001423000": {
+      "requested_seconds": 1423,
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1423s",
+      "file": "video/frames/F001423000.jpg"
+    },
+    "F001425000": {
+      "requested_seconds": 1425,
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1425s",
+      "file": "video/frames/F001425000.jpg"
+    },
+    "F001430000": {
+      "requested_seconds": 1430,
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1430s",
+      "file": "video/frames/F001430000.jpg"
+    },
+    "F001435000": {
+      "requested_seconds": 1435,
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1435s",
+      "file": "video/frames/F001435000.jpg"
+    },
+    "F001439000": {
+      "requested_seconds": 1439,
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1439s",
+      "file": "video/frames/F001439000.jpg"
+    },
+    "F001440000": {
+      "requested_seconds": 1440,
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1440s",
+      "file": "video/frames/F001440000.jpg"
+    },
+    "F001442000": {
+      "requested_seconds": 1442,
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1442s",
+      "file": "video/frames/F001442000.jpg"
+    },
+    "F001445000": {
+      "requested_seconds": 1445,
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1445s",
+      "file": "video/frames/F001445000.jpg"
+    },
+    "F001450000": {
+      "requested_seconds": 1450,
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1450s",
+      "file": "video/frames/F001450000.jpg"
+    },
+    "F001455000": {
+      "requested_seconds": 1455,
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1455s",
+      "file": "video/frames/F001455000.jpg"
+    },
+    "F001460000": {
+      "requested_seconds": 1460,
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1460s",
+      "file": "video/frames/F001460000.jpg"
+    },
+    "F001465000": {
+      "requested_seconds": 1465,
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1465s",
+      "file": "video/frames/F001465000.jpg"
+    },
+    "F001470000": {
+      "requested_seconds": 1470,
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1470s",
+      "file": "video/frames/F001470000.jpg"
+    },
+    "F001475000": {
+      "requested_seconds": 1475,
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1475s",
+      "file": "video/frames/F001475000.jpg"
+    },
+    "F001480000": {
+      "requested_seconds": 1480,
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1480s",
+      "file": "video/frames/F001480000.jpg"
+    },
+    "F001485000": {
+      "requested_seconds": 1485,
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1485s",
+      "file": "video/frames/F001485000.jpg"
+    },
+    "F001487000": {
+      "requested_seconds": 1487,
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1487s",
+      "file": "video/frames/F001487000.jpg"
+    },
+    "F001490000": {
+      "requested_seconds": 1490,
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1490s",
+      "file": "video/frames/F001490000.jpg"
+    },
+    "F001495000": {
+      "requested_seconds": 1495,
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1495s",
+      "file": "video/frames/F001495000.jpg"
+    },
+    "F001500000": {
+      "requested_seconds": 1500,
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1500s",
+      "file": "video/frames/F001500000.jpg"
+    },
+    "F001501500": {
+      "requested_seconds": 1501.5,
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1501s",
+      "file": "video/frames/F001501500.jpg"
+    },
+    "F001505000": {
+      "requested_seconds": 1505,
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1505s",
+      "file": "video/frames/F001505000.jpg"
+    },
+    "F001510000": {
+      "requested_seconds": 1510,
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1510s",
+      "file": "video/frames/F001510000.jpg"
+    },
+    "F001515000": {
+      "requested_seconds": 1515,
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1515s",
+      "file": "video/frames/F001515000.jpg"
+    },
+    "F001517000": {
+      "requested_seconds": 1517,
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1517s",
+      "file": "video/frames/F001517000.jpg"
+    },
+    "F001519000": {
+      "requested_seconds": 1519,
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1519s",
+      "file": "video/frames/F001519000.jpg"
+    },
+    "F001520000": {
+      "requested_seconds": 1520,
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1520s",
+      "file": "video/frames/F001520000.jpg"
+    },
+    "F001522000": {
+      "requested_seconds": 1522,
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1522s",
+      "file": "video/frames/F001522000.jpg"
+    },
+    "F001525000": {
+      "requested_seconds": 1525,
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1525s",
+      "file": "video/frames/F001525000.jpg"
+    },
+    "F001530000": {
+      "requested_seconds": 1530,
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1530s",
+      "file": "video/frames/F001530000.jpg"
+    },
+    "F001534000": {
+      "requested_seconds": 1534,
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1534s",
+      "file": "video/frames/F001534000.jpg"
+    },
+    "F001535000": {
+      "requested_seconds": 1535,
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1535s",
+      "file": "video/frames/F001535000.jpg"
+    },
+    "F001536000": {
+      "requested_seconds": 1536,
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1536s",
+      "file": "video/frames/F001536000.jpg"
+    },
+    "F001538000": {
+      "requested_seconds": 1538,
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1538s",
+      "file": "video/frames/F001538000.jpg"
+    },
+    "F001540000": {
+      "requested_seconds": 1540,
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1540s",
+      "file": "video/frames/F001540000.jpg"
+    },
+    "F001541000": {
+      "requested_seconds": 1541,
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1541s",
+      "file": "video/frames/F001541000.jpg"
+    },
+    "F001545000": {
+      "requested_seconds": 1545,
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1545s",
+      "file": "video/frames/F001545000.jpg"
+    },
+    "F001550000": {
+      "requested_seconds": 1550,
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1550s",
+      "file": "video/frames/F001550000.jpg"
+    },
+    "F001555000": {
+      "requested_seconds": 1555,
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1555s",
+      "file": "video/frames/F001555000.jpg"
+    },
+    "F001560000": {
+      "requested_seconds": 1560,
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1560s",
+      "file": "video/frames/F001560000.jpg"
+    },
+    "F001565000": {
+      "requested_seconds": 1565,
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1565s",
+      "file": "video/frames/F001565000.jpg"
+    },
+    "F001568000": {
+      "requested_seconds": 1568,
+      "link": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1568s",
+      "file": "video/frames/F001568000.jpg"
     }
   },
-  "note": "Кадры и субтитры оставлены локально. ID служат указателями времени."
+  "note": "Общий звук записи в синхронных MP4. Полный исходный файл и расшифровка не включены.",
+  "audio_tracks": [
+    {
+      "number": 0,
+      "stream_index": 1,
+      "channels": 2,
+      "sample_rate": 44100
+    }
+  ],
+  "examples": [
+    {
+      "id": "01",
+      "title": "Письмо от мамы",
+      "card": "../Механики/01 Письмо от мамы/card.md",
+      "clips": [
+        {
+          "file": "../Механики/01 Письмо от мамы/event.mp4",
+          "start": 42,
+          "end": 49
+        },
+        {
+          "file": "../Механики/01 Письмо от мамы/compare.mp4",
+          "start": 60,
+          "end": 67
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "Первые десять шаров",
+      "card": "../Механики/02 Первые десять шаров/card.md",
+      "clips": [
+        {
+          "file": "../Механики/02 Первые десять шаров/event.mp4",
+          "start": 62,
+          "end": 69
+        },
+        {
+          "file": "../Механики/02 Первые десять шаров/compare.mp4",
+          "start": 134,
+          "end": 141
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Помощь на чужой карте",
+      "card": "../Механики/03 Помощь на чужой карте/card.md",
+      "clips": [
+        {
+          "file": "../Механики/03 Помощь на чужой карте/event.mp4",
+          "start": 87,
+          "end": 94
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Ручной подбор",
+      "card": "../Механики/04 Ручной подбор/card.md",
+      "clips": [
+        {
+          "file": "../Механики/04 Ручной подбор/event.mp4",
+          "start": 133,
+          "end": 138
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Маркер первой сдачи",
+      "card": "../Механики/05 Маркер первой сдачи/card.md",
+      "clips": [
+        {
+          "file": "../Механики/05 Маркер первой сдачи/event.mp4",
+          "start": 138,
+          "end": 144
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Предел рук",
+      "card": "../Механики/06 Предел рук/card.md",
+      "clips": [
+        {
+          "file": "../Механики/06 Предел рук/event.mp4",
+          "start": 152,
+          "end": 158
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Продажа в корзину",
+      "card": "../Механики/07 Продажа в корзину/card.md",
+      "clips": [
+        {
+          "file": "../Механики/07 Продажа в корзину/event.mp4",
+          "start": 155,
+          "end": 162
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Два баланса помощника",
+      "card": "../Механики/08 Два баланса помощника/card.md",
+      "clips": [
+        {
+          "file": "../Механики/08 Два баланса помощника/event.mp4",
+          "start": 162,
+          "end": 168
+        },
+        {
+          "file": "../Механики/08 Два баланса помощника/compare.mp4",
+          "start": 1532,
+          "end": 1539
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "title": "Подсветка улучшений",
+      "card": "../Механики/09 Подсветка улучшений/card.md",
+      "clips": [
+        {
+          "file": "../Механики/09 Подсветка улучшений/event.mp4",
+          "start": 159,
+          "end": 164
+        },
+        {
+          "file": "../Механики/09 Подсветка улучшений/compare.mp4",
+          "start": 173,
+          "end": 179
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "title": "Быстрые слоты",
+      "card": "../Механики/10 Быстрые слоты/card.md",
+      "clips": [
+        {
+          "file": "../Механики/10 Быстрые слоты/event.mp4",
+          "start": 178,
+          "end": 184
+        },
+        {
+          "file": "../Механики/10 Быстрые слоты/compare.mp4",
+          "start": 248,
+          "end": 254
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "title": "Захват Grabber Claw",
+      "card": "../Механики/11 Захват Grabber Claw/card.md",
+      "clips": [
+        {
+          "file": "../Механики/11 Захват Grabber Claw/event.mp4",
+          "start": 187,
+          "end": 194
+        },
+        {
+          "file": "../Механики/11 Захват Grabber Claw/compare.mp4",
+          "start": 218,
+          "end": 222
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "title": "Покупка вместимости",
+      "card": "../Механики/12 Покупка вместимости/card.md",
+      "clips": [
+        {
+          "file": "../Механики/12 Покупка вместимости/event.mp4",
+          "start": 217,
+          "end": 224
+        },
+        {
+          "file": "../Механики/12 Покупка вместимости/compare.mp4",
+          "start": 233,
+          "end": 238
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "title": "Рост тары",
+      "card": "../Механики/13 Рост тары/card.md",
+      "clips": [
+        {
+          "file": "../Механики/13 Рост тары/event.mp4",
+          "start": 232,
+          "end": 238
+        },
+        {
+          "file": "../Механики/13 Рост тары/compare.mp4",
+          "start": 1271,
+          "end": 1276
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "title": "Широкий совок",
+      "card": "../Механики/14 Широкий совок/card.md",
+      "clips": [
+        {
+          "file": "../Механики/14 Широкий совок/event.mp4",
+          "start": 247,
+          "end": 254
+        },
+        {
+          "file": "../Механики/14 Широкий совок/compare.mp4",
+          "start": 348,
+          "end": 353
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "title": "Завершение спальни",
+      "card": "../Механики/15 Завершение спальни/card.md",
+      "clips": [
+        {
+          "file": "../Механики/15 Завершение спальни/event.mp4",
+          "start": 267,
+          "end": 274
+        },
+        {
+          "file": "../Механики/15 Завершение спальни/compare.mp4",
+          "start": 292,
+          "end": 298
+        }
+      ]
+    },
+    {
+      "id": "16",
+      "title": "Ролик за удвоение",
+      "card": "../Механики/16 Ролик за удвоение/card.md",
+      "clips": [
+        {
+          "file": "../Механики/16 Ролик за удвоение/event.mp4",
+          "start": 269,
+          "end": 274
+        },
+        {
+          "file": "../Механики/16 Ролик за удвоение/compare.mp4",
+          "start": 518,
+          "end": 524
+        }
+      ]
+    },
+    {
+      "id": "17",
+      "title": "Новый тариф на этаже",
+      "card": "../Механики/17 Новый тариф на этаже/card.md",
+      "clips": [
+        {
+          "file": "../Механики/17 Новый тариф на этаже/event.mp4",
+          "start": 292,
+          "end": 299
+        },
+        {
+          "file": "../Механики/17 Новый тариф на этаже/compare.mp4",
+          "start": 163,
+          "end": 168
+        }
+      ]
+    },
+    {
+      "id": "18",
+      "title": "Сравнение с NEXT",
+      "card": "../Механики/18 Сравнение с NEXT/card.md",
+      "clips": [
+        {
+          "file": "../Механики/18 Сравнение с NEXT/event.mp4",
+          "start": 348,
+          "end": 353
+        },
+        {
+          "file": "../Механики/18 Сравнение с NEXT/compare.mp4",
+          "start": 438,
+          "end": 443
+        }
+      ]
+    },
+    {
+      "id": "19",
+      "title": "Смена единицы мощности",
+      "card": "../Механики/19 Смена единицы мощности/card.md",
+      "clips": [
+        {
+          "file": "../Механики/19 Смена единицы мощности/event.mp4",
+          "start": 352,
+          "end": 358
+        },
+        {
+          "file": "../Механики/19 Смена единицы мощности/compare.mp4",
+          "start": 438,
+          "end": 443
+        }
+      ]
+    },
+    {
+      "id": "20",
+      "title": "Разгрузка в сундук",
+      "card": "../Механики/20 Разгрузка в сундук/card.md",
+      "clips": [
+        {
+          "file": "../Механики/20 Разгрузка в сундук/event.mp4",
+          "start": 367,
+          "end": 373
+        }
+      ]
+    },
+    {
+      "id": "21",
+      "title": "Покупка у предмета",
+      "card": "../Механики/21 Покупка у предмета/card.md",
+      "clips": [
+        {
+          "file": "../Механики/21 Покупка у предмета/event.mp4",
+          "start": 392,
+          "end": 399
+        },
+        {
+          "file": "../Механики/21 Покупка у предмета/compare.mp4",
+          "start": 348,
+          "end": 353
+        }
+      ]
+    },
+    {
+      "id": "22",
+      "title": "Приглашение друзей",
+      "card": "../Механики/22 Приглашение друзей/card.md",
+      "clips": [
+        {
+          "file": "../Механики/22 Приглашение друзей/event.mp4",
+          "start": 398,
+          "end": 403
+        }
+      ]
+    },
+    {
+      "id": "23",
+      "title": "Мини-пылесос",
+      "card": "../Механики/23 Мини-пылесос/card.md",
+      "clips": [
+        {
+          "file": "../Механики/23 Мини-пылесос/event.mp4",
+          "start": 409,
+          "end": 417
+        },
+        {
+          "file": "../Механики/23 Мини-пылесос/compare.mp4",
+          "start": 438,
+          "end": 443
+        }
+      ]
+    },
+    {
+      "id": "24",
+      "title": "Увеличение рюкзака",
+      "card": "../Механики/24 Увеличение рюкзака/card.md",
+      "clips": [
+        {
+          "file": "../Механики/24 Увеличение рюкзака/event.mp4",
+          "start": 422,
+          "end": 429
+        },
+        {
+          "file": "../Механики/24 Увеличение рюкзака/compare.mp4",
+          "start": 568,
+          "end": 573
+        }
+      ]
+    },
+    {
+      "id": "25",
+      "title": "Скорость перемещения",
+      "card": "../Механики/25 Скорость перемещения/card.md",
+      "clips": [
+        {
+          "file": "../Механики/25 Скорость перемещения/event.mp4",
+          "start": 482,
+          "end": 488
+        }
+      ]
+    },
+    {
+      "id": "26",
+      "title": "Усиление захвата",
+      "card": "../Механики/26 Усиление захвата/card.md",
+      "clips": [
+        {
+          "file": "../Механики/26 Усиление захвата/event.mp4",
+          "start": 487,
+          "end": 493
+        },
+        {
+          "file": "../Механики/26 Усиление захвата/compare.mp4",
+          "start": 942,
+          "end": 948
+        }
+      ]
+    },
+    {
+      "id": "27",
+      "title": "Общая цель нескольких комнат",
+      "card": "../Механики/27 Общая цель нескольких комнат/card.md",
+      "clips": [
+        {
+          "file": "../Механики/27 Общая цель нескольких комнат/event.mp4",
+          "start": 516,
+          "end": 524
+        },
+        {
+          "file": "../Механики/27 Общая цель нескольких комнат/compare.mp4",
+          "start": 493,
+          "end": 498
+        }
+      ]
+    },
+    {
+      "id": "28",
+      "title": "Барьер на лестнице",
+      "card": "../Механики/28 Барьер на лестнице/card.md",
+      "clips": [
+        {
+          "file": "../Механики/28 Барьер на лестнице/event.mp4",
+          "start": 527,
+          "end": 534
+        },
+        {
+          "file": "../Механики/28 Барьер на лестнице/compare.mp4",
+          "start": 537,
+          "end": 543
+        }
+      ]
+    },
+    {
+      "id": "29",
+      "title": "Редкий теннисный мяч",
+      "card": "../Механики/29 Редкий теннисный мяч/card.md",
+      "clips": [
+        {
+          "file": "../Механики/29 Редкий теннисный мяч/event.mp4",
+          "start": 597,
+          "end": 603
+        },
+        {
+          "file": "../Механики/29 Редкий теннисный мяч/compare.mp4",
+          "start": 1531,
+          "end": 1537
+        }
+      ]
+    },
+    {
+      "id": "30",
+      "title": "Бак на колёсах",
+      "card": "../Механики/30 Бак на колёсах/card.md",
+      "clips": [
+        {
+          "file": "../Механики/30 Бак на колёсах/event.mp4",
+          "start": 598,
+          "end": 606
+        }
+      ]
+    },
+    {
+      "id": "31",
+      "title": "Бесплатный подарок",
+      "card": "../Механики/31 Бесплатный подарок/card.md",
+      "clips": [
+        {
+          "file": "../Механики/31 Бесплатный подарок/event.mp4",
+          "start": 598,
+          "end": 603
+        },
+        {
+          "file": "../Механики/31 Бесплатный подарок/compare.mp4",
+          "start": 832,
+          "end": 838
+        }
+      ]
+    },
+    {
+      "id": "32",
+      "title": "Турбопылесос",
+      "card": "../Механики/32 Турбопылесос/card.md",
+      "clips": [
+        {
+          "file": "../Механики/32 Турбопылесос/event.mp4",
+          "start": 603,
+          "end": 609
+        },
+        {
+          "file": "../Механики/32 Турбопылесос/compare.mp4",
+          "start": 642,
+          "end": 648
+        }
+      ]
+    },
+    {
+      "id": "33",
+      "title": "Дальность захвата",
+      "card": "../Механики/33 Дальность захвата/card.md",
+      "clips": [
+        {
+          "file": "../Механики/33 Дальность захвата/event.mp4",
+          "start": 642,
+          "end": 648
+        },
+        {
+          "file": "../Механики/33 Дальность захвата/compare.mp4",
+          "start": 942,
+          "end": 948
+        }
+      ]
+    },
+    {
+      "id": "34",
+      "title": "Бесконечная сумка",
+      "card": "../Механики/34 Бесконечная сумка/card.md",
+      "clips": [
+        {
+          "file": "../Механики/34 Бесконечная сумка/event.mp4",
+          "start": 652,
+          "end": 658
+        },
+        {
+          "file": "../Механики/34 Бесконечная сумка/compare.mp4",
+          "start": 603,
+          "end": 608
+        }
+      ]
+    },
+    {
+      "id": "35",
+      "title": "Нижний этаж и гараж",
+      "card": "../Механики/35 Нижний этаж и гараж/card.md",
+      "clips": [
+        {
+          "file": "../Механики/35 Нижний этаж и гараж/event.mp4",
+          "start": 686,
+          "end": 694
+        },
+        {
+          "file": "../Механики/35 Нижний этаж и гараж/compare.mp4",
+          "start": 717,
+          "end": 723
+        }
+      ]
+    },
+    {
+      "id": "36",
+      "title": "Дорожка до выхода",
+      "card": "../Механики/36 Дорожка до выхода/card.md",
+      "clips": [
+        {
+          "file": "../Механики/36 Дорожка до выхода/event.mp4",
+          "start": 698,
+          "end": 705
+        },
+        {
+          "file": "../Механики/36 Дорожка до выхода/compare.mp4",
+          "start": 712,
+          "end": 718
+        }
+      ]
+    },
+    {
+      "id": "37",
+      "title": "Расчистка вокруг машины",
+      "card": "../Механики/37 Расчистка вокруг машины/card.md",
+      "clips": [
+        {
+          "file": "../Механики/37 Расчистка вокруг машины/event.mp4",
+          "start": 722,
+          "end": 729
+        },
+        {
+          "file": "../Механики/37 Расчистка вокруг машины/compare.mp4",
+          "start": 742,
+          "end": 748
+        }
+      ]
+    },
+    {
+      "id": "38",
+      "title": "Неполная партия",
+      "card": "../Механики/38 Неполная партия/card.md",
+      "clips": [
+        {
+          "file": "../Механики/38 Неполная партия/event.mp4",
+          "start": 740,
+          "end": 745
+        }
+      ]
+    },
+    {
+      "id": "39",
+      "title": "Стартовый комплект",
+      "card": "../Механики/39 Стартовый комплект/card.md",
+      "clips": [
+        {
+          "file": "../Механики/39 Стартовый комплект/event.mp4",
+          "start": 740,
+          "end": 746
+        }
+      ]
+    },
+    {
+      "id": "40",
+      "title": "Выход на задний двор",
+      "card": "../Механики/40 Выход на задний двор/card.md",
+      "clips": [
+        {
+          "file": "../Механики/40 Выход на задний двор/event.mp4",
+          "start": 762,
+          "end": 769
+        },
+        {
+          "file": "../Механики/40 Выход на задний двор/compare.mp4",
+          "start": 772,
+          "end": 779
+        }
+      ]
+    },
+    {
+      "id": "41",
+      "title": "Управление питомцем",
+      "card": "../Механики/41 Управление питомцем/card.md",
+      "clips": [
+        {
+          "file": "../Механики/41 Управление питомцем/event.mp4",
+          "start": 772,
+          "end": 779
+        },
+        {
+          "file": "../Механики/41 Управление питомцем/compare.mp4",
+          "start": 793,
+          "end": 798
+        }
+      ]
+    },
+    {
+      "id": "42",
+      "title": "Состав команды питомцев",
+      "card": "../Механики/42 Состав команды питомцев/card.md",
+      "clips": [
+        {
+          "file": "../Механики/42 Состав команды питомцев/event.mp4",
+          "start": 792,
+          "end": 799
+        },
+        {
+          "file": "../Механики/42 Состав команды питомцев/compare.mp4",
+          "start": 1102,
+          "end": 1108
+        }
+      ]
+    },
+    {
+      "id": "43",
+      "title": "Прыжок на кучу",
+      "card": "../Механики/43 Прыжок на кучу/card.md",
+      "clips": [
+        {
+          "file": "../Механики/43 Прыжок на кучу/event.mp4",
+          "start": 793,
+          "end": 799
+        },
+        {
+          "file": "../Механики/43 Прыжок на кучу/compare.mp4",
+          "start": 1212,
+          "end": 1219
+        }
+      ]
+    },
+    {
+      "id": "44",
+      "title": "Переключение курсора",
+      "card": "../Механики/44 Переключение курсора/card.md",
+      "clips": [
+        {
+          "file": "../Механики/44 Переключение курсора/event.mp4",
+          "start": 807,
+          "end": 813
+        },
+        {
+          "file": "../Механики/44 Переключение курсора/compare.mp4",
+          "start": 827,
+          "end": 833
+        }
+      ]
+    },
+    {
+      "id": "45",
+      "title": "Уличная точка продажи",
+      "card": "../Механики/45 Уличная точка продажи/card.md",
+      "clips": [
+        {
+          "file": "../Механики/45 Уличная точка продажи/event.mp4",
+          "start": 832,
+          "end": 839
+        },
+        {
+          "file": "../Механики/45 Уличная точка продажи/compare.mp4",
+          "start": 927,
+          "end": 933
+        }
+      ]
+    },
+    {
+      "id": "46",
+      "title": "Витрина ускорителей",
+      "card": "../Механики/46 Витрина ускорителей/card.md",
+      "clips": [
+        {
+          "file": "../Механики/46 Витрина ускорителей/event.mp4",
+          "start": 833,
+          "end": 839
+        }
+      ]
+    },
+    {
+      "id": "47",
+      "title": "Возврат потерянной вещи",
+      "card": "../Механики/47 Возврат потерянной вещи/card.md",
+      "clips": [
+        {
+          "file": "../Механики/47 Возврат потерянной вещи/event.mp4",
+          "start": 882,
+          "end": 889
+        }
+      ]
+    },
+    {
+      "id": "48",
+      "title": "Уборка чаши бассейна",
+      "card": "../Механики/48 Уборка чаши бассейна/card.md",
+      "clips": [
+        {
+          "file": "../Механики/48 Уборка чаши бассейна/event.mp4",
+          "start": 981,
+          "end": 989
+        },
+        {
+          "file": "../Механики/48 Уборка чаши бассейна/compare.mp4",
+          "start": 907,
+          "end": 914
+        }
+      ]
+    },
+    {
+      "id": "49",
+      "title": "Подсказка по типу тары",
+      "card": "../Механики/49 Подсказка по типу тары/card.md",
+      "clips": [
+        {
+          "file": "../Механики/49 Подсказка по типу тары/event.mp4",
+          "start": 927,
+          "end": 933
+        },
+        {
+          "file": "../Механики/49 Подсказка по типу тары/compare.mp4",
+          "start": 907,
+          "end": 913
+        }
+      ]
+    },
+    {
+      "id": "50",
+      "title": "Оценка времени накопления",
+      "card": "../Механики/50 Оценка времени накопления/card.md",
+      "clips": [
+        {
+          "file": "../Механики/50 Оценка времени накопления/event.mp4",
+          "start": 942,
+          "end": 948
+        },
+        {
+          "file": "../Механики/50 Оценка времени накопления/compare.mp4",
+          "start": 353,
+          "end": 358
+        }
+      ]
+    },
+    {
+      "id": "51",
+      "title": "Проверка за сараем",
+      "card": "../Механики/51 Проверка за сараем/card.md",
+      "clips": [
+        {
+          "file": "../Механики/51 Проверка за сараем/event.mp4",
+          "start": 997,
+          "end": 1004
+        }
+      ]
+    },
+    {
+      "id": "52",
+      "title": "Общая сдача двора",
+      "card": "../Механики/52 Общая сдача двора/card.md",
+      "clips": [
+        {
+          "file": "../Механики/52 Общая сдача двора/event.mp4",
+          "start": 1047,
+          "end": 1056
+        }
+      ]
+    },
+    {
+      "id": "53",
+      "title": "Разгрузка перед домом",
+      "card": "../Механики/53 Разгрузка перед домом/card.md",
+      "clips": [
+        {
+          "file": "../Механики/53 Разгрузка перед домом/event.mp4",
+          "start": 1091,
+          "end": 1097
+        }
+      ]
+    },
+    {
+      "id": "54",
+      "title": "Рост питомца",
+      "card": "../Механики/54 Рост питомца/card.md",
+      "clips": [
+        {
+          "file": "../Механики/54 Рост питомца/event.mp4",
+          "start": 1102,
+          "end": 1109
+        },
+        {
+          "file": "../Механики/54 Рост питомца/compare.mp4",
+          "start": 1212,
+          "end": 1218
+        }
+      ]
+    },
+    {
+      "id": "55",
+      "title": "Доступность по балансу",
+      "card": "../Механики/55 Доступность по балансу/card.md",
+      "clips": [
+        {
+          "file": "../Механики/55 Доступность по балансу/event.mp4",
+          "start": 1107,
+          "end": 1114
+        },
+        {
+          "file": "../Механики/55 Доступность по балансу/compare.mp4",
+          "start": 943,
+          "end": 948
+        }
+      ]
+    },
+    {
+      "id": "56",
+      "title": "Находка напарника",
+      "card": "../Механики/56 Находка напарника/card.md",
+      "clips": [
+        {
+          "file": "../Механики/56 Находка напарника/event.mp4",
+          "start": 1117,
+          "end": 1124
+        }
+      ]
+    },
+    {
+      "id": "57",
+      "title": "Указатель оставшихся шаров",
+      "card": "../Механики/57 Указатель оставшихся шаров/card.md",
+      "clips": [
+        {
+          "file": "../Механики/57 Указатель оставшихся шаров/event.mp4",
+          "start": 1144,
+          "end": 1149
+        },
+        {
+          "file": "../Механики/57 Указатель оставшихся шаров/compare.mp4",
+          "start": 247,
+          "end": 253
+        }
+      ]
+    },
+    {
+      "id": "58",
+      "title": "Покупка через нижнюю панель",
+      "card": "../Механики/58 Покупка через нижнюю панель/card.md",
+      "clips": [
+        {
+          "file": "../Механики/58 Покупка через нижнюю панель/event.mp4",
+          "start": 1145,
+          "end": 1151
+        },
+        {
+          "file": "../Механики/58 Покупка через нижнюю панель/compare.mp4",
+          "start": 1153,
+          "end": 1158
+        }
+      ]
+    },
+    {
+      "id": "59",
+      "title": "Возврат за Mega Vacuum",
+      "card": "../Механики/59 Возврат за Mega Vacuum/card.md",
+      "clips": [
+        {
+          "file": "../Механики/59 Возврат за Mega Vacuum/event.mp4",
+          "start": 1167,
+          "end": 1174
+        },
+        {
+          "file": "../Механики/59 Возврат за Mega Vacuum/compare.mp4",
+          "start": 1177,
+          "end": 1183
+        }
+      ]
+    },
+    {
+      "id": "60",
+      "title": "Открытие улицы",
+      "card": "../Механики/60 Открытие улицы/card.md",
+      "clips": [
+        {
+          "file": "../Механики/60 Открытие улицы/event.mp4",
+          "start": 1197,
+          "end": 1204
+        },
+        {
+          "file": "../Механики/60 Открытие улицы/compare.mp4",
+          "start": 1212,
+          "end": 1218
+        }
+      ]
+    },
+    {
+      "id": "61",
+      "title": "Обратная связь авторам",
+      "card": "../Механики/61 Обратная связь авторам/card.md",
+      "clips": [
+        {
+          "file": "../Механики/61 Обратная связь авторам/event.mp4",
+          "start": 1202,
+          "end": 1208
+        },
+        {
+          "file": "../Механики/61 Обратная связь авторам/compare.mp4",
+          "start": 1531,
+          "end": 1538
+        }
+      ]
+    },
+    {
+      "id": "62",
+      "title": "Предпросмотр Black Hole",
+      "card": "../Механики/62 Предпросмотр Black Hole/card.md",
+      "clips": [
+        {
+          "file": "../Механики/62 Предпросмотр Black Hole/event.mp4",
+          "start": 1227,
+          "end": 1233
+        },
+        {
+          "file": "../Механики/62 Предпросмотр Black Hole/compare.mp4",
+          "start": 717,
+          "end": 723
+        }
+      ]
+    },
+    {
+      "id": "63",
+      "title": "Мусоровоз как приёмник",
+      "card": "../Механики/63 Мусоровоз как приёмник/card.md",
+      "clips": [
+        {
+          "file": "../Механики/63 Мусоровоз как приёмник/event.mp4",
+          "start": 1239,
+          "end": 1245
+        },
+        {
+          "file": "../Механики/63 Мусоровоз как приёмник/compare.mp4",
+          "start": 1270,
+          "end": 1275
+        }
+      ]
+    },
+    {
+      "id": "64",
+      "title": "Проверка полной продажи",
+      "card": "../Механики/64 Проверка полной продажи/card.md",
+      "clips": [
+        {
+          "file": "../Механики/64 Проверка полной продажи/event.mp4",
+          "start": 1270,
+          "end": 1276
+        }
+      ]
+    },
+    {
+      "id": "65",
+      "title": "Переход в парк",
+      "card": "../Механики/65 Переход в парк/card.md",
+      "clips": [
+        {
+          "file": "../Механики/65 Переход в парк/event.mp4",
+          "start": 1317,
+          "end": 1324
+        },
+        {
+          "file": "../Механики/65 Переход в парк/compare.mp4",
+          "start": 1332,
+          "end": 1338
+        }
+      ]
+    },
+    {
+      "id": "66",
+      "title": "Поиск дорожек в парке",
+      "card": "../Механики/66 Поиск дорожек в парке/card.md",
+      "clips": [
+        {
+          "file": "../Механики/66 Поиск дорожек в парке/event.mp4",
+          "start": 1437,
+          "end": 1445
+        },
+        {
+          "file": "../Механики/66 Поиск дорожек в парке/compare.mp4",
+          "start": 1337,
+          "end": 1344
+        }
+      ]
+    },
+    {
+      "id": "67",
+      "title": "Семейная фотография",
+      "card": "../Механики/67 Семейная фотография/card.md",
+      "clips": [
+        {
+          "file": "../Механики/67 Семейная фотография/event.mp4",
+          "start": 1421,
+          "end": 1428
+        },
+        {
+          "file": "../Механики/67 Семейная фотография/compare.mp4",
+          "start": 1416,
+          "end": 1421
+        }
+      ]
+    },
+    {
+      "id": "68",
+      "title": "Последний инструмент",
+      "card": "../Механики/68 Последний инструмент/card.md",
+      "clips": [
+        {
+          "file": "../Механики/68 Последний инструмент/event.mp4",
+          "start": 1498,
+          "end": 1504
+        },
+        {
+          "file": "../Механики/68 Последний инструмент/compare.mp4",
+          "start": 1484,
+          "end": 1491
+        }
+      ]
+    },
+    {
+      "id": "69",
+      "title": "Полная уборка карты",
+      "card": "../Механики/69 Полная уборка карты/card.md",
+      "clips": [
+        {
+          "file": "../Механики/69 Полная уборка карты/event.mp4",
+          "start": 1515,
+          "end": 1523
+        },
+        {
+          "file": "../Механики/69 Полная уборка карты/compare.mp4",
+          "start": 1508,
+          "end": 1513
+        }
+      ]
+    },
+    {
+      "id": "70",
+      "title": "Пролёт по результату",
+      "card": "../Механики/70 Пролёт по результату/card.md",
+      "clips": [
+        {
+          "file": "../Механики/70 Пролёт по результату/event.mp4",
+          "start": 1521,
+          "end": 1531
+        }
+      ]
+    },
+    {
+      "id": "71",
+      "title": "Досбор после победы",
+      "card": "../Механики/71 Досбор после победы/card.md",
+      "clips": [
+        {
+          "file": "../Механики/71 Досбор после победы/event.mp4",
+          "start": 1532,
+          "end": 1537
+        },
+        {
+          "file": "../Механики/71 Досбор после победы/compare.mp4",
+          "start": 1517,
+          "end": 1523
+        }
+      ]
+    },
+    {
+      "id": "72",
+      "title": "Время команды и рекорд",
+      "card": "../Механики/72 Время команды и рекорд/card.md",
+      "clips": [
+        {
+          "file": "../Механики/72 Время команды и рекорд/event.mp4",
+          "start": 1533,
+          "end": 1537
+        }
+      ]
+    },
+    {
+      "id": "73",
+      "title": "Следующая карта BloxMart",
+      "card": "../Механики/73 Следующая карта BloxMart/card.md",
+      "clips": [
+        {
+          "file": "../Механики/73 Следующая карта BloxMart/event.mp4",
+          "start": 1532,
+          "end": 1537
+        },
+        {
+          "file": "../Механики/73 Следующая карта BloxMart/compare.mp4",
+          "start": 1536,
+          "end": 1541
+        }
+      ]
+    },
+    {
+      "id": "74",
+      "title": "Бонус и ожидание хозяина",
+      "card": "../Механики/74 Бонус и ожидание хозяина/card.md",
+      "clips": [
+        {
+          "file": "../Механики/74 Бонус и ожидание хозяина/event.mp4",
+          "start": 1535,
+          "end": 1542
+        },
+        {
+          "file": "../Механики/74 Бонус и ожидание хозяина/compare.mp4",
+          "start": 1533,
+          "end": 1536
+        }
+      ]
+    }
+  ]
 }

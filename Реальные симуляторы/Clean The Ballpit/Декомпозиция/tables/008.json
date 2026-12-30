@@ -1,0 +1,137 @@
+[
+ {
+  "segment": "S0001",
+  "status": "reviewed",
+  "notes": "Вступление ведущих, в 00:45 записка от Mom"
+ },
+ {
+  "segment": "S0002",
+  "status": "reviewed",
+  "notes": "Обучение, шары в спальне и за стеклом, захват и совок"
+ },
+ {
+  "segment": "S0003",
+  "status": "reviewed",
+  "notes": "Шкаф, десять шаров, полные руки, первая продажа и подсказка B"
+ },
+ {
+  "segment": "S0004",
+  "status": "reviewed",
+  "notes": "Клещи, расширение тары, отдельные балансы"
+ },
+ {
+  "segment": "S0005",
+  "status": "reviewed",
+  "notes": "Совок, остатки в углах, медаль Bedroom, новая дверь"
+ },
+ {
+  "segment": "S0006",
+  "status": "reviewed",
+  "notes": "Коридор и сундук, грабли и сравнение с пылесосом"
+ },
+ {
+  "segment": "S0007",
+  "status": "reviewed",
+  "notes": "Разные комнаты, точка Invite, смена на Mini"
+ },
+ {
+  "segment": "S0008",
+  "status": "reviewed",
+  "notes": "Рюкзак 330, кабинет с компьютером"
+ },
+ {
+  "segment": "S0009",
+  "status": "reviewed",
+  "notes": "Power и Speed, ванная, выход к лестнице"
+ },
+ {
+  "segment": "S0010",
+  "status": "reviewed",
+  "notes": "Смена этажа, вид за окном, поиск точки сдачи"
+ },
+ {
+  "segment": "S0011",
+  "status": "reviewed",
+  "notes": "Теннисный мяч, Turbo, рост тары"
+ },
+ {
+  "segment": "S0012",
+  "status": "reviewed",
+  "notes": "Кухня, остатки у книжного шкафа, путь к гаражу"
+ },
+ {
+  "segment": "S0013",
+  "status": "reviewed",
+  "notes": "Автомобиль и неполная сдача, проход во двор и кот"
+ },
+ {
+  "segment": "S0014",
+  "status": "reviewed",
+  "notes": "Состав команды, жёлтые метки и задняя дверь"
+ },
+ {
+  "segment": "S0015",
+  "status": "reviewed",
+  "notes": "Контейнер, сарай, игрушечная мышь, двор"
+ },
+ {
+  "segment": "S0016",
+  "status": "reviewed",
+  "notes": "Бассейн, ручка тачки в HUD, цены улучшений"
+ },
+ {
+  "segment": "S0017",
+  "status": "reviewed",
+  "notes": "Дно, проход у забора, газон"
+ },
+ {
+  "segment": "S0018",
+  "status": "reviewed",
+  "notes": "Поиск остатков на участке, завершение двора"
+ },
+ {
+  "segment": "S0019",
+  "status": "reviewed",
+  "notes": "Передний двор, вкладка Pets, тапок"
+ },
+ {
+  "segment": "S0020",
+  "status": "reviewed",
+  "notes": "Два способа перейти на Mega"
+ },
+ {
+  "segment": "S0021",
+  "status": "reviewed",
+  "notes": "Доступ на улицу, грузовик среди машин"
+ },
+ {
+  "segment": "S0022",
+  "status": "reviewed",
+  "notes": "Тележка 2,65k, продажа, край дороги"
+ },
+ {
+  "segment": "S0023",
+  "status": "partial",
+  "notes": "Вход в парк и расчистка первых дорожек"
+ },
+ {
+  "segment": "S0024",
+  "status": "partial",
+  "notes": "Парк, фото бабушки, качели и рост процента"
+ },
+ {
+  "segment": "S0025",
+  "status": "partial",
+  "notes": "Смена на Black Hole, меню 600 шаров в секунду"
+ },
+ {
+  "segment": "S0026",
+  "status": "partial",
+  "notes": "Завершение, пролёт камеры, сводка хозяина и награда гостя"
+ },
+ {
+  "segment": "S0027",
+  "status": "partial",
+  "notes": "Прощание и последние кадры ролика"
+ }
+]

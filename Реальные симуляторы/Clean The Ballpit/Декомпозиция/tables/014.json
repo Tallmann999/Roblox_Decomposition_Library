@@ -1,0 +1,74 @@
+[
+ {
+  "offer": "Короткое видео",
+  "price": "просмотр",
+  "currency": "время",
+  "benefit": "2× денег",
+  "duration": "5 мин",
+  "note": "Не активировано в выборке",
+  "status": "observed",
+  "evidence": "E016",
+  "frame": "F000270000",
+  "source": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=270s"
+ },
+ {
+  "offer": "Сумка ∞",
+  "price": "14 / 19",
+  "currency": "Robux",
+  "benefit": "Снятие лимита",
+  "duration": "unknown",
+  "note": "Разные ракурсы",
+  "status": "observed",
+  "evidence": "E034",
+  "frame": "F000655000",
+  "source": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=655s"
+ },
+ {
+  "offer": "Стартовый комплект",
+  "price": "14",
+  "currency": "Robux",
+  "benefit": "+$12,4K, 3× и 2×",
+  "duration": "30 и 15 мин",
+  "note": "Типы усиления требуют проверки",
+  "status": "observed",
+  "evidence": "E039",
+  "frame": "F000742500",
+  "source": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=742s"
+ },
+ {
+  "offer": "Auto Sell",
+  "price": "unknown",
+  "currency": "значок",
+  "benefit": "Автопродажа по названию",
+  "duration": "unknown",
+  "note": "Уличная витрина",
+  "status": "observed",
+  "evidence": "E046",
+  "frame": "F000835000",
+  "source": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=835s"
+ },
+ {
+  "offer": "+50% Speed",
+  "price": "unknown",
+  "currency": "unknown",
+  "benefit": "Скорость",
+  "duration": "unknown",
+  "note": "Только кнопка",
+  "status": "observed",
+  "evidence": "E025",
+  "frame": "F000485000",
+  "source": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=485s"
+ },
+ {
+  "offer": "OFFER 2×",
+  "price": "19",
+  "currency": "Robux",
+  "benefit": "Значок прибора",
+  "duration": "unknown",
+  "note": "Не смешивать с приглашением",
+  "status": "observed",
+  "evidence": "E003",
+  "frame": "F000090000",
+  "source": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=90s"
+ }
+]

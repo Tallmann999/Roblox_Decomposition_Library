@@ -1,0 +1,90 @@
+[
+ {
+  "location": "Спальня",
+  "connects_to": "Верхний этаж",
+  "landmark": "Белая корзина у двери",
+  "access": "Письмо",
+  "object_role": "Разгрузка и ориентир",
+  "status": "observed",
+  "evidence": "E015",
+  "frame": "F000270000",
+  "source": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=270s"
+ },
+ {
+  "location": "Верхний этаж",
+  "connects_to": "Нижний этаж",
+  "landmark": "Сундук за дверью",
+  "access": "После этапа «Спальня»",
+  "object_role": "Разгрузка и ориентир",
+  "status": "observed",
+  "evidence": "E027",
+  "frame": "F000520000",
+  "source": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=520s"
+ },
+ {
+  "location": "Нижний этаж",
+  "connects_to": "Гараж",
+  "landmark": "Зелёный бак под окном",
+  "access": "После этапа «Верхний этаж»",
+  "object_role": "Разгрузка и ориентир",
+  "status": "observed",
+  "evidence": "E035",
+  "frame": "F000690000",
+  "source": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=690s"
+ },
+ {
+  "location": "Гараж",
+  "connects_to": "Задний двор",
+  "landmark": "Контейнер у машины",
+  "access": "После этапа «Нижний этаж»",
+  "object_role": "Разгрузка и ориентир",
+  "status": "observed",
+  "evidence": "E040",
+  "frame": "F000765000",
+  "source": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=765s"
+ },
+ {
+  "location": "Задний двор",
+  "connects_to": "Передний двор",
+  "landmark": "Бак рядом с гирляндой",
+  "access": "После этапа «Гараж»",
+  "object_role": "Разгрузка и ориентир",
+  "status": "observed",
+  "evidence": "E052",
+  "frame": "F001050000",
+  "source": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1050s"
+ },
+ {
+  "location": "Передний двор",
+  "connects_to": "Улица",
+  "landmark": "Синий контейнер",
+  "access": "После этапа «Задний двор»",
+  "object_role": "Разгрузка и ориентир",
+  "status": "observed",
+  "evidence": "E060",
+  "frame": "F001200000",
+  "source": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1200s"
+ },
+ {
+  "location": "Улица",
+  "connects_to": "Парк",
+  "landmark": "Синий мусоровоз",
+  "access": "После этапа «Передний двор»",
+  "object_role": "Разгрузка и ориентир",
+  "status": "observed",
+  "evidence": "E065",
+  "frame": "F001320000",
+  "source": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1320s"
+ },
+ {
+  "location": "Парк",
+  "connects_to": "Сводка",
+  "landmark": "Горки и лавочки",
+  "access": "После этапа «Улица»",
+  "object_role": "Поиск остатков",
+  "status": "observed",
+  "evidence": "E069",
+  "frame": "F001519000",
+  "source": "https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1519s"
+ }
+]

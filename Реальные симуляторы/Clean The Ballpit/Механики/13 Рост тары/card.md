@@ -1,14 +1,14 @@
 # Рост тары
 
-[Все механики](../README.md) · [Локальный плеер](index.html) · Первый сбор / 13 · E013
+[Все механики](../README.md) · [Концепт](../../Концепт.html#m13) · Первый сбор / 13 · E013
 
-**[▶ Оригинал со звуком · 03:52–03:58 · 6 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=232s)** · [Вторая сцена · 21:11–21:16 · 5 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1271s)
+**[Смотреть со звуком](index.html)** · [▶ Открыть основной MP4](event.mp4) · [Вторая сцена](compare.mp4)
 
-[![Рост тары · превью без звука](event.webp)](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=232s)
+[![Рост тары · превью](event.webp)](event.mp4)
 
 **Что смотреть.** Рука сменяется ведром, позже рюкзаком и тележкой.
 
-**Clean The Ballpit! · The House** · i_roblox_queen · [03:55](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=235s) · [07:05](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=425s) · [10:55](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=655s) · [15:10](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=910s) · [21:13.5](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1273s)
+**Clean The Ballpit! · The House** · i_roblox_queen · [03:55](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=235s)
 
 - Условие — Куплена большая сумка.
 - Действие — Следить за иконкой рядом с дробью.
@@ -18,8 +18,10 @@
 
 Теги — инвентарь, интерфейс. Проверено по выборке кадров. Предложение в интерфейсе само по себе не подтверждает активацию.
 
-## Просмотр
+## Видео со звуком
 
-Ссылка открывает YouTube с начала сцены. Включите звук и смотрите до 03:58. Это общий звук записи с комментариями авторов. Отдельный игровой сигнал не подтверждён. Анимированное превью без звука показывает кадры ролика с частотой 5 кадров/с.
+Общий звук записи · 1280×720 · 60 кадров/с · стерео. Реплики и эффекты сохранены вместе.
 
-Для повтора с автоматической остановкой откройте [плеер](index.html) локально и выберите полную запись 26:08 со звуком. В [каталоге](../index.html) достаточно выбрать файл один раз для всех механик.
+Действие · `event.mp4` · [03:52–03:58 · 6 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=232s)
+
+Для сравнения · `compare.mp4` · [21:11–21:16 · 5 с](https://www.youtube.com/watch?v=IEa6jYaDRPQ&t=1271s)
