@@ -1,0 +1,127 @@
+{
+  "kind": "palette",
+  "title": "Природа, срезы и интерфейс",
+  "note": "Медиана 7 × 7 пикселей кадра с освещением и сжатием. Исходные цвета материалов неизвестны.",
+  "swatches": [
+    {
+      "label": "Ствол в тени",
+      "frame_file": "keyframes/F000055000.png",
+      "x": 376,
+      "y": 147,
+      "radius": 3,
+      "evidence": "E110"
+    },
+    {
+      "label": "Крона в тени",
+      "frame_file": "keyframes/F000420000.png",
+      "x": 716,
+      "y": 117,
+      "radius": 3,
+      "evidence": "E156"
+    },
+    {
+      "label": "Лист на солнце",
+      "frame_file": "keyframes/F000420000.png",
+      "x": 795,
+      "y": 198,
+      "radius": 3,
+      "evidence": "E156"
+    },
+    {
+      "label": "Хвоя",
+      "frame_file": "keyframes/F000920000.png",
+      "x": 595,
+      "y": 202,
+      "radius": 3,
+      "evidence": "E170"
+    },
+    {
+      "label": "Луг",
+      "frame_file": "keyframes/F000920000.png",
+      "x": 213,
+      "y": 330,
+      "radius": 3,
+      "evidence": "E170"
+    },
+    {
+      "label": "Поле",
+      "frame_file": "keyframes/F002110000.png",
+      "x": 266,
+      "y": 140,
+      "radius": 3,
+      "evidence": "E200"
+    },
+    {
+      "label": "Вода",
+      "frame_file": "keyframes/F000946000.png",
+      "x": 660,
+      "y": 163,
+      "radius": 3,
+      "evidence": "E173"
+    },
+    {
+      "label": "Океан",
+      "frame_file": "keyframes/F002462000.png",
+      "x": 637,
+      "y": 190,
+      "radius": 3,
+      "evidence": "E209"
+    },
+    {
+      "label": "Валун",
+      "frame_file": "keyframes/F000975000.png",
+      "x": 646,
+      "y": 183,
+      "radius": 3,
+      "evidence": "E175"
+    },
+    {
+      "label": "Бисквит",
+      "frame_file": "keyframes/F000975000.png",
+      "x": 425,
+      "y": 225,
+      "radius": 3,
+      "evidence": "E175"
+    },
+    {
+      "label": "Крем",
+      "frame_file": "keyframes/F000975000.png",
+      "x": 436,
+      "y": 259,
+      "radius": 3,
+      "evidence": "E175"
+    },
+    {
+      "label": "Вишня",
+      "frame_file": "keyframes/F002775000.png",
+      "x": 388,
+      "y": 179,
+      "radius": 3,
+      "evidence": "E221"
+    },
+    {
+      "label": "Космос",
+      "frame_file": "keyframes/F002775000.png",
+      "x": 548,
+      "y": 247,
+      "radius": 3,
+      "evidence": "E221"
+    },
+    {
+      "label": "Кнопка плюса",
+      "frame_file": "keyframes/F000215000.png",
+      "x": 615,
+      "y": 168,
+      "radius": 3,
+      "evidence": "E125"
+    },
+    {
+      "label": "Бумага",
+      "frame_file": "keyframes/F002155000.png",
+      "x": 329,
+      "y": 369,
+      "radius": 3,
+      "evidence": "E201"
+    }
+  ]
+}

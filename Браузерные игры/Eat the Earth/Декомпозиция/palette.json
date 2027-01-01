@@ -1,0 +1,127 @@
+{
+  "kind": "palette",
+  "title": "Улица и постройки",
+  "note": "Медиана 7 × 7 пикселей кадра с освещением и сжатием. Исходные цвета материалов неизвестны.",
+  "swatches": [
+    {
+      "label": "Небо",
+      "frame_file": "keyframes/F000010000.png",
+      "x": 405,
+      "y": 41,
+      "radius": 3,
+      "evidence": "E100"
+    },
+    {
+      "label": "Асфальт",
+      "frame_file": "keyframes/F000010000.png",
+      "x": 331,
+      "y": 374,
+      "radius": 3,
+      "evidence": "E100"
+    },
+    {
+      "label": "Тротуар",
+      "frame_file": "keyframes/F000055000.png",
+      "x": 119,
+      "y": 262,
+      "radius": 3,
+      "evidence": "E110"
+    },
+    {
+      "label": "Сайдинг",
+      "frame_file": "keyframes/F000375000.png",
+      "x": 642,
+      "y": 94,
+      "radius": 3,
+      "evidence": "E155"
+    },
+    {
+      "label": "Зелёный фасад",
+      "frame_file": "keyframes/F001580000.png",
+      "x": 314,
+      "y": 133,
+      "radius": 3,
+      "evidence": "E184"
+    },
+    {
+      "label": "Кирпич",
+      "frame_file": "keyframes/F001655000.png",
+      "x": 169,
+      "y": 322,
+      "radius": 3,
+      "evidence": "E194"
+    },
+    {
+      "label": "Скат",
+      "frame_file": "keyframes/F001580000.png",
+      "x": 471,
+      "y": 233,
+      "radius": 3,
+      "evidence": "E184"
+    },
+    {
+      "label": "Ворота",
+      "frame_file": "keyframes/F001588000.png",
+      "x": 640,
+      "y": 235,
+      "radius": 3,
+      "evidence": "E186"
+    },
+    {
+      "label": "Стекло",
+      "frame_file": "keyframes/F001588000.png",
+      "x": 525,
+      "y": 110,
+      "radius": 3,
+      "evidence": "E186"
+    },
+    {
+      "label": "Капот",
+      "frame_file": "keyframes/F000045000.png",
+      "x": 523,
+      "y": 158,
+      "radius": 3,
+      "evidence": "E106"
+    },
+    {
+      "label": "Поворотник",
+      "frame_file": "keyframes/F000045000.png",
+      "x": 424,
+      "y": 356,
+      "radius": 3,
+      "evidence": "E106"
+    },
+    {
+      "label": "Лобовое стекло",
+      "frame_file": "keyframes/F000045000.png",
+      "x": 445,
+      "y": 43,
+      "radius": 3,
+      "evidence": "E106"
+    },
+    {
+      "label": "Забор",
+      "frame_file": "keyframes/F000375000.png",
+      "x": 759,
+      "y": 311,
+      "radius": 3,
+      "evidence": "E155"
+    },
+    {
+      "label": "Столб",
+      "frame_file": "keyframes/F000095000.png",
+      "x": 588,
+      "y": 122,
+      "radius": 3,
+      "evidence": "E114"
+    },
+    {
+      "label": "Амбар",
+      "frame_file": "keyframes/F000675000.png",
+      "x": 266,
+      "y": 326,
+      "radius": 3,
+      "evidence": "E162"
+    }
+  ]
+}
