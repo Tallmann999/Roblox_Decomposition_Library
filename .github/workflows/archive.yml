@@ -36,14 +36,14 @@ jobs:
             !*.zip
             !*.js
       - name: Проверить импорт, теги и защиту исходников
-        run: python3 -I tools/test_archive.py
+        run: python3 -I Инструменты/tools/test_archive.py
       - name: Обновить карту и проверить ссылки
         run: |
-          python3 -I tools/archive.py build
-          python3 -I tools/archive.py check
+          python3 -I Инструменты/tools/archive.py build
+          python3 -I Инструменты/tools/archive.py check
       - name: Сохранить только изменения в Архив
         run: |
-          git add -A -- Архив/
+          git add -A -- Инструменты/Архив/
           if git diff --cached --quiet; then
             echo 'Карта уже актуальна.' >> "$GITHUB_STEP_SUMMARY"
             exit 0
@@ -52,4 +52,4 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -m 'Обновить карту игр, теги и связи'
           git push origin HEAD:refs/heads/main
-          head -n 4 Архив/README.md >> "$GITHUB_STEP_SUMMARY"
+          head -n 4 Инструменты/Архив/README.md >> "$GITHUB_STEP_SUMMARY"

@@ -1,0 +1,57 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Архив игровых механик</title>
+<style>
+*{box-sizing:border-box}body{max-width:1280px;margin:auto;padding:clamp(16px,4vw,48px);background:#f4f3ec;color:#193436;font:16px/1.48 system-ui,sans-serif}
+header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+small{font-size:13px;font-weight:650;letter-spacing:.04em;color:#446467}h1{font:normal clamp(32px,5vw,62px)/1.1 Georgia,serif;margin:20px 0 12px;letter-spacing:-.03em}
+h2{font:normal 26px/1.2 Georgia;margin:13px 0}h3{margin:8px 0;font-size:18px}a{color:#006255;text-underline-offset:3px}
+input,select,button{padding:10px 12px;color:inherit;background:white;border:1px solid #b9c9c4;border-radius:8px;font:inherit;min-width:0}button{cursor:pointer}
+input{width:100%;margin:12px 0;font-size:18px;padding:14px}button:hover,.on{background:#154f47;color:white}#filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+#results,#games{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(345px,100%),1fr));gap:16px;margin:18px 0}#games{grid-template-columns:repeat(auto-fit,minmax(min(400px,100%),1fr))}
+article{background:white;border:1px solid #d5dad4;border-radius:14px;padding:20px;display:flex;flex-direction:column;overflow-wrap:anywhere}
+#games article{background:#173f40;color:#f8f6ea}#games a,#games small{color:#c3eebf}p{margin:5px 0 14px}article footer{margin-top:auto;padding-top:12px;border-top:1px solid #c5d3c8}
+.tags button{padding:4px 9px;border:0;background:#e6f4eb;color:#18554c;font-size:14px;margin:0 6px 10px 0}.tags button:hover{background:#c9e6d5}
+aside{background:#fff1d2;border-radius:10px;padding:12px;margin:5px 0 14px;font-size:15px}aside a{display:block;font-weight:650;margin-bottom:6px}
+nav{display:flex;gap:12px;flex-wrap:wrap;margin:20px 0}#more{margin:auto;display:block}#more[hidden]{display:none}
+</style>
+<header><small>ROBLOX DECOMPOSITION　 /　 ЛОКАЛЬНЫЙ АРХИВ</small><a href="README.md">Карта для Obsidian</a></header>
+<h1>Из чего собрана игра?</h1>
+<p>Выберите игру или приём. В золотых блоках — идеи переноса с переходом к механике из другой игры.</p>
+<input id="q" type="search" aria-label="Поиск" placeholder="Например, очередь, свет, лира, police:04">
+<div id="filters"></div><nav><button id="shared">Только со связями</button><button id="reset">Сбросить</button></nav>
+<section id="games"></section><div class="row"><strong id="status" role="status"></strong><small>Откройте «Повтор» для видео или схемы</small></div>
+<main id="results"></main><button id="more">Показать ещё</button>
+<script type="application/json" id="data">@@DATA@@</script>
+<script>
+const $=id=>document.getElementById(id),{games,links}=JSON.parse($('data').textContent),filters={},all=[],byId=new Map(),edges=new Map()
+function el(parent,tag,text,cls){let a=document.createElement(tag);if(text)a.textContent=text;if(cls)a.className=cls;parent.append(a);return a}
+function link(p,t,url){let a=el(p,'a',t);a.href='../../'+url.split('/').map(encodeURIComponent).join('/');return a}
+const norm=v=>v.toLowerCase().replaceAll('ё','е')
+for(let g of games)for(let c of g.mechanics){let row={g,c,text:norm([c.title,c.group,c.action,c.result,c.key,g.title,g.concept,g.loop,g.meta,...g.aliases||[],...g.genres,...g.settings,...g.roles,...g.moods,...c.tags].join(' '))};all.push(row);byId.set(c.key,row)}
+for(let e of links)for(let k of [e.a,e.b]){if(!edges.has(k))edges.set(k,[]);edges.get(k).push({e,other:byId.get(k===e.a?e.b:e.a)})}
+let limit=18,shared=false
+for(let [key,label] of Object.entries({title:'Все игры',genres:'Жанры',settings:'Миры',roles:'Роли',moods:'Ощущения',tags:'Механики'})){
+ let sel=filters[key]=el($('filters'),'select');sel.setAttribute('aria-label',label);sel.add(new Option(label,''))
+ let values=key==='tags'?all.flatMap(x=>x.c.tags):games.flatMap(g=>g[key])
+ for(let v of [...new Set(values)].sort((a,b)=>a.localeCompare(b,'ru')))sel.add(new Option(v,v))
+ sel.onchange=refresh
+}
+function refresh(){limit=18;render()}
+function render(){
+ let terms=norm($('q').value).trim().split(/\s+/)
+ let rows=all.filter(({g,c,text})=>(!shared||edges.has(c.key))&&terms.every(w=>text.includes(w))&&Object.entries(filters).every(([k,s])=>!s.value||(k==='title'?g.title===s.value:(k==='tags'?c:g)[k].includes(s.value))))
+ let found=[...new Set(rows.map(r=>r.g))];$('games').replaceChildren();$('results').replaceChildren()
+ $('shared').classList.toggle('on',shared);$('shared').setAttribute('aria-pressed',String(shared))
+ $('status').textContent=rows.length?'Игр '+found.length+'　·　Механик '+rows.length:'Совпадений нет. Снимите один фильтр или посмотрите связанные механики.'
+ if(found.length<=4)for(let g of found){let a=el($('games'),'article');el(a,'small',g.settings.join(' / ')+'　·　'+g.roles.join(' / '));el(a,'h2',g.title);el(a,'p',g.concept);el(a,'p',g.loop);let f=el(a,'footer');link(f,'Концепт и связи',g.page);link(f,'Отчёт',g.report);if(g.interactive)link(f,'Открыть разбор',g.interactive)}
+ for(let {g,c} of rows.slice(0,limit)){
+  let a=el($('results'),'article');el(a,'small',g.title+'　·　'+c.time);el(a,'h3',c.id+'　'+c.title);el(a,'p',c.action);el(a,'p',c.result)
+  let t=el(a,'div',null,'tags');for(let s of c.tags)el(t,'button','#'+s).onclick=()=>{filters.tags.value=s;refresh()}
+  for(let {e,other} of edges.get(c.key)||[]){let b=el(a,'aside');link(b,'↔ '+other.g.title+' · '+other.c.title,other.c.card);el(b,'span',e.idea)}
+  let f=el(a,'footer');link(f,'Карточка',c.card);if(c.replay)link(f,'Повтор ↗',c.replay);el(f,'small',c.key)
+ }
+ $('more').hidden=rows.length<=limit
+}
+$('more').onclick=()=>{limit+=30;render()};$('shared').onclick=()=>{shared=!shared;refresh()};$('q').oninput=refresh
+$('reset').onclick=()=>{shared=false;$('q').value='';for(let s of Object.values(filters))s.value='';refresh()};refresh()
+</script></html>
