@@ -6,7 +6,7 @@
 
 | Игра | Механик | Материалы |
 | --- | ---: | --- |
-| **[Eat the Earth](Eat%20the%20Earth)** | [25](Eat%20the%20Earth/Механики) | [Разбор](Eat%20the%20Earth/README.md) · [Концепт](Eat%20the%20Earth/Концепт.html) |
+| **[Eat the Earth](Eat%20the%20Earth)** | [25](Eat%20the%20Earth/Механики) | [Разбор](Eat%20the%20Earth/README.md) · [Концепт](Eat%20the%20Earth/Концепт.html) · [Модели](Eat%20the%20Earth/Декомпозиция/art.md) |
 | **[Forest Ranger Simulator](Forest%20Ranger%20Simulator)** | [61](Forest%20Ranger%20Simulator/Механики) | [Разбор](Forest%20Ranger%20Simulator/README.md) · [Концепт](Forest%20Ranger%20Simulator/Концепт.html) |
 | **[Peel the Earth](Peel%20the%20Earth)** | [32](Peel%20the%20Earth/Механики) | [Разбор](Peel%20the%20Earth/README.md) · [Концепт](Peel%20the%20Earth/Концепт.html) · [Модели](Peel%20the%20Earth/Декомпозиция/art.md) |
 | **[Ranch Simulator](Ranch%20Simulator)** | [217](Ranch%20Simulator/Механики) | [Разбор](Ranch%20Simulator/README.md) · [Концепт](Ranch%20Simulator/Концепт.html) |

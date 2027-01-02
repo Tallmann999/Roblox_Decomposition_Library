@@ -4,6 +4,8 @@
 
 **[Steam · 6](Steam)** · **[Roblox · 13](Roblox)** · [Инструменты](Инструменты) · [Материалы](Материалы)
 
+**Игр — 19** · **Карточек механик — 1 561**
+
 <!-- catalog:summary:end -->
 
 Выберите игру, чтобы перейти к её папке, или откройте разбор прямо на GitHub. Для просмотра интерактивного концепта скачайте HTML и откройте его в браузере.
@@ -18,7 +20,7 @@
 
 | Игра | Механик | Материалы |
 | --- | ---: | --- |
-| **[Eat the Earth](Steam/Симуляторы/Eat%20the%20Earth)** | [25](Steam/Симуляторы/Eat%20the%20Earth/Механики) | [Разбор](Steam/Симуляторы/Eat%20the%20Earth/README.md) · [Концепт](Steam/Симуляторы/Eat%20the%20Earth/Концепт.html) |
+| **[Eat the Earth](Steam/Симуляторы/Eat%20the%20Earth)** | [25](Steam/Симуляторы/Eat%20the%20Earth/Механики) | [Разбор](Steam/Симуляторы/Eat%20the%20Earth/README.md) · [Концепт](Steam/Симуляторы/Eat%20the%20Earth/Концепт.html) · [Модели](Steam/Симуляторы/Eat%20the%20Earth/Декомпозиция/art.md) |
 | **[Forest Ranger Simulator](Steam/Симуляторы/Forest%20Ranger%20Simulator)** | [61](Steam/Симуляторы/Forest%20Ranger%20Simulator/Механики) | [Разбор](Steam/Симуляторы/Forest%20Ranger%20Simulator/README.md) · [Концепт](Steam/Симуляторы/Forest%20Ranger%20Simulator/Концепт.html) |
 | **[Peel the Earth](Steam/Симуляторы/Peel%20the%20Earth)** | [32](Steam/Симуляторы/Peel%20the%20Earth/Механики) | [Разбор](Steam/Симуляторы/Peel%20the%20Earth/README.md) · [Концепт](Steam/Симуляторы/Peel%20the%20Earth/Концепт.html) · [Модели](Steam/Симуляторы/Peel%20the%20Earth/Декомпозиция/art.md) |
 | **[Ranch Simulator](Steam/Симуляторы/Ranch%20Simulator)** | [217](Steam/Симуляторы/Ranch%20Simulator/Механики) | [Разбор](Steam/Симуляторы/Ranch%20Simulator/README.md) · [Концепт](Steam/Симуляторы/Ranch%20Simulator/Концепт.html) |
@@ -62,7 +64,7 @@
 | **[Grow a Garden](Roblox/Симуляторы/Grow%20a%20Garden)** | [66](Roblox/Симуляторы/Grow%20a%20Garden/Механики) | [Разбор](Roblox/Симуляторы/Grow%20a%20Garden/README.md) · [Концепт](Roblox/Симуляторы/Grow%20a%20Garden/Концепт.html) |
 | **[My Ambulance](Roblox/Симуляторы/My%20Ambulance)** | [83](Roblox/Симуляторы/My%20Ambulance/Механики) | [Разбор](Roblox/Симуляторы/My%20Ambulance/README.md) · [Концепт](Roblox/Симуляторы/My%20Ambulance/Концепт.html) |
 | **[Steal an Egg](Roblox/Симуляторы/Steal%20an%20Egg)** | [108](Roblox/Симуляторы/Steal%20an%20Egg/Механики) | [Разбор](Roblox/Симуляторы/Steal%20an%20Egg/README.md) · [Концепт](Roblox/Симуляторы/Steal%20an%20Egg/Концепт.html) |
-| **[Wand & Order](Roblox/Симуляторы/Wand%20%26%20Order)** | [35](Roblox/Симуляторы/Wand%20%26%20Order/Механики) | [Разбор](Roblox/Симуляторы/Wand%20%26%20Order/README.md) · [Концепт](Roblox/Симуляторы/Wand%20%26%20Order/Концепт.html) |
+| **[Wand &amp; Order](Roblox/Симуляторы/Wand%20%26%20Order)** | [35](Roblox/Симуляторы/Wand%20%26%20Order/Механики) | [Разбор](Roblox/Симуляторы/Wand%20%26%20Order/README.md) · [Концепт](Roblox/Симуляторы/Wand%20%26%20Order/Концепт.html) |
 | **[Играть за полицию](Roblox/Симуляторы/Играть%20за%20полицию)** | [48](Roblox/Симуляторы/Играть%20за%20полицию/Механики) | [Разбор](Roblox/Симуляторы/Играть%20за%20полицию/README.md) · [Концепт](Roblox/Симуляторы/Играть%20за%20полицию/Концепт.html) |
 
 <!-- catalog:games:end -->

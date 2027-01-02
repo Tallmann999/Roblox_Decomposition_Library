@@ -12,7 +12,7 @@
 | **[Grow a Garden](Grow%20a%20Garden)** | [66](Grow%20a%20Garden/Механики) | [Разбор](Grow%20a%20Garden/README.md) · [Концепт](Grow%20a%20Garden/Концепт.html) |
 | **[My Ambulance](My%20Ambulance)** | [83](My%20Ambulance/Механики) | [Разбор](My%20Ambulance/README.md) · [Концепт](My%20Ambulance/Концепт.html) |
 | **[Steal an Egg](Steal%20an%20Egg)** | [108](Steal%20an%20Egg/Механики) | [Разбор](Steal%20an%20Egg/README.md) · [Концепт](Steal%20an%20Egg/Концепт.html) |
-| **[Wand & Order](Wand%20%26%20Order)** | [35](Wand%20%26%20Order/Механики) | [Разбор](Wand%20%26%20Order/README.md) · [Концепт](Wand%20%26%20Order/Концепт.html) |
+| **[Wand &amp; Order](Wand%20%26%20Order)** | [35](Wand%20%26%20Order/Механики) | [Разбор](Wand%20%26%20Order/README.md) · [Концепт](Wand%20%26%20Order/Концепт.html) |
 | **[Играть за полицию](Играть%20за%20полицию)** | [48](Играть%20за%20полицию/Механики) | [Разбор](Играть%20за%20полицию/README.md) · [Концепт](Играть%20за%20полицию/Концепт.html) |
 
 <!-- catalog:games:end -->

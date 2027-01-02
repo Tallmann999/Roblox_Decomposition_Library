@@ -8,7 +8,7 @@
 
 | Игра | Механик | Материалы |
 | --- | ---: | --- |
-| **[Eat the Earth](Симуляторы/Eat%20the%20Earth)** | [25](Симуляторы/Eat%20the%20Earth/Механики) | [Разбор](Симуляторы/Eat%20the%20Earth/README.md) · [Концепт](Симуляторы/Eat%20the%20Earth/Концепт.html) |
+| **[Eat the Earth](Симуляторы/Eat%20the%20Earth)** | [25](Симуляторы/Eat%20the%20Earth/Механики) | [Разбор](Симуляторы/Eat%20the%20Earth/README.md) · [Концепт](Симуляторы/Eat%20the%20Earth/Концепт.html) · [Модели](Симуляторы/Eat%20the%20Earth/Декомпозиция/art.md) |
 | **[Forest Ranger Simulator](Симуляторы/Forest%20Ranger%20Simulator)** | [61](Симуляторы/Forest%20Ranger%20Simulator/Механики) | [Разбор](Симуляторы/Forest%20Ranger%20Simulator/README.md) · [Концепт](Симуляторы/Forest%20Ranger%20Simulator/Концепт.html) |
 | **[Peel the Earth](Симуляторы/Peel%20the%20Earth)** | [32](Симуляторы/Peel%20the%20Earth/Механики) | [Разбор](Симуляторы/Peel%20the%20Earth/README.md) · [Концепт](Симуляторы/Peel%20the%20Earth/Концепт.html) · [Модели](Симуляторы/Peel%20the%20Earth/Декомпозиция/art.md) |
 | **[Ranch Simulator](Симуляторы/Ranch%20Simulator)** | [217](Симуляторы/Ranch%20Simulator/Механики) | [Разбор](Симуляторы/Ranch%20Simulator/README.md) · [Концепт](Симуляторы/Ranch%20Simulator/Концепт.html) |
