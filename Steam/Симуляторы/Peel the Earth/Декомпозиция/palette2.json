@@ -1,0 +1,127 @@
+{
+  "kind": "palette",
+  "title": "Техника, карта и интерфейс",
+  "note": "Медиана 7 × 7 пикселей кадра с освещением и сжатием. Исходные цвета материалов неизвестны.",
+  "swatches": [
+    {
+      "label": "Ночное небо",
+      "frame_file": "keyframes/F001092000.png",
+      "x": 293,
+      "y": 28,
+      "radius": 3,
+      "evidence": "E192"
+    },
+    {
+      "label": "Крона вдали",
+      "frame_file": "keyframes/F001092000.png",
+      "x": 608,
+      "y": 138,
+      "radius": 3,
+      "evidence": "E192"
+    },
+    {
+      "label": "Скотч",
+      "frame_file": "keyframes/F001092000.png",
+      "x": 410,
+      "y": 311,
+      "radius": 3,
+      "evidence": "E192"
+    },
+    {
+      "label": "Лезвие робота",
+      "frame_file": "keyframes/F001157000.png",
+      "x": 279,
+      "y": 379,
+      "radius": 3,
+      "evidence": "E198"
+    },
+    {
+      "label": "Крышка робота",
+      "frame_file": "keyframes/F001157000.png",
+      "x": 477,
+      "y": 330,
+      "radius": 3,
+      "evidence": "E198"
+    },
+    {
+      "label": "Рукоять",
+      "frame_file": "keyframes/F001157000.png",
+      "x": 566,
+      "y": 390,
+      "radius": 3,
+      "evidence": "E198"
+    },
+    {
+      "label": "Корпус",
+      "frame_file": "keyframes/F001157000.png",
+      "x": 566,
+      "y": 453,
+      "radius": 3,
+      "evidence": "E198"
+    },
+    {
+      "label": "Ночной грунт",
+      "frame_file": "keyframes/F001157000.png",
+      "x": 717,
+      "y": 383,
+      "radius": 3,
+      "evidence": "E198"
+    },
+    {
+      "label": "Каска",
+      "frame_file": "keyframes/F002463000.png",
+      "x": 521,
+      "y": 231,
+      "radius": 3,
+      "evidence": "E240"
+    },
+    {
+      "label": "Ранец",
+      "frame_file": "keyframes/F002463000.png",
+      "x": 530,
+      "y": 298,
+      "radius": 3,
+      "evidence": "E240"
+    },
+    {
+      "label": "Готовая карта",
+      "frame_file": "keyframes/F002463000.png",
+      "x": 419,
+      "y": 246,
+      "radius": 3,
+      "evidence": "E240"
+    },
+    {
+      "label": "Сетка карты",
+      "frame_file": "keyframes/F000236000.png",
+      "x": 161,
+      "y": 148,
+      "radius": 3,
+      "evidence": "E134"
+    },
+    {
+      "label": "Уложенный слой",
+      "frame_file": "keyframes/F000236000.png",
+      "x": 395,
+      "y": 223,
+      "radius": 3,
+      "evidence": "E134"
+    },
+    {
+      "label": "Плашка покупки",
+      "frame_file": "keyframes/F002348000.png",
+      "x": 655,
+      "y": 430,
+      "radius": 3,
+      "evidence": "E229"
+    },
+    {
+      "label": "Фон итогов",
+      "frame_file": "keyframes/F002500000.png",
+      "x": 346,
+      "y": 361,
+      "radius": 3,
+      "evidence": "E247"
+    }
+  ]
+}

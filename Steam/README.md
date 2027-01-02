@@ -8,6 +8,7 @@
 | --- | ---: | --- |
 | **[Eat the Earth](Симуляторы/Eat%20the%20Earth)** | [25](Симуляторы/Eat%20the%20Earth/Механики) | [Разбор](Симуляторы/Eat%20the%20Earth/README.md) · [Концепт](Симуляторы/Eat%20the%20Earth/Концепт.html) |
 | **[Forest Ranger Simulator](Симуляторы/Forest%20Ranger%20Simulator)** | [61](Симуляторы/Forest%20Ranger%20Simulator/Механики) | [Разбор](Симуляторы/Forest%20Ranger%20Simulator/README.md) · [Концепт](Симуляторы/Forest%20Ranger%20Simulator/Концепт.html) |
+| **[Peel the Earth](Симуляторы/Peel%20the%20Earth)** | [32](Симуляторы/Peel%20the%20Earth/Механики) | [Разбор](Симуляторы/Peel%20the%20Earth/README.md) · [Концепт](Симуляторы/Peel%20the%20Earth/Концепт.html) · [Модели](Симуляторы/Peel%20the%20Earth/Декомпозиция/art.md) |
 | **[Ranch Simulator](Симуляторы/Ranch%20Simulator)** | [217](Симуляторы/Ranch%20Simulator/Механики) | [Разбор](Симуляторы/Ranch%20Simulator/README.md) · [Концепт](Симуляторы/Ranch%20Simulator/Концепт.html) |
 | **[Ranger’s Path National Park Simulator](Симуляторы/Ranger%E2%80%99s%20Path%20National%20Park%20Simulator)** | [83](Симуляторы/Ranger%E2%80%99s%20Path%20National%20Park%20Simulator/Механики) | [Разбор](Симуляторы/Ranger%E2%80%99s%20Path%20National%20Park%20Simulator/README.md) · [Концепт](Симуляторы/Ranger%E2%80%99s%20Path%20National%20Park%20Simulator/Концепт.html) |
 | **[Trash Goblin](Симуляторы/Trash%20Goblin)** | [42](Симуляторы/Trash%20Goblin/Механики) | [Разбор](Симуляторы/Trash%20Goblin/README.md) · [Концепт](Симуляторы/Trash%20Goblin/Концепт.html) |

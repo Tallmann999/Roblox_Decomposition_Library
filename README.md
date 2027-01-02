@@ -1,8 +1,8 @@
 # Библиотека декомпозиций игр
 
-**[Steam · 5](Steam)** · **[Roblox · 13](Roblox)** · [Инструменты](Инструменты) · [Материалы](Материалы)
+**[Steam · 6](Steam)** · **[Roblox · 13](Roblox)** · [Инструменты](Инструменты) · [Материалы](Материалы)
 
-В 18 играх разобрано 1 529 механик. Выберите игру, чтобы перейти к её папке, или откройте разбор прямо на GitHub. Для просмотра интерактивного концепта скачайте HTML и откройте его в браузере.
+В библиотеке 19 игр и 1 561 карточка механик. Выберите игру, чтобы перейти к её папке, или откройте разбор прямо на GitHub. Для просмотра интерактивного концепта скачайте HTML и откройте его в браузере.
 
 [Карта игр и тегов](Инструменты/Архив/README.md) · [Связи между механиками](Инструменты/Архив/Связи.md) · [Поиск по архиву](Инструменты/Архив/Поиск.html) · [Как добавить игру](Инструменты/GUIDE.md)
 
@@ -14,6 +14,7 @@
 | --- | ---: | --- |
 | **[Eat the Earth](Steam/Симуляторы/Eat%20the%20Earth)** | [25](Steam/Симуляторы/Eat%20the%20Earth/Механики) | [Разбор](Steam/Симуляторы/Eat%20the%20Earth/README.md) · [Концепт](Steam/Симуляторы/Eat%20the%20Earth/Концепт.html) |
 | **[Forest Ranger Simulator](Steam/Симуляторы/Forest%20Ranger%20Simulator)** | [61](Steam/Симуляторы/Forest%20Ranger%20Simulator/Механики) | [Разбор](Steam/Симуляторы/Forest%20Ranger%20Simulator/README.md) · [Концепт](Steam/Симуляторы/Forest%20Ranger%20Simulator/Концепт.html) |
+| **[Peel the Earth](Steam/Симуляторы/Peel%20the%20Earth)** | [32](Steam/Симуляторы/Peel%20the%20Earth/Механики) | [Разбор](Steam/Симуляторы/Peel%20the%20Earth/README.md) · [Концепт](Steam/Симуляторы/Peel%20the%20Earth/Концепт.html) · [Модели](Steam/Симуляторы/Peel%20the%20Earth/Декомпозиция/art.md) |
 | **[Ranch Simulator](Steam/Симуляторы/Ranch%20Simulator)** | [217](Steam/Симуляторы/Ranch%20Simulator/Механики) | [Разбор](Steam/Симуляторы/Ranch%20Simulator/README.md) · [Концепт](Steam/Симуляторы/Ranch%20Simulator/Концепт.html) |
 | **[Ranger’s Path National Park Simulator](Steam/Симуляторы/Ranger%E2%80%99s%20Path%20National%20Park%20Simulator)** | [83](Steam/Симуляторы/Ranger%E2%80%99s%20Path%20National%20Park%20Simulator/Механики) | [Разбор](Steam/Симуляторы/Ranger%E2%80%99s%20Path%20National%20Park%20Simulator/README.md) · [Концепт](Steam/Симуляторы/Ranger%E2%80%99s%20Path%20National%20Park%20Simulator/Концепт.html) |
 | **[Trash Goblin](Steam/Симуляторы/Trash%20Goblin)** | [42](Steam/Симуляторы/Trash%20Goblin/Механики) | [Разбор](Steam/Симуляторы/Trash%20Goblin/README.md) · [Концепт](Steam/Симуляторы/Trash%20Goblin/Концепт.html) |
