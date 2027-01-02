@@ -147,8 +147,8 @@ def discover(root):
         if section.startswith('.') or folder.name.startswith('.') or not folder.is_dir():
             continue
         passport = folder/'game.json'
-        if not (passport.exists() or (folder/'Механики').is_dir() or (folder/'Декомпозиция').is_dir()
-                or (folder/'README.md').is_file() or (folder/'Декомпозиция.md').is_file()):
+        # A manually added folder can be listed before it has archive cards.
+        if not (passport.exists() or (folder/'Механики').is_dir()):
             continue
         if folder.parent.is_symlink() or folder.is_symlink() or any(p.is_symlink() for p in folder.rglob('*')):
             raise ValueError(f'Символьная ссылка в разборе {folder}')

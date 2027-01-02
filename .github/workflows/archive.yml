@@ -1,4 +1,4 @@
-name: Обновление архива
+name: Обновление README и архива
 on:
   push:
     branches: [main]
@@ -35,6 +35,21 @@ jobs:
             !*.webp
             !*.zip
             !*.js
+      - name: Проверить генератор оглавлений
+        run: python3 -I Инструменты/tools/test_readme_catalog.py
+      - name: Обновить README корня, платформ и жанров
+        run: |
+          python3 -I Инструменты/tools/readme_catalog.py --stage
+          python3 -I Инструменты/tools/readme_catalog.py --check
+          if git diff --cached --quiet; then
+            echo 'Оглавления уже актуальны.' >> "$GITHUB_STEP_SUMMARY"
+          else
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Обновить списки игр и ссылки в README'
+            git push origin HEAD:refs/heads/main
+            echo 'Обновлены оглавления игр.' >> "$GITHUB_STEP_SUMMARY"
+          fi
       - name: Проверить импорт, теги и защиту исходников
         run: python3 -I Инструменты/tools/test_archive.py
       - name: Обновить карту и проверить ссылки

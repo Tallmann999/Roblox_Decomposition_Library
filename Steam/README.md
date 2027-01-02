@@ -2,6 +2,8 @@
 
 [Все игры](../README.md)
 
+<!-- catalog:games:start -->
+
 ### [Симуляторы](Симуляторы)
 
 | Игра | Механик | Материалы |
@@ -12,6 +14,8 @@
 | **[Ranch Simulator](Симуляторы/Ranch%20Simulator)** | [217](Симуляторы/Ranch%20Simulator/Механики) | [Разбор](Симуляторы/Ranch%20Simulator/README.md) · [Концепт](Симуляторы/Ranch%20Simulator/Концепт.html) |
 | **[Ranger’s Path National Park Simulator](Симуляторы/Ranger%E2%80%99s%20Path%20National%20Park%20Simulator)** | [83](Симуляторы/Ranger%E2%80%99s%20Path%20National%20Park%20Simulator/Механики) | [Разбор](Симуляторы/Ranger%E2%80%99s%20Path%20National%20Park%20Simulator/README.md) · [Концепт](Симуляторы/Ranger%E2%80%99s%20Path%20National%20Park%20Simulator/Концепт.html) |
 | **[Trash Goblin](Симуляторы/Trash%20Goblin)** | [42](Симуляторы/Trash%20Goblin/Механики) | [Разбор](Симуляторы/Trash%20Goblin/README.md) · [Концепт](Симуляторы/Trash%20Goblin/Концепт.html) |
+
+<!-- catalog:games:end -->
 
 ## Подборки и сравнения
 

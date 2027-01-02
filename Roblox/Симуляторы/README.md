@@ -2,6 +2,8 @@
 
 [Все игры](../../README.md) · [Roblox](../README.md)
 
+<!-- catalog:games:start -->
+
 | Игра | Механик | Материалы |
 | --- | ---: | --- |
 | **[Bee Swarm Simulator](Bee%20Swarm%20Simulator)** | [175](Bee%20Swarm%20Simulator/Механики) | [Разбор](Bee%20Swarm%20Simulator/README.md) · [Концепт](Bee%20Swarm%20Simulator/Концепт.html) |
@@ -12,6 +14,8 @@
 | **[Steal an Egg](Steal%20an%20Egg)** | [108](Steal%20an%20Egg/Механики) | [Разбор](Steal%20an%20Egg/README.md) · [Концепт](Steal%20an%20Egg/Концепт.html) |
 | **[Wand & Order](Wand%20%26%20Order)** | [35](Wand%20%26%20Order/Механики) | [Разбор](Wand%20%26%20Order/README.md) · [Концепт](Wand%20%26%20Order/Концепт.html) |
 | **[Играть за полицию](Играть%20за%20полицию)** | [48](Играть%20за%20полицию/Механики) | [Разбор](Играть%20за%20полицию/README.md) · [Концепт](Играть%20за%20полицию/Концепт.html) |
+
+<!-- catalog:games:end -->
 
 ## Темы разборов
 

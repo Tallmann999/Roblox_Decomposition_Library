@@ -90,7 +90,13 @@ class ImportTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'Дубликат'):
             a.build()
 
+    def test_listing_without_cards(self):
+        self.write('Roblox/РПГ/Новая/README.md', '# Новая')
+        a.build()
+        self.assertEqual(len(a.read(a.OUT/'index.json')['games']), 2)
+
     def test_incomplete(self):
+        self.write('Roblox/РПГ/Новая/Механики/README.md', '# Незавершённый импорт')
         self.write('Roblox/РПГ/Новая/README.md', '# Новая')
         with self.assertRaisesRegex(ValueError, 'Нужны Механики'):
             a.build()
